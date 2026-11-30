@@ -1,0 +1,909 @@
+{
+  "schema_version": 1,
+  "config": {
+    "datasets": [
+      "BC",
+      "BA"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "variants": {
+      "FedVaDE": {
+        "use_la": true,
+        "use_lc": true,
+        "use_lr": true
+      },
+      "w/o L_a": {
+        "use_la": false,
+        "use_lc": true,
+        "use_lr": true
+      },
+      "w/o L_c": {
+        "use_la": true,
+        "use_lc": false,
+        "use_lr": true
+      },
+      "w/o L_r": {
+        "use_la": true,
+        "use_lc": true,
+        "use_lr": false
+      }
+    },
+    "rounds": 150,
+    "pretrain_rounds": 25,
+    "batch_size": 64,
+    "device": "mps"
+  },
+  "results": {
+    "BC/0/FedVaDE": {
+      "Dataset": "BC",
+      "Seed": 0,
+      "Variant": "FedVaDE",
+      "ARI": 0.5328349731256459,
+      "Purity": 0.867827868852459,
+      "PredictedClusterSizes": [
+        693,
+        283
+      ]
+    },
+    "BC/0/w/o L_a": {
+      "Dataset": "BC",
+      "Seed": 0,
+      "Variant": "w/o L_a",
+      "ARI": 0.6982557840563836,
+      "Purity": 0.9190573770491803,
+      "PredictedClusterSizes": [
+        667,
+        309
+      ]
+    },
+    "BC/0/w/o L_c": {
+      "Dataset": "BC",
+      "Seed": 0,
+      "Variant": "w/o L_c",
+      "ARI": 0.2831980086160875,
+      "Purity": 0.7663934426229508,
+      "PredictedClusterSizes": [
+        488,
+        488
+      ]
+    },
+    "BC/0/w/o L_r": {
+      "Dataset": "BC",
+      "Seed": 0,
+      "Variant": "w/o L_r",
+      "ARI": 0.0,
+      "Purity": 0.6557377049180327,
+      "PredictedClusterSizes": [
+        976
+      ]
+    },
+    "BC/1/FedVaDE": {
+      "Dataset": "BC",
+      "Seed": 1,
+      "Variant": "FedVaDE",
+      "ARI": 0.7037924657646031,
+      "Purity": 0.9197530864197531,
+      "PredictedClusterSizes": [
+        620,
+        352
+      ]
+    },
+    "BC/1/w/o L_a": {
+      "Dataset": "BC",
+      "Seed": 1,
+      "Variant": "w/o L_a",
+      "ARI": 0.7494146556329653,
+      "Purity": 0.9331275720164609,
+      "PredictedClusterSizes": [
+        637,
+        335
+      ]
+    },
+    "BC/1/w/o L_c": {
+      "Dataset": "BC",
+      "Seed": 1,
+      "Variant": "w/o L_c",
+      "ARI": 0.680419791650555,
+      "Purity": 0.9125514403292181,
+      "PredictedClusterSizes": [
+        523,
+        449
+      ]
+    },
+    "BC/1/w/o L_r": {
+      "Dataset": "BC",
+      "Seed": 1,
+      "Variant": "w/o L_r",
+      "ARI": 0.0,
+      "Purity": 0.588477366255144,
+      "PredictedClusterSizes": [
+        972
+      ]
+    },
+    "BC/2/FedVaDE": {
+      "Dataset": "BC",
+      "Seed": 2,
+      "Variant": "FedVaDE",
+      "ARI": 0.0840874315776934,
+      "Purity": 0.654320987654321,
+      "PredictedClusterSizes": [
+        466,
+        263
+      ]
+    },
+    "BC/2/w/o L_a": {
+      "Dataset": "BC",
+      "Seed": 2,
+      "Variant": "w/o L_a",
+      "ARI": -0.012473507506966214,
+      "Purity": 0.654320987654321,
+      "PredictedClusterSizes": [
+        553,
+        176
+      ]
+    },
+    "BC/2/w/o L_c": {
+      "Dataset": "BC",
+      "Seed": 2,
+      "Variant": "w/o L_c",
+      "ARI": 0.04004022462687419,
+      "Purity": 0.654320987654321,
+      "PredictedClusterSizes": [
+        526,
+        203
+      ]
+    },
+    "BC/2/w/o L_r": {
+      "Dataset": "BC",
+      "Seed": 2,
+      "Variant": "w/o L_r",
+      "ARI": 0.0,
+      "Purity": 0.654320987654321,
+      "PredictedClusterSizes": [
+        729
+      ]
+    },
+    "BC/3/FedVaDE": {
+      "Dataset": "BC",
+      "Seed": 3,
+      "Variant": "FedVaDE",
+      "ARI": 0.6817171367095859,
+      "Purity": 0.9171332586786114,
+      "PredictedClusterSizes": [
+        670,
+        223
+      ]
+    },
+    "BC/3/w/o L_a": {
+      "Dataset": "BC",
+      "Seed": 3,
+      "Variant": "w/o L_a",
+      "ARI": 0.0319839102807563,
+      "Purity": 0.70996640537514,
+      "PredictedClusterSizes": [
+        591,
+        302
+      ]
+    },
+    "BC/3/w/o L_c": {
+      "Dataset": "BC",
+      "Seed": 3,
+      "Variant": "w/o L_c",
+      "ARI": 0.5964430193711787,
+      "Purity": 0.8880179171332587,
+      "PredictedClusterSizes": [
+        570,
+        323
+      ]
+    },
+    "BC/3/w/o L_r": {
+      "Dataset": "BC",
+      "Seed": 3,
+      "Variant": "w/o L_r",
+      "ARI": 0.0,
+      "Purity": 0.70996640537514,
+      "PredictedClusterSizes": [
+        893
+      ]
+    },
+    "BC/4/FedVaDE": {
+      "Dataset": "BC",
+      "Seed": 4,
+      "Variant": "FedVaDE",
+      "ARI": 0.7723575002647235,
+      "Purity": 0.94,
+      "PredictedClusterSizes": [
+        618,
+        332
+      ]
+    },
+    "BC/4/w/o L_a": {
+      "Dataset": "BC",
+      "Seed": 4,
+      "Variant": "w/o L_a",
+      "ARI": 0.8329619455124572,
+      "Purity": 0.9568421052631579,
+      "PredictedClusterSizes": [
+        636,
+        314
+      ]
+    },
+    "BC/4/w/o L_c": {
+      "Dataset": "BC",
+      "Seed": 4,
+      "Variant": "w/o L_c",
+      "ARI": -0.02544986275256882,
+      "Purity": 0.6494736842105263,
+      "PredictedClusterSizes": [
+        745,
+        205
+      ]
+    },
+    "BC/4/w/o L_r": {
+      "Dataset": "BC",
+      "Seed": 4,
+      "Variant": "w/o L_r",
+      "ARI": 0.0,
+      "Purity": 0.6494736842105263,
+      "PredictedClusterSizes": [
+        950
+      ]
+    },
+    "BC/5/FedVaDE": {
+      "Dataset": "BC",
+      "Seed": 5,
+      "Variant": "FedVaDE",
+      "ARI": 0.5851147729888155,
+      "Purity": 0.8872266973532796,
+      "PredictedClusterSizes": [
+        615,
+        254
+      ]
+    },
+    "BC/5/w/o L_a": {
+      "Dataset": "BC",
+      "Seed": 5,
+      "Variant": "w/o L_a",
+      "ARI": 0.7645322294773462,
+      "Purity": 0.9390103567318757,
+      "PredictedClusterSizes": [
+        592,
+        277
+      ]
+    },
+    "BC/5/w/o L_c": {
+      "Dataset": "BC",
+      "Seed": 5,
+      "Variant": "w/o L_c",
+      "ARI": 0.29812167960555463,
+      "Purity": 0.7733026467203682,
+      "PredictedClusterSizes": [
+        438,
+        431
+      ]
+    },
+    "BC/5/w/o L_r": {
+      "Dataset": "BC",
+      "Seed": 5,
+      "Variant": "w/o L_r",
+      "ARI": 0.0,
+      "Purity": 0.7238204833141542,
+      "PredictedClusterSizes": [
+        869
+      ]
+    },
+    "BC/6/FedVaDE": {
+      "Dataset": "BC",
+      "Seed": 6,
+      "Variant": "FedVaDE",
+      "ARI": 0.7606950894754902,
+      "Purity": 0.9361936193619362,
+      "PredictedClusterSizes": [
+        542,
+        367
+      ]
+    },
+    "BC/6/w/o L_a": {
+      "Dataset": "BC",
+      "Seed": 6,
+      "Variant": "w/o L_a",
+      "ARI": 0.6390226311059033,
+      "Purity": 0.8998899889988999,
+      "PredictedClusterSizes": [
+        561,
+        348
+      ]
+    },
+    "BC/6/w/o L_c": {
+      "Dataset": "BC",
+      "Seed": 6,
+      "Variant": "w/o L_c",
+      "ARI": 0.5942351418863355,
+      "Purity": 0.8855885588558856,
+      "PredictedClusterSizes": [
+        495,
+        414
+      ]
+    },
+    "BC/6/w/o L_r": {
+      "Dataset": "BC",
+      "Seed": 6,
+      "Variant": "w/o L_r",
+      "ARI": 0.0,
+      "Purity": 0.5566556655665567,
+      "PredictedClusterSizes": [
+        909
+      ]
+    },
+    "BC/7/FedVaDE": {
+      "Dataset": "BC",
+      "Seed": 7,
+      "Variant": "FedVaDE",
+      "ARI": 0.45389707549802016,
+      "Purity": 0.845225027442371,
+      "PredictedClusterSizes": [
+        698,
+        213
+      ]
+    },
+    "BC/7/w/o L_a": {
+      "Dataset": "BC",
+      "Seed": 7,
+      "Variant": "w/o L_a",
+      "ARI": -0.04586885322904331,
+      "Purity": 0.6904500548847421,
+      "PredictedClusterSizes": [
+        791,
+        120
+      ]
+    },
+    "BC/7/w/o L_c": {
+      "Dataset": "BC",
+      "Seed": 7,
+      "Variant": "w/o L_c",
+      "ARI": 0.20464196401987603,
+      "Purity": 0.7299670691547749,
+      "PredictedClusterSizes": [
+        561,
+        350
+      ]
+    },
+    "BC/7/w/o L_r": {
+      "Dataset": "BC",
+      "Seed": 7,
+      "Variant": "w/o L_r",
+      "ARI": 0.0,
+      "Purity": 0.6904500548847421,
+      "PredictedClusterSizes": [
+        911
+      ]
+    },
+    "BC/8/FedVaDE": {
+      "Dataset": "BC",
+      "Seed": 8,
+      "Variant": "FedVaDE",
+      "ARI": 0.3603861731977859,
+      "Purity": 0.8012738853503185,
+      "PredictedClusterSizes": [
+        478,
+        307
+      ]
+    },
+    "BC/8/w/o L_a": {
+      "Dataset": "BC",
+      "Seed": 8,
+      "Variant": "w/o L_a",
+      "ARI": 0.022674529359842956,
+      "Purity": 0.6267515923566879,
+      "PredictedClusterSizes": [
+        560,
+        225
+      ]
+    },
+    "BC/8/w/o L_c": {
+      "Dataset": "BC",
+      "Seed": 8,
+      "Variant": "w/o L_c",
+      "ARI": -0.01736360236087049,
+      "Purity": 0.6267515923566879,
+      "PredictedClusterSizes": [
+        693,
+        92
+      ]
+    },
+    "BC/8/w/o L_r": {
+      "Dataset": "BC",
+      "Seed": 8,
+      "Variant": "w/o L_r",
+      "ARI": 0.0,
+      "Purity": 0.6267515923566879,
+      "PredictedClusterSizes": [
+        785
+      ]
+    },
+    "BC/9/FedVaDE": {
+      "Dataset": "BC",
+      "Seed": 9,
+      "Variant": "FedVaDE",
+      "ARI": 0.12784721392504894,
+      "Purity": 0.6805074971164936,
+      "PredictedClusterSizes": [
+        623,
+        244
+      ]
+    },
+    "BC/9/w/o L_a": {
+      "Dataset": "BC",
+      "Seed": 9,
+      "Variant": "w/o L_a",
+      "ARI": 0.27416242097174637,
+      "Purity": 0.76239907727797,
+      "PredictedClusterSizes": [
+        544,
+        323
+      ]
+    },
+    "BC/9/w/o L_c": {
+      "Dataset": "BC",
+      "Seed": 9,
+      "Variant": "w/o L_c",
+      "ARI": 0.23153983089583363,
+      "Purity": 0.7416378316032295,
+      "PredictedClusterSizes": [
+        610,
+        257
+      ]
+    },
+    "BC/9/w/o L_r": {
+      "Dataset": "BC",
+      "Seed": 9,
+      "Variant": "w/o L_r",
+      "ARI": 0.0,
+      "Purity": 0.5501730103806228,
+      "PredictedClusterSizes": [
+        867
+      ]
+    },
+    "BA/0/FedVaDE": {
+      "Dataset": "BA",
+      "Seed": 0,
+      "Variant": "FedVaDE",
+      "ARI": -0.0011810612240402516,
+      "Purity": 0.6414754835807467,
+      "PredictedClusterSizes": [
+        1270,
+        953
+      ]
+    },
+    "BA/0/w/o L_a": {
+      "Dataset": "BA",
+      "Seed": 0,
+      "Variant": "w/o L_a",
+      "ARI": 0.008471359649841432,
+      "Purity": 0.6414754835807467,
+      "PredictedClusterSizes": [
+        1406,
+        817
+      ]
+    },
+    "BA/0/w/o L_c": {
+      "Dataset": "BA",
+      "Seed": 0,
+      "Variant": "w/o L_c",
+      "ARI": 0.13371209194900366,
+      "Purity": 0.6878092667566352,
+      "PredictedClusterSizes": [
+        1466,
+        757
+      ]
+    },
+    "BA/0/w/o L_r": {
+      "Dataset": "BA",
+      "Seed": 0,
+      "Variant": "w/o L_r",
+      "ARI": 0.0,
+      "Purity": 0.6414754835807467,
+      "PredictedClusterSizes": [
+        2223
+      ]
+    },
+    "BA/1/FedVaDE": {
+      "Dataset": "BA",
+      "Seed": 1,
+      "Variant": "FedVaDE",
+      "ARI": 0.02436649550739595,
+      "Purity": 0.5788745387453874,
+      "PredictedClusterSizes": [
+        1387,
+        781
+      ]
+    },
+    "BA/1/w/o L_a": {
+      "Dataset": "BA",
+      "Seed": 1,
+      "Variant": "w/o L_a",
+      "ARI": 0.025532656056571512,
+      "Purity": 0.580719557195572,
+      "PredictedClusterSizes": [
+        1413,
+        755
+      ]
+    },
+    "BA/1/w/o L_c": {
+      "Dataset": "BA",
+      "Seed": 1,
+      "Variant": "w/o L_c",
+      "ARI": 0.26649021525189004,
+      "Purity": 0.7583025830258303,
+      "PredictedClusterSizes": [
+        1390,
+        778
+      ]
+    },
+    "BA/1/w/o L_r": {
+      "Dataset": "BA",
+      "Seed": 1,
+      "Variant": "w/o L_r",
+      "ARI": 0.0,
+      "Purity": 0.518450184501845,
+      "PredictedClusterSizes": [
+        2168
+      ]
+    },
+    "BA/2/FedVaDE": {
+      "Dataset": "BA",
+      "Seed": 2,
+      "Variant": "FedVaDE",
+      "ARI": 0.19250864355708186,
+      "Purity": 0.751342642320086,
+      "PredictedClusterSizes": [
+        1701,
+        161
+      ]
+    },
+    "BA/2/w/o L_a": {
+      "Dataset": "BA",
+      "Seed": 2,
+      "Variant": "w/o L_a",
+      "ARI": 0.1279260895029368,
+      "Purity": 0.7244897959183674,
+      "PredictedClusterSizes": [
+        1751,
+        111
+      ]
+    },
+    "BA/2/w/o L_c": {
+      "Dataset": "BA",
+      "Seed": 2,
+      "Variant": "w/o L_c",
+      "ARI": -0.0005568142174726984,
+      "Purity": 0.664876476906552,
+      "PredictedClusterSizes": [
+        968,
+        894
+      ]
+    },
+    "BA/2/w/o L_r": {
+      "Dataset": "BA",
+      "Seed": 2,
+      "Variant": "w/o L_r",
+      "ARI": 0.0,
+      "Purity": 0.664876476906552,
+      "PredictedClusterSizes": [
+        1862
+      ]
+    },
+    "BA/3/FedVaDE": {
+      "Dataset": "BA",
+      "Seed": 3,
+      "Variant": "FedVaDE",
+      "ARI": 0.20552573959025078,
+      "Purity": 0.7405637840420449,
+      "PredictedClusterSizes": [
+        1730,
+        363
+      ]
+    },
+    "BA/3/w/o L_a": {
+      "Dataset": "BA",
+      "Seed": 3,
+      "Variant": "w/o L_a",
+      "ARI": 0.1705801076806891,
+      "Purity": 0.7290969899665551,
+      "PredictedClusterSizes": [
+        1872,
+        221
+      ]
+    },
+    "BA/3/w/o L_c": {
+      "Dataset": "BA",
+      "Seed": 3,
+      "Variant": "w/o L_c",
+      "ARI": 0.006217538990191194,
+      "Purity": 0.6378404204491162,
+      "PredictedClusterSizes": [
+        1156,
+        937
+      ]
+    },
+    "BA/3/w/o L_r": {
+      "Dataset": "BA",
+      "Seed": 3,
+      "Variant": "w/o L_r",
+      "ARI": 0.0,
+      "Purity": 0.6378404204491162,
+      "PredictedClusterSizes": [
+        2093
+      ]
+    },
+    "BA/4/FedVaDE": {
+      "Dataset": "BA",
+      "Seed": 4,
+      "Variant": "FedVaDE",
+      "ARI": 0.0389365841294726,
+      "Purity": 0.5990606319385141,
+      "PredictedClusterSizes": [
+        1839,
+        503
+      ]
+    },
+    "BA/4/w/o L_a": {
+      "Dataset": "BA",
+      "Seed": 4,
+      "Variant": "w/o L_a",
+      "ARI": 0.015212143970239633,
+      "Purity": 0.5623398804440649,
+      "PredictedClusterSizes": [
+        1805,
+        537
+      ]
+    },
+    "BA/4/w/o L_c": {
+      "Dataset": "BA",
+      "Seed": 4,
+      "Variant": "w/o L_c",
+      "ARI": 0.009399223617889191,
+      "Purity": 0.549530315969257,
+      "PredictedClusterSizes": [
+        1377,
+        965
+      ]
+    },
+    "BA/4/w/o L_r": {
+      "Dataset": "BA",
+      "Seed": 4,
+      "Variant": "w/o L_r",
+      "ARI": 0.0,
+      "Purity": 0.5055508112724167,
+      "PredictedClusterSizes": [
+        2342
+      ]
+    },
+    "BA/5/FedVaDE": {
+      "Dataset": "BA",
+      "Seed": 5,
+      "Variant": "FedVaDE",
+      "ARI": 0.16129708973649123,
+      "Purity": 0.7286302780638517,
+      "PredictedClusterSizes": [
+        1660,
+        282
+      ]
+    },
+    "BA/5/w/o L_a": {
+      "Dataset": "BA",
+      "Seed": 5,
+      "Variant": "w/o L_a",
+      "ARI": 0.1667372563319042,
+      "Purity": 0.7358393408856848,
+      "PredictedClusterSizes": [
+        1718,
+        224
+      ]
+    },
+    "BA/5/w/o L_c": {
+      "Dataset": "BA",
+      "Seed": 5,
+      "Variant": "w/o L_c",
+      "ARI": 0.25070892892869223,
+      "Purity": 0.7523171987641607,
+      "PredictedClusterSizes": [
+        1172,
+        770
+      ]
+    },
+    "BA/5/w/o L_r": {
+      "Dataset": "BA",
+      "Seed": 5,
+      "Variant": "w/o L_r",
+      "ARI": 0.0,
+      "Purity": 0.6678681771369722,
+      "PredictedClusterSizes": [
+        1942
+      ]
+    },
+    "BA/6/FedVaDE": {
+      "Dataset": "BA",
+      "Seed": 6,
+      "Variant": "FedVaDE",
+      "ARI": 0.11971736652887259,
+      "Purity": 0.6734308636149127,
+      "PredictedClusterSizes": [
+        1359,
+        760
+      ]
+    },
+    "BA/6/w/o L_a": {
+      "Dataset": "BA",
+      "Seed": 6,
+      "Variant": "w/o L_a",
+      "ARI": 0.024497291246647415,
+      "Purity": 0.5795186408683342,
+      "PredictedClusterSizes": [
+        1447,
+        672
+      ]
+    },
+    "BA/6/w/o L_c": {
+      "Dataset": "BA",
+      "Seed": 6,
+      "Variant": "w/o L_c",
+      "ARI": 0.15486059024678095,
+      "Purity": 0.6970268994808873,
+      "PredictedClusterSizes": [
+        1161,
+        958
+      ]
+    },
+    "BA/6/w/o L_r": {
+      "Dataset": "BA",
+      "Seed": 6,
+      "Variant": "w/o L_r",
+      "ARI": 0.0,
+      "Purity": 0.5276073619631901,
+      "PredictedClusterSizes": [
+        2119
+      ]
+    },
+    "BA/7/FedVaDE": {
+      "Dataset": "BA",
+      "Seed": 7,
+      "Variant": "FedVaDE",
+      "ARI": 0.034273875658170486,
+      "Purity": 0.594855305466238,
+      "PredictedClusterSizes": [
+        1409,
+        457
+      ]
+    },
+    "BA/7/w/o L_a": {
+      "Dataset": "BA",
+      "Seed": 7,
+      "Variant": "w/o L_a",
+      "ARI": 0.07401317679785047,
+      "Purity": 0.6382636655948553,
+      "PredictedClusterSizes": [
+        1554,
+        312
+      ]
+    },
+    "BA/7/w/o L_c": {
+      "Dataset": "BA",
+      "Seed": 7,
+      "Variant": "w/o L_c",
+      "ARI": 0.002512446277329374,
+      "Purity": 0.5401929260450161,
+      "PredictedClusterSizes": [
+        1723,
+        143
+      ]
+    },
+    "BA/7/w/o L_r": {
+      "Dataset": "BA",
+      "Seed": 7,
+      "Variant": "w/o L_r",
+      "ARI": 0.0,
+      "Purity": 0.5364415862808146,
+      "PredictedClusterSizes": [
+        1866
+      ]
+    },
+    "BA/8/FedVaDE": {
+      "Dataset": "BA",
+      "Seed": 8,
+      "Variant": "FedVaDE",
+      "ARI": 0.03712274745760364,
+      "Purity": 0.5973697521497218,
+      "PredictedClusterSizes": [
+        1598,
+        379
+      ]
+    },
+    "BA/8/w/o L_a": {
+      "Dataset": "BA",
+      "Seed": 8,
+      "Variant": "w/o L_a",
+      "ARI": 0.021606575044132343,
+      "Purity": 0.575113808801214,
+      "PredictedClusterSizes": [
+        1726,
+        251
+      ]
+    },
+    "BA/8/w/o L_c": {
+      "Dataset": "BA",
+      "Seed": 8,
+      "Variant": "w/o L_c",
+      "ARI": 0.0097287202283736,
+      "Purity": 0.5508345978755691,
+      "PredictedClusterSizes": [
+        1340,
+        637
+      ]
+    },
+    "BA/8/w/o L_r": {
+      "Dataset": "BA",
+      "Seed": 8,
+      "Variant": "w/o L_r",
+      "ARI": 0.0,
+      "Purity": 0.5184623166413759,
+      "PredictedClusterSizes": [
+        1977
+      ]
+    },
+    "BA/9/FedVaDE": {
+      "Dataset": "BA",
+      "Seed": 9,
+      "Variant": "FedVaDE",
+      "ARI": 0.044086831250865495,
+      "Purity": 0.6456016177957533,
+      "PredictedClusterSizes": [
+        1139,
+        839
+      ]
+    },
+    "BA/9/w/o L_a": {
+      "Dataset": "BA",
+      "Seed": 9,
+      "Variant": "w/o L_a",
+      "ARI": 0.05599331184541005,
+      "Purity": 0.6456016177957533,
+      "PredictedClusterSizes": [
+        1209,
+        769
+      ]
+    },
+    "BA/9/w/o L_c": {
+      "Dataset": "BA",
+      "Seed": 9,
+      "Variant": "w/o L_c",
+      "ARI": -0.007926550919309132,
+      "Purity": 0.6456016177957533,
+      "PredictedClusterSizes": [
+        1332,
+        646
+      ]
+    },
+    "BA/9/w/o L_r": {
+      "Dataset": "BA",
+      "Seed": 9,
+      "Variant": "w/o L_r",
+      "ARI": 0.0,
+      "Purity": 0.6456016177957533,
+      "PredictedClusterSizes": [
+        1978
+      ]
+    }
+  }
+}
