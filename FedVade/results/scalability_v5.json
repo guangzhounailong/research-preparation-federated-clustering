@@ -1,0 +1,5641 @@
+{
+  "schema_version": 1,
+  "config": {
+    "datasets": [
+      "BC",
+      "BA"
+    ],
+    "client_counts": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900,
+      1000
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "methods": [
+      "kFed",
+      "FFCM-1",
+      "FFCM-2",
+      "OSFSC-1",
+      "OSFSC-2",
+      "NNFC",
+      "FedVaDE"
+    ],
+    "min_samples": 15,
+    "max_samples": 30
+  },
+  "results": {
+    "BC/L100/0/kFed": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 0,
+      "Method": "kFed",
+      "Purity": 0.7490161783996502,
+      "ARI": 0.24763949350539985
+    },
+    "BC/L100/0/FFCM-2": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 0,
+      "Method": "FFCM-2",
+      "Purity": 0.7665063401836467,
+      "ARI": 0.28373307012506616
+    },
+    "BC/L100/0/FFCM-1": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 0,
+      "Method": "FFCM-1",
+      "Purity": 0.8395277656318321,
+      "ARI": 0.460860104670443
+    },
+    "BC/L100/0/NNFC": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 0,
+      "Method": "NNFC",
+      "Purity": 0.7433318758198514,
+      "ARI": 0.23643597502191943
+    },
+    "BC/L100/1/kFed": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 1,
+      "Method": "kFed",
+      "Purity": 0.7721631205673759,
+      "ARI": 0.29307794652874297
+    },
+    "BC/L100/0/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 0,
+      "Method": "OSFSC-1",
+      "Purity": 0.8019239177962396,
+      "ARI": 0.36435415089187895
+    },
+    "BC/L100/1/FFCM-1": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 1,
+      "Method": "FFCM-1",
+      "Purity": 0.8448581560283688,
+      "ARI": 0.4744352892490973
+    },
+    "BC/L100/0/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 0,
+      "Method": "OSFSC-2",
+      "Purity": 0.7691298644512462,
+      "ARI": 0.28939462329230087
+    },
+    "BC/L100/1/FFCM-2": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 1,
+      "Method": "FFCM-2",
+      "Purity": 0.7863475177304965,
+      "ARI": 0.32518143743307554
+    },
+    "BC/L100/1/NNFC": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 1,
+      "Method": "NNFC",
+      "Purity": 0.6817375886524822,
+      "ARI": 0.12549859485829273
+    },
+    "BC/L100/2/kFed": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 2,
+      "Method": "kFed",
+      "Purity": 0.7886140923938404,
+      "ARI": 0.32372733667960035
+    },
+    "BC/L100/1/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 1,
+      "Method": "OSFSC-2",
+      "Purity": 0.7974290780141844,
+      "ARI": 0.35320302143867405
+    },
+    "BC/L100/2/FFCM-1": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 2,
+      "Method": "FFCM-1",
+      "Purity": 0.8805412972468503,
+      "ARI": 0.5765046287513799
+    },
+    "BC/L100/1/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 1,
+      "Method": "OSFSC-1",
+      "Purity": 0.8062943262411347,
+      "ARI": 0.37484010252104955
+    },
+    "BC/L100/2/FFCM-2": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 2,
+      "Method": "FFCM-2",
+      "Purity": 0.8096126924871675,
+      "ARI": 0.3758218996244629
+    },
+    "BC/L100/2/NNFC": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 2,
+      "Method": "NNFC",
+      "Purity": 0.6094260382641157,
+      "ARI": 0.013937274819519936
+    },
+    "BC/L100/3/kFed": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 3,
+      "Method": "kFed",
+      "Purity": 0.7181663837011885,
+      "ARI": 0.19005440489046013
+    },
+    "BC/L100/2/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 2,
+      "Method": "OSFSC-1",
+      "Purity": 0.7741483901073262,
+      "ARI": 0.30030350270285733
+    },
+    "BC/L100/2/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 2,
+      "Method": "OSFSC-2",
+      "Purity": 0.7746150256649557,
+      "ARI": 0.30088805637815885
+    },
+    "BC/L100/3/FFCM-1": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 3,
+      "Method": "FFCM-1",
+      "Purity": 0.8089983022071308,
+      "ARI": 0.3816615425922002
+    },
+    "BC/L100/3/FFCM-2": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 3,
+      "Method": "FFCM-2",
+      "Purity": 0.7279286926994907,
+      "ARI": 0.20748044958565748
+    },
+    "BC/L100/3/NNFC": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 3,
+      "Method": "NNFC",
+      "Purity": 0.532258064516129,
+      "ARI": 0.003778770348578772
+    },
+    "BC/L100/4/kFed": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 4,
+      "Method": "kFed",
+      "Purity": 0.7723469837076178,
+      "ARI": 0.2903726675897515
+    },
+    "BC/L100/3/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 3,
+      "Method": "OSFSC-1",
+      "Purity": 0.7784380305602716,
+      "ARI": 0.3098185187725876
+    },
+    "BC/L100/4/FFCM-1": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 4,
+      "Method": "FFCM-1",
+      "Purity": 0.8661382650814619,
+      "ARI": 0.5343563872677927
+    },
+    "BC/L100/3/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 3,
+      "Method": "OSFSC-2",
+      "Purity": 0.7767402376910016,
+      "ARI": 0.30604666554748416
+    },
+    "BC/L100/4/FFCM-2": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 4,
+      "Method": "FFCM-2",
+      "Purity": 0.8014090708938794,
+      "ARI": 0.3586682899546615
+    },
+    "BC/L100/4/NNFC": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 4,
+      "Method": "NNFC",
+      "Purity": 0.5984147952443857,
+      "ARI": 0.017748309292910446
+    },
+    "BC/L100/4/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 4,
+      "Method": "OSFSC-2",
+      "Purity": 0.7912813738441216,
+      "ARI": 0.3389098617105507
+    },
+    "BC/L100/4/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 4,
+      "Method": "OSFSC-1",
+      "Purity": 0.8044914134742405,
+      "ARI": 0.3705640313525365
+    },
+    "BC/L100/0/FedVaDE": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 0,
+      "Method": "FedVaDE",
+      "Purity": 0.7818102317446436,
+      "ARI": 0.3173223480156389
+    },
+    "BC/L100/1/FedVaDE": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 1,
+      "Method": "FedVaDE",
+      "Purity": 0.8608156028368794,
+      "ARI": 0.5205203647432463
+    },
+    "BC/L100/2/FedVaDE": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 2,
+      "Method": "FedVaDE",
+      "Purity": 0.8922071861875875,
+      "ARI": 0.613802342359914
+    },
+    "BC/L100/3/FedVaDE": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 3,
+      "Method": "FedVaDE",
+      "Purity": 0.7958404074702886,
+      "ARI": 0.349814952635072
+    },
+    "BC/L100/4/FedVaDE": {
+      "Dataset": "BC",
+      "L": 100,
+      "Seed": 4,
+      "Method": "FedVaDE",
+      "Purity": 0.9114927344782034,
+      "ARI": 0.6770909099264524
+    },
+    "BC/L200/0/kFed": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 0,
+      "Method": "kFed",
+      "Purity": 0.768370607028754,
+      "ARI": 0.28212759337530174
+    },
+    "BC/L200/0/FFCM-2": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 0,
+      "Method": "FFCM-2",
+      "Purity": 0.7743039707895938,
+      "ARI": 0.29533593583129447
+    },
+    "BC/L200/0/FFCM-1": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 0,
+      "Method": "FFCM-1",
+      "Purity": 0.8617069831127339,
+      "ARI": 0.5215197447108921
+    },
+    "BC/L200/0/NNFC": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 0,
+      "Method": "NNFC",
+      "Purity": 0.7866271109082611,
+      "ARI": 0.32363551267376767
+    },
+    "BC/L200/1/kFed": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 1,
+      "Method": "kFed",
+      "Purity": 0.8017977528089888,
+      "ARI": 0.35555411212414123
+    },
+    "BC/L200/1/FFCM-1": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 1,
+      "Method": "FFCM-1",
+      "Purity": 0.8721348314606742,
+      "ARI": 0.5505856076707222
+    },
+    "BC/L200/0/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 0,
+      "Method": "OSFSC-1",
+      "Purity": 0.786855317206755,
+      "ARI": 0.3289939697016078
+    },
+    "BC/L200/0/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 0,
+      "Method": "OSFSC-2",
+      "Purity": 0.7590141487905067,
+      "ARI": 0.26708567281573775
+    },
+    "BC/L200/1/FFCM-2": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 1,
+      "Method": "FFCM-2",
+      "Purity": 0.8060674157303371,
+      "ARI": 0.366325277743448
+    },
+    "BC/L200/1/NNFC": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 1,
+      "Method": "NNFC",
+      "Purity": 0.8130337078651685,
+      "ARI": 0.3843607468452729
+    },
+    "BC/L200/2/kFed": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 2,
+      "Method": "kFed",
+      "Purity": 0.7508379888268156,
+      "ARI": 0.24984797755581595
+    },
+    "BC/L200/1/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 1,
+      "Method": "OSFSC-1",
+      "Purity": 0.8058426966292135,
+      "ARI": 0.37357713143323906
+    },
+    "BC/L200/2/FFCM-1": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 2,
+      "Method": "FFCM-1",
+      "Purity": 0.8446927374301676,
+      "ARI": 0.47463526206664675
+    },
+    "BC/L200/1/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 1,
+      "Method": "OSFSC-2",
+      "Purity": 0.7970786516853933,
+      "ARI": 0.3521575720848839
+    },
+    "BC/L200/2/FFCM-2": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 2,
+      "Method": "FFCM-2",
+      "Purity": 0.7617877094972068,
+      "ARI": 0.2724750623597598
+    },
+    "BC/L200/2/NNFC": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 2,
+      "Method": "NNFC",
+      "Purity": 0.7671508379888268,
+      "ARI": 0.2839040697035669
+    },
+    "BC/L200/3/kFed": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 3,
+      "Method": "kFed",
+      "Purity": 0.7475966912586631,
+      "ARI": 0.2438095476620975
+    },
+    "BC/L200/2/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 2,
+      "Method": "OSFSC-2",
+      "Purity": 0.7736312849162011,
+      "ARI": 0.29914462627472327
+    },
+    "BC/L200/3/FFCM-1": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 3,
+      "Method": "FFCM-1",
+      "Purity": 0.837245696400626,
+      "ARI": 0.45441184928526407
+    },
+    "BC/L200/2/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 2,
+      "Method": "OSFSC-1",
+      "Purity": 0.7903910614525139,
+      "ARI": 0.33705972611509133
+    },
+    "BC/L200/3/FFCM-2": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 3,
+      "Method": "FFCM-2",
+      "Purity": 0.7607869438855355,
+      "ARI": 0.2707893874164859
+    },
+    "BC/L200/3/NNFC": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 3,
+      "Method": "NNFC",
+      "Purity": 0.5776883523362396,
+      "ARI": 0.019868066129568034
+    },
+    "BC/L200/4/kFed": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 4,
+      "Method": "kFed",
+      "Purity": 0.7611372285650324,
+      "ARI": 0.27022325155388643
+    },
+    "BC/L200/3/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 3,
+      "Method": "OSFSC-1",
+      "Purity": 0.7730829420970265,
+      "ARI": 0.2981287103574807
+    },
+    "BC/L200/3/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 3,
+      "Method": "OSFSC-2",
+      "Purity": 0.7623518891124524,
+      "ARI": 0.27511583598663847
+    },
+    "BC/L200/4/FFCM-1": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 4,
+      "Method": "FFCM-1",
+      "Purity": 0.8569509738079247,
+      "ARI": 0.5088693355262329
+    },
+    "BC/L200/4/FFCM-2": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 4,
+      "Method": "FFCM-2",
+      "Purity": 0.7754645175733155,
+      "ARI": 0.30130486064701184
+    },
+    "BC/L200/4/NNFC": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 4,
+      "Method": "NNFC",
+      "Purity": 0.5764495186926348,
+      "ARI": 0.014502595357564362
+    },
+    "BC/L200/4/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 4,
+      "Method": "OSFSC-2",
+      "Purity": 0.7819565704051936,
+      "ARI": 0.31747395304063347
+    },
+    "BC/L200/4/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 4,
+      "Method": "OSFSC-1",
+      "Purity": 0.7871054398925453,
+      "ARI": 0.3292422676169358
+    },
+    "BC/L200/0/FedVaDE": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 0,
+      "Method": "FedVaDE",
+      "Purity": 0.7503423094477407,
+      "ARI": 0.244472431834249
+    },
+    "BC/L200/1/FedVaDE": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 1,
+      "Method": "FedVaDE",
+      "Purity": 0.8015730337078651,
+      "ARI": 0.3568677170500148
+    },
+    "BC/L200/2/FedVaDE": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 2,
+      "Method": "FedVaDE",
+      "Purity": 0.7555307262569833,
+      "ARI": 0.25942905631929125
+    },
+    "BC/L200/3/FedVaDE": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 3,
+      "Method": "FedVaDE",
+      "Purity": 0.8826291079812206,
+      "ARI": 0.5854872762612254
+    },
+    "BC/L200/4/FedVaDE": {
+      "Dataset": "BC",
+      "L": 200,
+      "Seed": 4,
+      "Method": "FedVaDE",
+      "Purity": 0.8943362435639132,
+      "ARI": 0.6218169040896742
+    },
+    "BC/L300/0/kFed": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 0,
+      "Method": "kFed",
+      "Purity": 0.7503037667071689,
+      "ARI": 0.24669595332382374
+    },
+    "BC/L300/0/FFCM-2": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 0,
+      "Method": "FFCM-2",
+      "Purity": 0.7732381530984204,
+      "ARI": 0.2954876624154312
+    },
+    "BC/L300/0/FFCM-1": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 0,
+      "Method": "FFCM-1",
+      "Purity": 0.8506986634264885,
+      "ARI": 0.4908618066367196
+    },
+    "BC/L300/0/NNFC": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 0,
+      "Method": "NNFC",
+      "Purity": 0.5610571081409478,
+      "ARI": 0.001629839232075208
+    },
+    "BC/L300/1/kFed": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 1,
+      "Method": "kFed",
+      "Purity": 0.78389518622111,
+      "ARI": 0.31615203053133595
+    },
+    "BC/L300/0/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 0,
+      "Method": "OSFSC-1",
+      "Purity": 0.7923754556500607,
+      "ARI": 0.34162703501724295
+    },
+    "BC/L300/1/FFCM-1": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 1,
+      "Method": "FFCM-1",
+      "Purity": 0.861180627116149,
+      "ARI": 0.5195984689157459
+    },
+    "BC/L300/0/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 0,
+      "Method": "OSFSC-2",
+      "Purity": 0.761543134872418,
+      "ARI": 0.27235240265530447
+    },
+    "BC/L300/1/FFCM-2": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 1,
+      "Method": "FFCM-2",
+      "Purity": 0.8056823200353305,
+      "ARI": 0.36881524712665
+    },
+    "BC/L300/1/NNFC": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 1,
+      "Method": "NNFC",
+      "Purity": 0.7625496834977182,
+      "ARI": 0.2680768101632807
+    },
+    "BC/L300/2/kFed": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 2,
+      "Method": "kFed",
+      "Purity": 0.766755634638197,
+      "ARI": 0.2808233151323118
+    },
+    "BC/L300/2/FFCM-1": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 2,
+      "Method": "FFCM-1",
+      "Purity": 0.8570581257413997,
+      "ARI": 0.508794003231323
+    },
+    "BC/L300/1/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 1,
+      "Method": "OSFSC-2",
+      "Purity": 0.7674076254968349,
+      "ARI": 0.28445620190238036
+    },
+    "BC/L300/1/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 1,
+      "Method": "OSFSC-1",
+      "Purity": 0.7812453996761372,
+      "ARI": 0.31615362207799713
+    },
+    "BC/L300/2/FFCM-2": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 2,
+      "Method": "FFCM-2",
+      "Purity": 0.7792111506524317,
+      "ARI": 0.3084660537365374
+    },
+    "BC/L300/2/NNFC": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 2,
+      "Method": "NNFC",
+      "Purity": 0.7952253855278766,
+      "ARI": 0.3457857094617108
+    },
+    "BC/L300/3/kFed": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 3,
+      "Method": "kFed",
+      "Purity": 0.7482602118003026,
+      "ARI": 0.24552688779452606
+    },
+    "BC/L300/3/FFCM-1": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 3,
+      "Method": "FFCM-1",
+      "Purity": 0.8322239031770046,
+      "ARI": 0.44109964591924766
+    },
+    "BC/L300/2/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 2,
+      "Method": "OSFSC-2",
+      "Purity": 0.7732799525504152,
+      "ARI": 0.29814721328945293
+    },
+    "BC/L300/2/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 2,
+      "Method": "OSFSC-1",
+      "Purity": 0.7864768683274022,
+      "ARI": 0.32816368735972734
+    },
+    "BC/L300/3/FFCM-2": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 3,
+      "Method": "FFCM-2",
+      "Purity": 0.7535552193645991,
+      "ARI": 0.2562022073994207
+    },
+    "BC/L300/3/NNFC": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 3,
+      "Method": "NNFC",
+      "Purity": 0.5524962178517397,
+      "ARI": 0.007513436391139603
+    },
+    "BC/L300/4/kFed": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 4,
+      "Method": "kFed",
+      "Purity": 0.779154845453188,
+      "ARI": 0.3024268551481655
+    },
+    "BC/L300/4/FFCM-1": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 4,
+      "Method": "FFCM-1",
+      "Purity": 0.8745707032999851,
+      "ARI": 0.5585846086755527
+    },
+    "BC/L300/3/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 3,
+      "Method": "OSFSC-2",
+      "Purity": 0.7570347957639939,
+      "ARI": 0.2640417856461707
+    },
+    "BC/L300/3/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 3,
+      "Method": "OSFSC-1",
+      "Purity": 0.7704992435703479,
+      "ARI": 0.2925472863447678
+    },
+    "BC/L300/4/FFCM-2": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 4,
+      "Method": "FFCM-2",
+      "Purity": 0.7982678811408093,
+      "ARI": 0.3481977611365191
+    },
+    "BC/L300/4/NNFC": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 4,
+      "Method": "NNFC",
+      "Purity": 0.6063909213080484,
+      "ARI": 0.013850969013206461
+    },
+    "BC/L300/4/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 4,
+      "Method": "OSFSC-2",
+      "Purity": 0.7876661191578319,
+      "ARI": 0.33039308859453725
+    },
+    "BC/L300/4/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 4,
+      "Method": "OSFSC-1",
+      "Purity": 0.7903538898014036,
+      "ARI": 0.3368715381077654
+    },
+    "BC/L300/0/FedVaDE": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 0,
+      "Method": "FedVaDE",
+      "Purity": 0.5684993924665857,
+      "ARI": 0.005932569799582944
+    },
+    "BC/L300/1/FedVaDE": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 1,
+      "Method": "FedVaDE",
+      "Purity": 0.7303106138672163,
+      "ARI": 0.21182941087897666
+    },
+    "BC/L300/2/FedVaDE": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 2,
+      "Method": "FedVaDE",
+      "Purity": 0.873220640569395,
+      "ARI": 0.5562009010970644
+    },
+    "BC/L300/3/FedVaDE": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 3,
+      "Method": "FedVaDE",
+      "Purity": 0.8729198184568835,
+      "ARI": 0.5560501445544278
+    },
+    "BC/L300/4/FedVaDE": {
+      "Dataset": "BC",
+      "L": 300,
+      "Seed": 4,
+      "Method": "FedVaDE",
+      "Purity": 0.6099746154994774,
+      "ARI": 0.038487262267115095
+    },
+    "BC/L400/0/kFed": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 0,
+      "Method": "kFed",
+      "Purity": 0.7653377630121816,
+      "ARI": 0.2776531381196552
+    },
+    "BC/L400/0/FFCM-2": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 0,
+      "Method": "FFCM-2",
+      "Purity": 0.7795127353266889,
+      "ARI": 0.3090650326073411
+    },
+    "BC/L400/0/FFCM-1": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 0,
+      "Method": "FFCM-1",
+      "Purity": 0.8609080841638981,
+      "ARI": 0.5198694834500001
+    },
+    "BC/L400/0/NNFC": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 0,
+      "Method": "NNFC",
+      "Purity": 0.5723145071982282,
+      "ARI": 0.0062488736272612415
+    },
+    "BC/L400/1/kFed": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 1,
+      "Method": "kFed",
+      "Purity": 0.7624708365737141,
+      "ARI": 0.2720673112989893
+    },
+    "BC/L400/1/FFCM-1": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 1,
+      "Method": "FFCM-1",
+      "Purity": 0.8544606154871681,
+      "ARI": 0.5015152296396475
+    },
+    "BC/L400/0/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 0,
+      "Method": "OSFSC-1",
+      "Purity": 0.8054263565891473,
+      "ARI": 0.37300302553433634
+    },
+    "BC/L400/0/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 0,
+      "Method": "OSFSC-2",
+      "Purity": 0.797452934662237,
+      "ARI": 0.3537238622244148
+    },
+    "BC/L400/1/FFCM-2": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 1,
+      "Method": "FFCM-2",
+      "Purity": 0.7833574047328075,
+      "ARI": 0.3183274714867394
+    },
+    "BC/L400/1/NNFC": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 1,
+      "Method": "NNFC",
+      "Purity": 0.5904899455616043,
+      "ARI": 0.021153429706404586
+    },
+    "BC/L400/2/kFed": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 2,
+      "Method": "kFed",
+      "Purity": 0.7999553720852394,
+      "ARI": 0.3517233555555775
+    },
+    "BC/L400/2/FFCM-1": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 2,
+      "Method": "FFCM-1",
+      "Purity": 0.8769385250474172,
+      "ARI": 0.5655749837492486
+    },
+    "BC/L400/1/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 1,
+      "Method": "OSFSC-2",
+      "Purity": 0.8030218864570603,
+      "ARI": 0.36694138532653375
+    },
+    "BC/L400/1/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 1,
+      "Method": "OSFSC-1",
+      "Purity": 0.8093545161648705,
+      "ARI": 0.38257719602890516
+    },
+    "BC/L400/2/FFCM-2": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 2,
+      "Method": "FFCM-2",
+      "Purity": 0.8028561865446837,
+      "ARI": 0.3589659803621009
+    },
+    "BC/L400/2/NNFC": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 2,
+      "Method": "NNFC",
+      "Purity": 0.6167577819926364,
+      "ARI": 0.022320623896152886
+    },
+    "BC/L400/3/kFed": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 3,
+      "Method": "kFed",
+      "Purity": 0.7666554697122383,
+      "ARI": 0.28219292254467276
+    },
+    "BC/L400/3/FFCM-1": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 3,
+      "Method": "FFCM-1",
+      "Purity": 0.8542156533422909,
+      "ARI": 0.5011735498816893
+    },
+    "BC/L400/2/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 2,
+      "Method": "OSFSC-2",
+      "Purity": 0.8063148499386367,
+      "ARI": 0.3741939656791397
+    },
+    "BC/L400/2/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 2,
+      "Method": "OSFSC-1",
+      "Purity": 0.8182528171371193,
+      "ARI": 0.40465625275609624
+    },
+    "BC/L400/3/FFCM-2": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 3,
+      "Method": "FFCM-2",
+      "Purity": 0.7742693987235472,
+      "ARI": 0.29883054167944073
+    },
+    "BC/L400/3/NNFC": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 3,
+      "Method": "NNFC",
+      "Purity": 0.7520994289553241,
+      "ARI": 0.25165703131703576
+    },
+    "BC/L400/4/kFed": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 4,
+      "Method": "kFed",
+      "Purity": 0.7701366514831686,
+      "ARI": 0.2892679050841239
+    },
+    "BC/L400/4/FFCM-1": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 4,
+      "Method": "FFCM-1",
+      "Purity": 0.8516831463170759,
+      "ARI": 0.4938452638569417
+    },
+    "BC/L400/3/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 3,
+      "Method": "OSFSC-2",
+      "Purity": 0.8013660284402643,
+      "ARI": 0.3631116618167919
+    },
+    "BC/L400/3/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 3,
+      "Method": "OSFSC-1",
+      "Purity": 0.7921845258089799,
+      "ARI": 0.34109125393058876
+    },
+    "BC/L400/4/FFCM-2": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 4,
+      "Method": "FFCM-2",
+      "Purity": 0.7856904788356849,
+      "ARI": 0.32423721875452444
+    },
+    "BC/L400/4/NNFC": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 4,
+      "Method": "NNFC",
+      "Purity": 0.6567048105766026,
+      "ARI": 0.091733405615159
+    },
+    "BC/L400/4/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 4,
+      "Method": "OSFSC-1",
+      "Purity": 0.8086879235640484,
+      "ARI": 0.38103593114903667
+    },
+    "BC/L400/4/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 4,
+      "Method": "OSFSC-2",
+      "Purity": 0.7732474169536718,
+      "ARI": 0.2979561190218776
+    },
+    "BC/L400/0/FedVaDE": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 0,
+      "Method": "FedVaDE",
+      "Purity": 0.7538205980066445,
+      "ARI": 0.2540716669053921
+    },
+    "BC/L400/1/FedVaDE": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 1,
+      "Method": "FedVaDE",
+      "Purity": 0.8669036773691812,
+      "ARI": 0.5375582259816281
+    },
+    "BC/L400/2/FedVaDE": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 2,
+      "Method": "FedVaDE",
+      "Purity": 0.8908847484101305,
+      "ARI": 0.6089594500380169
+    },
+    "BC/L400/3/FedVaDE": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 3,
+      "Method": "FedVaDE",
+      "Purity": 0.8436905161795991,
+      "ARI": 0.47164713447575807
+    },
+    "BC/L400/4/FedVaDE": {
+      "Dataset": "BC",
+      "L": 400,
+      "Seed": 4,
+      "Method": "FedVaDE",
+      "Purity": 0.7830241084323964,
+      "ARI": 0.3202249272466324
+    },
+    "BC/L500/0/kFed": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 0,
+      "Method": "kFed",
+      "Purity": 0.7788351396598819,
+      "ARI": 0.30193013737836943
+    },
+    "BC/L500/0/FFCM-2": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 0,
+      "Method": "FFCM-2",
+      "Purity": 0.797691426557406,
+      "ARI": 0.34698680656041353
+    },
+    "BC/L500/0/FFCM-1": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 0,
+      "Method": "FFCM-1",
+      "Purity": 0.868270332187858,
+      "ARI": 0.5397686104806617
+    },
+    "BC/L500/0/NNFC": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 0,
+      "Method": "NNFC",
+      "Purity": 0.5930919023702529,
+      "ARI": 0.0018204275789467077
+    },
+    "BC/L500/1/kFed": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 1,
+      "Method": "kFed",
+      "Purity": 0.7615322363096844,
+      "ARI": 0.27043144641936695
+    },
+    "BC/L500/1/FFCM-1": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 1,
+      "Method": "FFCM-1",
+      "Purity": 0.8545994065281899,
+      "ARI": 0.5020131249254268
+    },
+    "BC/L500/0/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 0,
+      "Method": "OSFSC-1",
+      "Purity": 0.7926689576174112,
+      "ARI": 0.34197647293928585
+    },
+    "BC/L500/0/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 0,
+      "Method": "OSFSC-2",
+      "Purity": 0.7823596792668958,
+      "ARI": 0.31720850865257827
+    },
+    "BC/L500/1/FFCM-2": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 1,
+      "Method": "FFCM-2",
+      "Purity": 0.7811347900368671,
+      "ARI": 0.31354503147929913
+    },
+    "BC/L500/1/NNFC": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 1,
+      "Method": "NNFC",
+      "Purity": 0.5970686089380451,
+      "ARI": 0.027556391149584587
+    },
+    "BC/L500/2/kFed": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 2,
+      "Method": "kFed",
+      "Purity": 0.7651220374955784,
+      "ARI": 0.2787592380442327
+    },
+    "BC/L500/2/FFCM-1": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 2,
+      "Method": "FFCM-1",
+      "Purity": 0.8515210470463389,
+      "ARI": 0.4934936988980804
+    },
+    "BC/L500/1/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 1,
+      "Method": "OSFSC-2",
+      "Purity": 0.8144950993615682,
+      "ARI": 0.3955319139414387
+    },
+    "BC/L500/1/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 1,
+      "Method": "OSFSC-1",
+      "Purity": 0.8146749393040195,
+      "ARI": 0.3959829444039868
+    },
+    "BC/L500/2/FFCM-2": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 2,
+      "Method": "FFCM-2",
+      "Purity": 0.7821896002829855,
+      "ARI": 0.316507159040475
+    },
+    "BC/L500/2/NNFC": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 2,
+      "Method": "NNFC",
+      "Purity": 0.5898478952953661,
+      "ARI": 0.023958901060176282
+    },
+    "BC/L500/3/kFed": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 3,
+      "Method": "kFed",
+      "Purity": 0.7519957424161788,
+      "ARI": 0.2534294266402734
+    },
+    "BC/L500/3/FFCM-1": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 3,
+      "Method": "FFCM-1",
+      "Purity": 0.8260599609721483,
+      "ARI": 0.4250104148820012
+    },
+    "BC/L500/3/FFCM-2": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 3,
+      "Method": "FFCM-2",
+      "Purity": 0.7669859854532552,
+      "ARI": 0.2846247134836687
+    },
+    "BC/L500/2/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 2,
+      "Method": "OSFSC-2",
+      "Purity": 0.7805093738945879,
+      "ARI": 0.31448622994704983
+    },
+    "BC/L500/2/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 2,
+      "Method": "OSFSC-1",
+      "Purity": 0.7938627520339583,
+      "ARI": 0.34533257938324946
+    },
+    "BC/L500/3/NNFC": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 3,
+      "Method": "NNFC",
+      "Purity": 0.5539293950682987,
+      "ARI": 0.00952048315150548
+    },
+    "BC/L500/4/kFed": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 4,
+      "Method": "kFed",
+      "Purity": 0.7621354946700731,
+      "ARI": 0.26982033848377407
+    },
+    "BC/L500/4/FFCM-1": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 4,
+      "Method": "FFCM-1",
+      "Purity": 0.8611576072592723,
+      "ARI": 0.5203312370577674
+    },
+    "BC/L500/3/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 3,
+      "Method": "OSFSC-1",
+      "Purity": 0.7758559517473833,
+      "ARI": 0.3043168111160707
+    },
+    "BC/L500/3/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 3,
+      "Method": "OSFSC-2",
+      "Purity": 0.768493879723257,
+      "ARI": 0.28827779045940755
+    },
+    "BC/L500/4/FFCM-2": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 4,
+      "Method": "FFCM-2",
+      "Purity": 0.7838956920095146,
+      "ARI": 0.31832021995975357
+    },
+    "BC/L500/4/NNFC": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 4,
+      "Method": "NNFC",
+      "Purity": 0.5849704871817462,
+      "ARI": 0.011988590628491226
+    },
+    "BC/L500/4/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 4,
+      "Method": "OSFSC-2",
+      "Purity": 0.7748216016210026,
+      "ARI": 0.30126412960598564
+    },
+    "BC/L500/4/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 4,
+      "Method": "OSFSC-1",
+      "Purity": 0.7809003612016563,
+      "ARI": 0.31517788077016307
+    },
+    "BC/L500/0/FedVaDE": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 0,
+      "Method": "FedVaDE",
+      "Purity": 0.9140893470790378,
+      "ARI": 0.68476775733502
+    },
+    "BC/L500/1/FedVaDE": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 1,
+      "Method": "FedVaDE",
+      "Purity": 0.9274345832209334,
+      "ARI": 0.7307330795747463
+    },
+    "BC/L500/2/FedVaDE": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 2,
+      "Method": "FedVaDE",
+      "Purity": 0.9137778563848603,
+      "ARI": 0.684819585898065
+    },
+    "BC/L500/3/FedVaDE": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 3,
+      "Method": "FedVaDE",
+      "Purity": 0.7690260777009047,
+      "ARI": 0.28903220317844003
+    },
+    "BC/L500/4/FedVaDE": {
+      "Dataset": "BC",
+      "L": 500,
+      "Seed": 4,
+      "Method": "FedVaDE",
+      "Purity": 0.7021407805479694,
+      "ARI": 0.1552808537060876
+    },
+    "BC/L600/0/kFed": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 0,
+      "Method": "kFed",
+      "Purity": 0.7673720546300465,
+      "ARI": 0.28090048255246536
+    },
+    "BC/L600/0/FFCM-2": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 0,
+      "Method": "FFCM-2",
+      "Purity": 0.7895092300765421,
+      "ARI": 0.3312218825638793
+    },
+    "BC/L600/0/FFCM-1": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 0,
+      "Method": "FFCM-1",
+      "Purity": 0.8613987693231278,
+      "ARI": 0.5209567492838673
+    },
+    "BC/L600/0/NNFC": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 0,
+      "Method": "NNFC",
+      "Purity": 0.5715893741557857,
+      "ARI": 0.0015646554256868658
+    },
+    "BC/L600/1/kFed": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 1,
+      "Method": "kFed",
+      "Purity": 0.7511088113542282,
+      "ARI": 0.2508231884945398
+    },
+    "BC/L600/1/FFCM-1": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 1,
+      "Method": "FFCM-1",
+      "Purity": 0.847649319929036,
+      "ARI": 0.48301620598390793
+    },
+    "BC/L600/0/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 0,
+      "Method": "OSFSC-2",
+      "Purity": 0.7865826204412427,
+      "ARI": 0.32785165434437885
+    },
+    "BC/L600/0/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 0,
+      "Method": "OSFSC-1",
+      "Purity": 0.8032417829806393,
+      "ARI": 0.3675595601662792
+    },
+    "BC/L600/1/FFCM-2": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 1,
+      "Method": "FFCM-2",
+      "Purity": 0.769589000591366,
+      "ARI": 0.2895452345817163
+    },
+    "BC/L600/1/NNFC": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 1,
+      "Method": "NNFC",
+      "Purity": 0.7806771141336487,
+      "ARI": 0.3140785854800745
+    },
+    "BC/L600/2/kFed": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 2,
+      "Method": "kFed",
+      "Purity": 0.7762139857048117,
+      "ARI": 0.2990775803904563
+    },
+    "BC/L600/2/FFCM-1": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 2,
+      "Method": "FFCM-1",
+      "Purity": 0.8729644094024022,
+      "ARI": 0.5547557302540395
+    },
+    "BC/L600/1/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 1,
+      "Method": "OSFSC-2",
+      "Purity": 0.787551744529864,
+      "ARI": 0.3306422268445087
+    },
+    "BC/L600/2/FFCM-2": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 2,
+      "Method": "FFCM-2",
+      "Purity": 0.7978778277208753,
+      "ARI": 0.35004742829709445
+    },
+    "BC/L600/1/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 1,
+      "Method": "OSFSC-1",
+      "Purity": 0.5374039030159669,
+      "ARI": 4.765514241916422e-05
+    },
+    "BC/L600/2/NNFC": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 2,
+      "Method": "NNFC",
+      "Purity": 0.7492447129909365,
+      "ARI": 0.24065762595341356
+    },
+    "BC/L600/3/kFed": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 3,
+      "Method": "kFed",
+      "Purity": 0.7556523698640427,
+      "ARI": 0.25759246590007645
+    },
+    "BC/L600/3/FFCM-1": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 3,
+      "Method": "FFCM-1",
+      "Purity": 0.8567565537444602,
+      "ARI": 0.5080452105624498
+    },
+    "BC/L600/2/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 2,
+      "Method": "OSFSC-2",
+      "Purity": 0.7964777835089529,
+      "ARI": 0.35050172176548017
+    },
+    "BC/L600/2/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 2,
+      "Method": "OSFSC-1",
+      "Purity": 0.8056886006926535,
+      "ARI": 0.3734714214785921
+    },
+    "BC/L600/3/FFCM-2": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 3,
+      "Method": "FFCM-2",
+      "Purity": 0.773229174491099,
+      "ARI": 0.2953763393607186
+    },
+    "BC/L600/3/NNFC": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 3,
+      "Method": "NNFC",
+      "Purity": 0.5747765342146773,
+      "ARI": 0.009424244106798485
+    },
+    "BC/L600/4/kFed": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 4,
+      "Method": "kFed",
+      "Purity": 0.769904876039248,
+      "ARI": 0.28747995788168396
+    },
+    "BC/L600/4/FFCM-1": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 4,
+      "Method": "FFCM-1",
+      "Purity": 0.8501984870047188,
+      "ARI": 0.48917956893481235
+    },
+    "BC/L600/4/FFCM-2": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 4,
+      "Method": "FFCM-2",
+      "Purity": 0.7894539734851322,
+      "ARI": 0.3319310296380729
+    },
+    "BC/L600/3/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 3,
+      "Method": "OSFSC-2",
+      "Purity": 0.8091339292420942,
+      "ARI": 0.38208744447841303
+    },
+    "BC/L600/3/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 3,
+      "Method": "OSFSC-1",
+      "Purity": 0.811011792984301,
+      "ARI": 0.386759653032173
+    },
+    "BC/L600/4/NNFC": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 4,
+      "Method": "NNFC",
+      "Purity": 0.6015279754325519,
+      "ARI": 0.02809927102297824
+    },
+    "BC/L600/4/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 4,
+      "Method": "OSFSC-1",
+      "Purity": 0.7951464309789529,
+      "ARI": 0.34797713658764984
+    },
+    "BC/L600/4/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 4,
+      "Method": "OSFSC-2",
+      "Purity": 0.7922253014755449,
+      "ARI": 0.3408857505363113
+    },
+    "BC/L600/0/FedVaDE": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 0,
+      "Method": "FedVaDE",
+      "Purity": 0.8538946420531293,
+      "ARI": 0.49920680341318313
+    },
+    "BC/L600/1/FedVaDE": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 1,
+      "Method": "FedVaDE",
+      "Purity": 0.8741129509166173,
+      "ARI": 0.5596541772928993
+    },
+    "BC/L600/2/FedVaDE": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 2,
+      "Method": "FedVaDE",
+      "Purity": 0.9153341684474247,
+      "ARI": 0.689292882635885
+    },
+    "BC/L600/3/FedVaDE": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 3,
+      "Method": "FedVaDE",
+      "Purity": 0.7989934650341771,
+      "ARI": 0.35707364595531405
+    },
+    "BC/L600/4/FedVaDE": {
+      "Dataset": "BC",
+      "L": 600,
+      "Seed": 4,
+      "Method": "FedVaDE",
+      "Purity": 0.8134971163208748,
+      "ARI": 0.39303203815628035
+    },
+    "BC/L700/0/kFed": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 0,
+      "Method": "kFed",
+      "Purity": 0.7734067171180187,
+      "ARI": 0.2949312038571674
+    },
+    "BC/L700/0/FFCM-2": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 0,
+      "Method": "FFCM-2",
+      "Purity": 0.7866658327600226,
+      "ARI": 0.325152986924616
+    },
+    "BC/L700/0/FFCM-1": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 0,
+      "Method": "FFCM-1",
+      "Purity": 0.8547751579210707,
+      "ARI": 0.5020994218754162
+    },
+    "BC/L700/0/NNFC": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 0,
+      "Method": "NNFC",
+      "Purity": 0.6007880417787229,
+      "ARI": 0.026467302334307843
+    },
+    "BC/L700/1/kFed": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 1,
+      "Method": "kFed",
+      "Purity": 0.7738782763216349,
+      "ARI": 0.29635633073364337
+    },
+    "BC/L700/1/FFCM-1": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 1,
+      "Method": "FFCM-1",
+      "Purity": 0.8568890017135241,
+      "ARI": 0.508276975957872
+    },
+    "BC/L700/0/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 0,
+      "Method": "OSFSC-2",
+      "Purity": 0.7675276752767528,
+      "ARI": 0.2855347462151131
+    },
+    "BC/L700/0/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 0,
+      "Method": "OSFSC-1",
+      "Purity": 0.7881668647194946,
+      "ARI": 0.3319872435501637
+    },
+    "BC/L700/1/FFCM-2": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 1,
+      "Method": "FFCM-2",
+      "Purity": 0.7936155359522752,
+      "ARI": 0.3418468725653043
+    },
+    "BC/L700/1/NNFC": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 1,
+      "Method": "NNFC",
+      "Purity": 0.6279114044551628,
+      "ARI": 0.05430163153016363
+    },
+    "BC/L700/2/kFed": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 2,
+      "Method": "kFed",
+      "Purity": 0.767888636936256,
+      "ARI": 0.282838656564798
+    },
+    "BC/L700/2/FFCM-1": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 2,
+      "Method": "FFCM-1",
+      "Purity": 0.8569538926681783,
+      "ARI": 0.5083479443972898
+    },
+    "BC/L700/2/FFCM-2": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 2,
+      "Method": "FFCM-2",
+      "Purity": 0.786533131771227,
+      "ARI": 0.3249123599441413
+    },
+    "BC/L700/1/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 1,
+      "Method": "OSFSC-2",
+      "Purity": 0.7964714095322714,
+      "ARI": 0.35114959243915955
+    },
+    "BC/L700/1/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 1,
+      "Method": "OSFSC-1",
+      "Purity": 0.5624167036872502,
+      "ARI": -2.0169656316851757e-05
+    },
+    "BC/L700/2/NNFC": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 2,
+      "Method": "NNFC",
+      "Purity": 0.5704207608969514,
+      "ARI": 0.0036812548428181253
+    },
+    "BC/L700/3/kFed": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 3,
+      "Method": "kFed",
+      "Purity": 0.7456783823435607,
+      "ARI": 0.238490163643015
+    },
+    "BC/L700/3/FFCM-1": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 3,
+      "Method": "FFCM-1",
+      "Purity": 0.8529693181093322,
+      "ARI": 0.4975903231258666
+    },
+    "BC/L700/2/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 2,
+      "Method": "OSFSC-2",
+      "Purity": 0.799193751574704,
+      "ARI": 0.35783004021401066
+    },
+    "BC/L700/2/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 2,
+      "Method": "OSFSC-1",
+      "Purity": 0.8034139581758629,
+      "ARI": 0.3681588344024045
+    },
+    "BC/L700/3/FFCM-2": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 3,
+      "Method": "FFCM-2",
+      "Purity": 0.7705555909931747,
+      "ARI": 0.29048263479814584
+    },
+    "BC/L700/3/NNFC": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 3,
+      "Method": "NNFC",
+      "Purity": 0.590674236142119,
+      "ARI": 0.02439418168183527
+    },
+    "BC/L700/4/kFed": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 4,
+      "Method": "kFed",
+      "Purity": 0.7617654540829305,
+      "ARI": 0.2715839423076726
+    },
+    "BC/L700/4/FFCM-1": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 4,
+      "Method": "FFCM-1",
+      "Purity": 0.849402187738489,
+      "ARI": 0.4875241465600275
+    },
+    "BC/L700/4/FFCM-2": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 4,
+      "Method": "FFCM-2",
+      "Purity": 0.7765835665225134,
+      "ARI": 0.3038386219565386
+    },
+    "BC/L700/3/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 3,
+      "Method": "OSFSC-2",
+      "Purity": 0.8025132359507559,
+      "ARI": 0.3657596685628139
+    },
+    "BC/L700/3/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 3,
+      "Method": "OSFSC-1",
+      "Purity": 0.8009823308030873,
+      "ARI": 0.3621904753984083
+    },
+    "BC/L700/4/NNFC": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 4,
+      "Method": "NNFC",
+      "Purity": 0.5818494021877385,
+      "ARI": 0.018015359364959255
+    },
+    "BC/L700/4/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 4,
+      "Method": "OSFSC-1",
+      "Purity": 0.7897481556855762,
+      "ARI": 0.3357216705313206
+    },
+    "BC/L700/4/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 4,
+      "Method": "OSFSC-2",
+      "Purity": 0.7803357924192318,
+      "ARI": 0.31417444694027014
+    },
+    "BC/L700/0/FedVaDE": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 0,
+      "Method": "FedVaDE",
+      "Purity": 0.9255112890111952,
+      "ARI": 0.7240181580151964
+    },
+    "BC/L700/1/FedVaDE": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 1,
+      "Method": "FedVaDE",
+      "Purity": 0.9159103890334455,
+      "ARI": 0.6918009654849676
+    },
+    "BC/L700/2/FedVaDE": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 2,
+      "Method": "FedVaDE",
+      "Purity": 0.841710758377425,
+      "ARI": 0.4657523744150781
+    },
+    "BC/L700/3/FedVaDE": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 3,
+      "Method": "FedVaDE",
+      "Purity": 0.8409134400714422,
+      "ARI": 0.46394954247331244
+    },
+    "BC/L700/4/FedVaDE": {
+      "Dataset": "BC",
+      "L": 700,
+      "Seed": 4,
+      "Method": "FedVaDE",
+      "Purity": 0.9295980666497075,
+      "ARI": 0.7380539049093852
+    },
+    "BC/L800/0/kFed": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 0,
+      "Method": "kFed",
+      "Purity": 0.7767627591488431,
+      "ARI": 0.2999443155592625
+    },
+    "BC/L800/0/FFCM-2": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 0,
+      "Method": "FFCM-2",
+      "Purity": 0.7946501832503693,
+      "ARI": 0.34190675268791987
+    },
+    "BC/L800/0/FFCM-1": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 0,
+      "Method": "FFCM-1",
+      "Purity": 0.8629177834910563,
+      "ARI": 0.5247721554118066
+    },
+    "BC/L800/0/NNFC": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 0,
+      "Method": "NNFC",
+      "Purity": 0.7054318691537662,
+      "ARI": 0.15697627583184792
+    },
+    "BC/L800/1/kFed": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 1,
+      "Method": "kFed",
+      "Purity": 0.7517521415062854,
+      "ARI": 0.2513738514162632
+    },
+    "BC/L800/1/FFCM-1": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 1,
+      "Method": "FFCM-1",
+      "Purity": 0.846812771164757,
+      "ARI": 0.48045275800290915
+    },
+    "BC/L800/1/FFCM-2": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 1,
+      "Method": "FFCM-2",
+      "Purity": 0.7669929914339748,
+      "ARI": 0.2832931739276763
+    },
+    "BC/L800/0/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 0,
+      "Method": "OSFSC-2",
+      "Purity": 0.804769979760407,
+      "ARI": 0.3709463782719927
+    },
+    "BC/L800/0/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 0,
+      "Method": "OSFSC-1",
+      "Purity": 0.8063016246376019,
+      "ARI": 0.3748842487391527
+    },
+    "BC/L800/1/NNFC": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 1,
+      "Method": "NNFC",
+      "Purity": 0.5910557347869618,
+      "ARI": 0.02656759413611149
+    },
+    "BC/L800/2/kFed": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 2,
+      "Method": "kFed",
+      "Purity": 0.7550378181416663,
+      "ARI": 0.257801758891408
+    },
+    "BC/L800/2/FFCM-1": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 2,
+      "Method": "FFCM-1",
+      "Purity": 0.8483409705736211,
+      "ARI": 0.4846376858821947
+    },
+    "BC/L800/2/FFCM-2": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 2,
+      "Method": "FFCM-2",
+      "Purity": 0.7804339424722575,
+      "ARI": 0.31273177543440656
+    },
+    "BC/L800/1/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 1,
+      "Method": "OSFSC-2",
+      "Purity": 0.7416286572477473,
+      "ARI": 0.2329041422731915
+    },
+    "BC/L800/1/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 1,
+      "Method": "OSFSC-1",
+      "Purity": 0.7779508287907443,
+      "ARI": 0.30890816948918864
+    },
+    "BC/L800/2/NNFC": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 2,
+      "Method": "NNFC",
+      "Purity": 0.5846629492629603,
+      "ARI": 0.020913701730898338
+    },
+    "BC/L800/3/kFed": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 3,
+      "Method": "kFed",
+      "Purity": 0.7631622199090561,
+      "ARI": 0.2725300111021655
+    },
+    "BC/L800/3/FFCM-1": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 3,
+      "Method": "FFCM-1",
+      "Purity": 0.8573385196953925,
+      "ARI": 0.509440590272375
+    },
+    "BC/L800/3/FFCM-2": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 3,
+      "Method": "FFCM-2",
+      "Purity": 0.7764750999835643,
+      "ARI": 0.3018155800056352
+    },
+    "BC/L800/2/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 2,
+      "Method": "OSFSC-2",
+      "Purity": 0.781593330756915,
+      "ARI": 0.31702235118362804
+    },
+    "BC/L800/2/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 2,
+      "Method": "OSFSC-1",
+      "Purity": 0.7878871528736267,
+      "ARI": 0.3314255780324888
+    },
+    "BC/L800/3/NNFC": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 3,
+      "Method": "NNFC",
+      "Purity": 0.653317262915685,
+      "ARI": 0.08354882291973934
+    },
+    "BC/L800/4/kFed": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 4,
+      "Method": "kFed",
+      "Purity": 0.7773677736777368,
+      "ARI": 0.3025257997297662
+    },
+    "BC/L800/4/FFCM-1": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 4,
+      "Method": "FFCM-1",
+      "Purity": 0.8602258749860225,
+      "ARI": 0.517343505385463
+    },
+    "BC/L800/4/FFCM-2": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 4,
+      "Method": "FFCM-2",
+      "Purity": 0.7926311081292631,
+      "ARI": 0.33808500920649315
+    },
+    "BC/L800/3/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 3,
+      "Method": "OSFSC-2",
+      "Purity": 0.8058949213827864,
+      "ARI": 0.37409383293840504
+    },
+    "BC/L800/3/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 3,
+      "Method": "OSFSC-1",
+      "Purity": 0.8077576288829234,
+      "ARI": 0.3786719362649614
+    },
+    "BC/L800/4/NNFC": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 4,
+      "Method": "NNFC",
+      "Purity": 0.6048865034104887,
+      "ARI": 0.025851221951214726
+    },
+    "BC/L800/4/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 4,
+      "Method": "OSFSC-1",
+      "Purity": 0.801520742480152,
+      "ARI": 0.3634009591191528
+    },
+    "BC/L800/4/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 4,
+      "Method": "OSFSC-2",
+      "Purity": 0.8026948451302695,
+      "ARI": 0.3663219399658442
+    },
+    "BC/L800/0/FedVaDE": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 0,
+      "Method": "FedVaDE",
+      "Purity": 0.9182758054811005,
+      "ARI": 0.6992629672253925
+    },
+    "BC/L800/1/FedVaDE": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 1,
+      "Method": "FedVaDE",
+      "Purity": 0.9185115140727556,
+      "ARI": 0.7004848818975948
+    },
+    "BC/L800/2/FedVaDE": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 2,
+      "Method": "FedVaDE",
+      "Purity": 0.8673328548556285,
+      "ARI": 0.5394035420762114
+    },
+    "BC/L800/3/FedVaDE": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 3,
+      "Method": "FedVaDE",
+      "Purity": 0.5697693529830713,
+      "ARI": 0.0032373948838212586
+    },
+    "BC/L800/4/FedVaDE": {
+      "Dataset": "BC",
+      "L": 800,
+      "Seed": 4,
+      "Method": "FedVaDE",
+      "Purity": 0.776640948227664,
+      "ARI": 0.302230408830764
+    },
+    "BC/L900/0/kFed": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 0,
+      "Method": "kFed",
+      "Purity": 0.7528357026103324,
+      "ARI": 0.2543658173332064
+    },
+    "BC/L900/0/FFCM-2": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 0,
+      "Method": "FFCM-2",
+      "Purity": 0.7710634503937788,
+      "ARI": 0.29278602311366886
+    },
+    "BC/L900/0/FFCM-1": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 0,
+      "Method": "FFCM-1",
+      "Purity": 0.8459061865372233,
+      "ARI": 0.47818974833840266
+    },
+    "BC/L900/0/NNFC": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 0,
+      "Method": "NNFC",
+      "Purity": 0.5631284362771807,
+      "ARI": 0.01109268597802826
+    },
+    "BC/L900/1/kFed": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 1,
+      "Method": "kFed",
+      "Purity": 0.7618930244022677,
+      "ARI": 0.27173135898433337
+    },
+    "BC/L900/1/FFCM-1": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 1,
+      "Method": "FFCM-1",
+      "Purity": 0.8483608577766822,
+      "ARI": 0.4845541889581188
+    },
+    "BC/L900/0/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 0,
+      "Method": "OSFSC-2",
+      "Purity": 0.7817623458318886,
+      "ARI": 0.3173113028875655
+    },
+    "BC/L900/0/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 0,
+      "Method": "OSFSC-1",
+      "Purity": 0.7895883897171727,
+      "ARI": 0.3352809140883786
+    },
+    "BC/L900/1/FFCM-2": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 1,
+      "Method": "FFCM-2",
+      "Purity": 0.7743159970421494,
+      "ARI": 0.29868252636311643
+    },
+    "BC/L900/1/NNFC": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 1,
+      "Method": "NNFC",
+      "Purity": 0.6123243776189302,
+      "ARI": 0.0426064807947654
+    },
+    "BC/L900/2/kFed": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 2,
+      "Method": "kFed",
+      "Purity": 0.7597707396610505,
+      "ARI": 0.26736454369851653
+    },
+    "BC/L900/2/FFCM-1": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 2,
+      "Method": "FFCM-1",
+      "Purity": 0.8536983052522358,
+      "ARI": 0.49965181532901265
+    },
+    "BC/L900/2/FFCM-2": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 2,
+      "Method": "FFCM-2",
+      "Purity": 0.7777558179751964,
+      "ARI": 0.3064571965126533
+    },
+    "BC/L900/1/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 1,
+      "Method": "OSFSC-2",
+      "Purity": 0.7829923588858763,
+      "ARI": 0.3201116300056318
+    },
+    "BC/L900/1/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 1,
+      "Method": "OSFSC-1",
+      "Purity": 0.7873305398077397,
+      "ARI": 0.33012182428982134
+    },
+    "BC/L900/2/NNFC": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 2,
+      "Method": "NNFC",
+      "Purity": 0.5785858985127724,
+      "ARI": 0.015725721511755823
+    },
+    "BC/L900/3/kFed": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 3,
+      "Method": "kFed",
+      "Purity": 0.7625180249614639,
+      "ARI": 0.27293281313262985
+    },
+    "BC/L900/3/FFCM-1": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 3,
+      "Method": "FFCM-1",
+      "Purity": 0.8512256973795436,
+      "ARI": 0.49256150900479373
+    },
+    "BC/L900/3/FFCM-2": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 3,
+      "Method": "FFCM-2",
+      "Purity": 0.7770374421958133,
+      "ARI": 0.30463950118035227
+    },
+    "BC/L900/2/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 2,
+      "Method": "OSFSC-2",
+      "Purity": 0.788625920252977,
+      "ARI": 0.33301614701332516
+    },
+    "BC/L900/2/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 2,
+      "Method": "OSFSC-1",
+      "Purity": 0.798161964523939,
+      "ARI": 0.3554997297976229
+    },
+    "BC/L900/3/NNFC": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 3,
+      "Method": "NNFC",
+      "Purity": 0.5862960568842922,
+      "ARI": 0.02035880219371637
+    },
+    "BC/L900/4/kFed": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 4,
+      "Method": "kFed",
+      "Purity": 0.767676271019766,
+      "ARI": 0.2835904164175929
+    },
+    "BC/L900/4/FFCM-1": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 4,
+      "Method": "FFCM-1",
+      "Purity": 0.8502802635460714,
+      "ARI": 0.48975482407773335
+    },
+    "BC/L900/3/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 3,
+      "Method": "OSFSC-2",
+      "Purity": 0.7893192780070608,
+      "ARI": 0.3345303091352531
+    },
+    "BC/L900/4/FFCM-2": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 4,
+      "Method": "FFCM-2",
+      "Purity": 0.7836562100501524,
+      "ARI": 0.31928639895264876
+    },
+    "BC/L900/3/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 3,
+      "Method": "OSFSC-1",
+      "Purity": 0.8001591169011983,
+      "ARI": 0.36032573978396026
+    },
+    "BC/L900/4/NNFC": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 4,
+      "Method": "NNFC",
+      "Purity": 0.6185465630838823,
+      "ARI": 0.0470508179847819
+    },
+    "BC/L900/4/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 4,
+      "Method": "OSFSC-2",
+      "Purity": 0.78572130986331,
+      "ARI": 0.3264723528586528
+    },
+    "BC/L900/4/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 4,
+      "Method": "OSFSC-1",
+      "Purity": 0.7880322548923198,
+      "ARI": 0.3317965404573216
+    },
+    "BC/L900/0/FedVaDE": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 0,
+      "Method": "FedVaDE",
+      "Purity": 0.8741889147555599,
+      "ARI": 0.5598219421193652
+    },
+    "BC/L900/1/FedVaDE": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 1,
+      "Method": "FedVaDE",
+      "Purity": 0.767660833127927,
+      "ARI": 0.28502286853392
+    },
+    "BC/L900/2/FedVaDE": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 2,
+      "Method": "FedVaDE",
+      "Purity": 0.9205000247047779,
+      "ARI": 0.7070930351618087
+    },
+    "BC/L900/3/FedVaDE": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 3,
+      "Method": "FedVaDE",
+      "Purity": 0.7941425090746358,
+      "ARI": 0.3441884134503953
+    },
+    "BC/L900/4/FedVaDE": {
+      "Dataset": "BC",
+      "L": 900,
+      "Seed": 4,
+      "Method": "FedVaDE",
+      "Purity": 0.855147998819943,
+      "ARI": 0.503553086952484
+    },
+    "BC/L1000/0/kFed": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 0,
+      "Method": "kFed",
+      "Purity": 0.7570444583594239,
+      "ARI": 0.2623473751887396
+    },
+    "BC/L1000/0/FFCM-2": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 0,
+      "Method": "FFCM-2",
+      "Purity": 0.7647821808748546,
+      "ARI": 0.27864033159256124
+    },
+    "BC/L1000/0/FFCM-1": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 0,
+      "Method": "FFCM-1",
+      "Purity": 0.8498524018248501,
+      "ARI": 0.48899693278170847
+    },
+    "BC/L1000/0/NNFC": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 0,
+      "Method": "NNFC",
+      "Purity": 0.5910636013954736,
+      "ARI": 0.026864196239916014
+    },
+    "BC/L1000/1/kFed": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 1,
+      "Method": "kFed",
+      "Purity": 0.7763853708394436,
+      "ARI": 0.30030461498169503
+    },
+    "BC/L1000/1/FFCM-1": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 1,
+      "Method": "FFCM-1",
+      "Purity": 0.857485668577523,
+      "ARI": 0.5093914511626324
+    },
+    "BC/L1000/1/FFCM-2": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 1,
+      "Method": "FFCM-2",
+      "Purity": 0.792649868906368,
+      "ARI": 0.33813569028469076
+    },
+    "BC/L1000/0/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 0,
+      "Method": "OSFSC-2",
+      "Purity": 0.7791394579121568,
+      "ARI": 0.3114145730369428
+    },
+    "BC/L1000/0/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 0,
+      "Method": "OSFSC-1",
+      "Purity": 0.5445030861436623,
+      "ARI": 5.231311768437194e-05
+    },
+    "BC/L1000/1/NNFC": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 1,
+      "Method": "NNFC",
+      "Purity": 0.5988534862018398,
+      "ARI": 0.020363954555371058
+    },
+    "BC/L1000/2/kFed": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 2,
+      "Method": "kFed",
+      "Purity": 0.768511093290564,
+      "ARI": 0.28407531968976685
+    },
+    "BC/L1000/2/FFCM-1": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 2,
+      "Method": "FFCM-1",
+      "Purity": 0.8578365855831774,
+      "ARI": 0.5108702480273387
+    },
+    "BC/L1000/2/FFCM-2": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 2,
+      "Method": "FFCM-2",
+      "Purity": 0.7899848525349729,
+      "ARI": 0.33289887879664104
+    },
+    "BC/L1000/1/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 1,
+      "Method": "OSFSC-2",
+      "Purity": 0.7861174065680131,
+      "ARI": 0.32680699822931375
+    },
+    "BC/L1000/1/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 1,
+      "Method": "OSFSC-1",
+      "Purity": 0.7913611518464205,
+      "ARI": 0.33902761132400167
+    },
+    "BC/L1000/2/NNFC": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 2,
+      "Method": "NNFC",
+      "Purity": 0.6328521785618818,
+      "ARI": 0.05859070047151241
+    },
+    "BC/L1000/3/kFed": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 3,
+      "Method": "kFed",
+      "Purity": 0.7768961390132542,
+      "ARI": 0.30219539243772037
+    },
+    "BC/L1000/3/FFCM-1": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 3,
+      "Method": "FFCM-1",
+      "Purity": 0.8574848175894322,
+      "ARI": 0.5096707990901583
+    },
+    "BC/L1000/2/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 2,
+      "Method": "OSFSC-2",
+      "Purity": 0.7952864652944845,
+      "ARI": 0.34849914698333134
+    },
+    "BC/L1000/3/FFCM-2": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 3,
+      "Method": "FFCM-2",
+      "Purity": 0.7936522008954298,
+      "ARI": 0.3411565861163343
+    },
+    "BC/L1000/2/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 2,
+      "Method": "OSFSC-1",
+      "Purity": 0.7959101844426624,
+      "ARI": 0.3501183193805529
+    },
+    "BC/L1000/3/NNFC": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 3,
+      "Method": "NNFC",
+      "Purity": 0.5928897557515848,
+      "ARI": 0.01777466058289729
+    },
+    "BC/L1000/4/kFed": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 4,
+      "Method": "kFed",
+      "Purity": 0.7920967527577194,
+      "ARI": 0.33660064175304755
+    },
+    "BC/L1000/4/FFCM-1": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 4,
+      "Method": "FFCM-1",
+      "Purity": 0.8609400611349842,
+      "ARI": 0.5193337667968009
+    },
+    "BC/L1000/4/FFCM-2": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 4,
+      "Method": "FFCM-2",
+      "Purity": 0.795818012670004,
+      "ARI": 0.34553509042638525
+    },
+    "BC/L1000/3/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 3,
+      "Method": "OSFSC-2",
+      "Purity": 0.7841659648034044,
+      "ARI": 0.3225610771566986
+    },
+    "BC/L1000/3/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 3,
+      "Method": "OSFSC-1",
+      "Purity": 0.7891750520856421,
+      "ARI": 0.3342522812063778
+    },
+    "BC/L1000/4/NNFC": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 4,
+      "Method": "NNFC",
+      "Purity": 0.6117042484383999,
+      "ARI": 0.03161831532621279
+    },
+    "BC/L1000/4/OSFSC-2": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 4,
+      "Method": "OSFSC-2",
+      "Purity": 0.7975900411996634,
+      "ARI": 0.35380998335061803
+    },
+    "BC/L1000/4/OSFSC-1": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 4,
+      "Method": "OSFSC-1",
+      "Purity": 0.7992291675895982,
+      "ARI": 0.35778514226309516
+    },
+    "BC/L1000/0/FedVaDE": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 0,
+      "Method": "FedVaDE",
+      "Purity": 0.8999910546560516,
+      "ARI": 0.6398960360439258
+    },
+    "BC/L1000/1/FedVaDE": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 1,
+      "Method": "FedVaDE",
+      "Purity": 0.9214326978625073,
+      "ARI": 0.710180662974795
+    },
+    "BC/L1000/2/FedVaDE": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 2,
+      "Method": "FedVaDE",
+      "Purity": 0.5652677537200392,
+      "ARI": 0.0
+    },
+    "BC/L1000/3/FedVaDE": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 3,
+      "Method": "FedVaDE",
+      "Purity": 0.8898444079968084,
+      "ARI": 0.6070562883114301
+    },
+    "BC/L1000/4/FedVaDE": {
+      "Dataset": "BC",
+      "L": 1000,
+      "Seed": 4,
+      "Method": "FedVaDE",
+      "Purity": 0.8789704514242679,
+      "ARI": 0.5734647018712693
+    },
+    "BA/L100/0/kFed": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 0,
+      "Method": "kFed",
+      "Purity": 0.5588106689986883,
+      "ARI": 0.013285709295492566
+    },
+    "BA/L100/0/FFCM-2": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 0,
+      "Method": "FFCM-2",
+      "Purity": 0.5675557498906865,
+      "ARI": 0.01772448360596879
+    },
+    "BA/L100/0/FFCM-1": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 0,
+      "Method": "FFCM-1",
+      "Purity": 0.5732400524704854,
+      "ARI": 0.0209471177915568
+    },
+    "BA/L100/0/NNFC": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 0,
+      "Method": "NNFC",
+      "Purity": 0.7341495408832531,
+      "ARI": 0.21880666818045985
+    },
+    "BA/L100/1/kFed": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 1,
+      "Method": "kFed",
+      "Purity": 0.5824468085106383,
+      "ARI": 0.026490323179466622
+    },
+    "BA/L100/1/FFCM-1": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 1,
+      "Method": "FFCM-1",
+      "Purity": 0.6094858156028369,
+      "ARI": 0.04740825138028158
+    },
+    "BA/L100/0/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 0,
+      "Method": "OSFSC-2",
+      "Purity": 0.7013554875382597,
+      "ARI": 0.16174364930705332
+    },
+    "BA/L100/0/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 0,
+      "Method": "OSFSC-1",
+      "Purity": 0.7048535198950591,
+      "ARI": 0.167492421719934
+    },
+    "BA/L100/1/FFCM-2": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 1,
+      "Method": "FFCM-2",
+      "Purity": 0.587322695035461,
+      "ARI": 0.029866483670240987
+    },
+    "BA/L100/1/NNFC": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 1,
+      "Method": "NNFC",
+      "Purity": 0.6117021276595744,
+      "ARI": 0.04869980667836377
+    },
+    "BA/L100/2/kFed": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 2,
+      "Method": "kFed",
+      "Purity": 0.617358842743817,
+      "ARI": 0.05336653673362831
+    },
+    "BA/L100/2/FFCM-1": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 2,
+      "Method": "FFCM-1",
+      "Purity": 0.6108259449370042,
+      "ARI": 0.04796571493797247
+    },
+    "BA/L100/2/FFCM-2": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 2,
+      "Method": "FFCM-2",
+      "Purity": 0.6206252916472235,
+      "ARI": 0.056631312258786974
+    },
+    "BA/L100/1/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 1,
+      "Method": "OSFSC-2",
+      "Purity": 0.7601950354609929,
+      "ARI": 0.2704609273896663
+    },
+    "BA/L100/1/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 1,
+      "Method": "OSFSC-1",
+      "Purity": 0.7225177304964538,
+      "ARI": 0.19765556037868656
+    },
+    "BA/L100/2/NNFC": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 2,
+      "Method": "NNFC",
+      "Purity": 0.563229118058796,
+      "ARI": -0.003050164174525724
+    },
+    "BA/L100/3/kFed": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 3,
+      "Method": "kFed",
+      "Purity": 0.567062818336163,
+      "ARI": 0.017450652725881484
+    },
+    "BA/L100/3/FFCM-1": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 3,
+      "Method": "FFCM-1",
+      "Purity": 0.5611205432937182,
+      "ARI": 0.01442630658056785
+    },
+    "BA/L100/3/FFCM-2": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 3,
+      "Method": "FFCM-2",
+      "Purity": 0.5619694397283531,
+      "ARI": 0.014791964839570619
+    },
+    "BA/L100/2/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 2,
+      "Method": "OSFSC-1",
+      "Purity": 0.564162389174055,
+      "ARI": 0.0005421307000536475
+    },
+    "BA/L100/2/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 2,
+      "Method": "OSFSC-2",
+      "Purity": 0.7228184787680821,
+      "ARI": 0.1976165434204603
+    },
+    "BA/L100/3/NNFC": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 3,
+      "Method": "NNFC",
+      "Purity": 0.5623938879456706,
+      "ARI": 0.014066550275590926
+    },
+    "BA/L100/4/kFed": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 4,
+      "Method": "kFed",
+      "Purity": 0.590048436811977,
+      "ARI": 0.03068165631004683
+    },
+    "BA/L100/4/FFCM-1": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 4,
+      "Method": "FFCM-1",
+      "Purity": 0.5922501100836636,
+      "ARI": 0.03326803305921732
+    },
+    "BA/L100/3/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 3,
+      "Method": "OSFSC-1",
+      "Purity": 0.6769949066213922,
+      "ARI": 0.12484464426159521
+    },
+    "BA/L100/4/FFCM-2": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 4,
+      "Method": "FFCM-2",
+      "Purity": 0.6063408190224571,
+      "ARI": 0.04422068385369852
+    },
+    "BA/L100/3/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 3,
+      "Method": "OSFSC-2",
+      "Purity": 0.7270797962648556,
+      "ARI": 0.20592398750173654
+    },
+    "BA/L100/4/NNFC": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 4,
+      "Method": "NNFC",
+      "Purity": 0.6318802289740203,
+      "ARI": 0.06467059523949092
+    },
+    "BA/L100/4/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 4,
+      "Method": "OSFSC-1",
+      "Purity": 0.5433729634522237,
+      "ARI": -0.0040856087715528434
+    },
+    "BA/L100/4/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 4,
+      "Method": "OSFSC-2",
+      "Purity": 0.7107001321003963,
+      "ARI": 0.17721762663639704
+    },
+    "BA/L100/0/FedVaDE": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 0,
+      "Method": "FedVaDE",
+      "Purity": 0.6257105378224749,
+      "ARI": 0.062450940201579125
+    },
+    "BA/L100/1/FedVaDE": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 1,
+      "Method": "FedVaDE",
+      "Purity": 0.5656028368794326,
+      "ARI": 0.016735148467631848
+    },
+    "BA/L100/2/FedVaDE": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 2,
+      "Method": "FedVaDE",
+      "Purity": 0.6509566028931405,
+      "ARI": 0.08315500225653104
+    },
+    "BA/L100/3/FedVaDE": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 3,
+      "Method": "FedVaDE",
+      "Purity": 0.5445670628183361,
+      "ARI": 0.00751901684595638
+    },
+    "BA/L100/4/FedVaDE": {
+      "Dataset": "BA",
+      "L": 100,
+      "Seed": 4,
+      "Method": "FedVaDE",
+      "Purity": 0.6054601497137825,
+      "ARI": 0.04367024718620673
+    },
+    "BA/L200/0/kFed": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 0,
+      "Method": "kFed",
+      "Purity": 0.5958466453674122,
+      "ARI": 0.03564689848826873
+    },
+    "BA/L200/0/FFCM-2": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 0,
+      "Method": "FFCM-2",
+      "Purity": 0.6090826106800548,
+      "ARI": 0.04674188166714471
+    },
+    "BA/L200/0/FFCM-1": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 0,
+      "Method": "FFCM-1",
+      "Purity": 0.5963030579643999,
+      "ARI": 0.03644162869602003
+    },
+    "BA/L200/0/NNFC": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 0,
+      "Method": "NNFC",
+      "Purity": 0.5810132359653126,
+      "ARI": 0.025895883021823482
+    },
+    "BA/L200/1/kFed": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 1,
+      "Method": "kFed",
+      "Purity": 0.6008988764044944,
+      "ARI": 0.03835905297040968
+    },
+    "BA/L200/1/FFCM-1": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 1,
+      "Method": "FFCM-1",
+      "Purity": 0.5948314606741573,
+      "ARI": 0.03486127093892731
+    },
+    "BA/L200/1/FFCM-2": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 1,
+      "Method": "FFCM-2",
+      "Purity": 0.6085393258426967,
+      "ARI": 0.04525089203499846
+    },
+    "BA/L200/0/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 0,
+      "Method": "OSFSC-2",
+      "Purity": 0.7635782747603834,
+      "ARI": 0.27771444232165593
+    },
+    "BA/L200/1/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 1,
+      "Method": "OSFSC-2",
+      "Purity": 0.7453932584269662,
+      "ARI": 0.2406103583701142
+    },
+    "BA/L200/0/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 0,
+      "Method": "OSFSC-1",
+      "Purity": 0.5417617526243724,
+      "ARI": 4.954217460390789e-05
+    },
+    "BA/L200/2/kFed": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 2,
+      "Method": "kFed",
+      "Purity": 0.5729608938547486,
+      "ARI": 0.021055033174664204
+    },
+    "BA/L200/1/NNFC": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 1,
+      "Method": "NNFC",
+      "Purity": 0.6269662921348315,
+      "ARI": 0.06425217063801782
+    },
+    "BA/L200/2/FFCM-2": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 2,
+      "Method": "FFCM-2",
+      "Purity": 0.5778770949720671,
+      "ARI": 0.02402535862147251
+    },
+    "BA/L200/2/FFCM-1": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 2,
+      "Method": "FFCM-1",
+      "Purity": 0.566927374301676,
+      "ARI": 0.017687754388930537
+    },
+    "BA/L200/1/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 1,
+      "Method": "OSFSC-1",
+      "Purity": 0.5678651685393259,
+      "ARI": -0.00010742229932866396
+    },
+    "BA/L200/2/NNFC": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 2,
+      "Method": "NNFC",
+      "Purity": 0.5660335195530726,
+      "ARI": 0.01717739064085293
+    },
+    "BA/L200/3/kFed": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 3,
+      "Method": "kFed",
+      "Purity": 0.5662866085401297,
+      "ARI": 0.017377110053015052
+    },
+    "BA/L200/2/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 2,
+      "Method": "OSFSC-2",
+      "Purity": 0.7445810055865921,
+      "ARI": 0.23910751383752346
+    },
+    "BA/L200/3/FFCM-1": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 3,
+      "Method": "FFCM-1",
+      "Purity": 0.5814889336016097,
+      "ARI": 0.026351844538753964
+    },
+    "BA/L200/2/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 2,
+      "Method": "OSFSC-1",
+      "Purity": 0.510391061452514,
+      "ARI": 3.759683469578284e-05
+    },
+    "BA/L200/3/FFCM-2": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 3,
+      "Method": "FFCM-2",
+      "Purity": 0.5758998435054773,
+      "ARI": 0.022842791517395555
+    },
+    "BA/L200/3/NNFC": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 3,
+      "Method": "NNFC",
+      "Purity": 0.598479767493852,
+      "ARI": 0.03862544708440238
+    },
+    "BA/L200/4/kFed": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 4,
+      "Method": "kFed",
+      "Purity": 0.6026415939109022,
+      "ARI": 0.041816989221120045
+    },
+    "BA/L200/4/FFCM-1": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 4,
+      "Method": "FFCM-1",
+      "Purity": 0.5923438549361988,
+      "ARI": 0.033833765798490324
+    },
+    "BA/L200/4/FFCM-2": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 4,
+      "Method": "FFCM-2",
+      "Purity": 0.6026415939109022,
+      "ARI": 0.04181638544266761
+    },
+    "BA/L200/3/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 3,
+      "Method": "OSFSC-2",
+      "Purity": 0.7160742231164766,
+      "ARI": 0.18657114063339586
+    },
+    "BA/L200/3/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 3,
+      "Method": "OSFSC-1",
+      "Purity": 0.5045830538788285,
+      "ARI": -1.5844832479708946e-05
+    },
+    "BA/L200/4/NNFC": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 4,
+      "Method": "NNFC",
+      "Purity": 0.60152227445713,
+      "ARI": 0.04063869646443468
+    },
+    "BA/L200/4/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 4,
+      "Method": "OSFSC-1",
+      "Purity": 0.5182449070964853,
+      "ARI": 3.733237810761123e-05
+    },
+    "BA/L200/4/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 4,
+      "Method": "OSFSC-2",
+      "Purity": 0.6962167002462503,
+      "ARI": 0.15379142722557115
+    },
+    "BA/L200/0/FedVaDE": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 0,
+      "Method": "FedVaDE",
+      "Purity": 0.6382930168872661,
+      "ARI": 0.0722119722172498
+    },
+    "BA/L200/1/FedVaDE": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 1,
+      "Method": "FedVaDE",
+      "Purity": 0.5795505617977528,
+      "ARI": 0.023766563011446345
+    },
+    "BA/L200/2/FedVaDE": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 2,
+      "Method": "FedVaDE",
+      "Purity": 0.7363128491620111,
+      "ARI": 0.22317179030599782
+    },
+    "BA/L200/3/FedVaDE": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 3,
+      "Method": "FedVaDE",
+      "Purity": 0.6107757657053432,
+      "ARI": 0.048910226815457224
+    },
+    "BA/L200/4/FedVaDE": {
+      "Dataset": "BA",
+      "L": 200,
+      "Seed": 4,
+      "Method": "FedVaDE",
+      "Purity": 0.5455563017685248,
+      "ARI": 0.007126095920082008
+    },
+    "BA/L300/0/kFed": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 0,
+      "Method": "kFed",
+      "Purity": 0.5795868772782503,
+      "ARI": 0.02479032812422387
+    },
+    "BA/L300/0/FFCM-2": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 0,
+      "Method": "FFCM-2",
+      "Purity": 0.5924969623329283,
+      "ARI": 0.03379369943322628
+    },
+    "BA/L300/0/FFCM-1": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 0,
+      "Method": "FFCM-1",
+      "Purity": 0.5814094775212637,
+      "ARI": 0.026221100674718306
+    },
+    "BA/L300/0/NNFC": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 0,
+      "Method": "NNFC",
+      "Purity": 0.6294046172539489,
+      "ARI": 0.06590970776628807
+    },
+    "BA/L300/1/kFed": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 1,
+      "Method": "kFed",
+      "Purity": 0.6025320182540851,
+      "ARI": 0.04121325534976359
+    },
+    "BA/L300/1/FFCM-1": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 1,
+      "Method": "FFCM-1",
+      "Purity": 0.5942882378919476,
+      "ARI": 0.035104650377780544
+    },
+    "BA/L300/1/FFCM-2": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 1,
+      "Method": "FFCM-2",
+      "Purity": 0.6056234358898867,
+      "ARI": 0.043873425412185
+    },
+    "BA/L300/0/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 0,
+      "Method": "OSFSC-2",
+      "Purity": 0.7027642770352369,
+      "ARI": 0.16421209174479726
+    },
+    "BA/L300/1/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 1,
+      "Method": "OSFSC-2",
+      "Purity": 0.7074930075077286,
+      "ARI": 0.1719647409433517
+    },
+    "BA/L300/0/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 0,
+      "Method": "OSFSC-1",
+      "Purity": 0.5247569866342648,
+      "ARI": -7.983735207244703e-05
+    },
+    "BA/L300/2/kFed": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 2,
+      "Method": "kFed",
+      "Purity": 0.5991992882562278,
+      "ARI": 0.038916794255677456
+    },
+    "BA/L300/1/NNFC": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 1,
+      "Method": "NNFC",
+      "Purity": 0.636979243338731,
+      "ARI": 0.07138225185677786
+    },
+    "BA/L300/2/FFCM-1": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 2,
+      "Method": "FFCM-1",
+      "Purity": 0.5849644128113879,
+      "ARI": 0.028595131533433276
+    },
+    "BA/L300/2/FFCM-2": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 2,
+      "Method": "FFCM-2",
+      "Purity": 0.5966785290628707,
+      "ARI": 0.03698384785540677
+    },
+    "BA/L300/1/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 1,
+      "Method": "OSFSC-1",
+      "Purity": 0.541734138083321,
+      "ARI": -0.00026957173565068037
+    },
+    "BA/L300/2/NNFC": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 2,
+      "Method": "NNFC",
+      "Purity": 0.6365658362989324,
+      "ARI": 0.07295003754146455
+    },
+    "BA/L300/3/kFed": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 3,
+      "Method": "kFed",
+      "Purity": 0.5691376701966717,
+      "ARI": 0.018992246845693634
+    },
+    "BA/L300/2/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 2,
+      "Method": "OSFSC-2",
+      "Purity": 0.7240510083036773,
+      "ARI": 0.20060908291325474
+    },
+    "BA/L300/3/FFCM-2": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 3,
+      "Method": "FFCM-2",
+      "Purity": 0.5924357034795764,
+      "ARI": 0.0340441965595583
+    },
+    "BA/L300/3/FFCM-1": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 3,
+      "Method": "FFCM-1",
+      "Purity": 0.5930408472012103,
+      "ARI": 0.03449071499529263
+    },
+    "BA/L300/3/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 3,
+      "Method": "OSFSC-2",
+      "Purity": 0.7360060514372163,
+      "ARI": 0.22267945302334152
+    },
+    "BA/L300/2/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 2,
+      "Method": "OSFSC-1",
+      "Purity": 0.5299525504151839,
+      "ARI": -2.1247869980925233e-05
+    },
+    "BA/L300/3/NNFC": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 3,
+      "Method": "NNFC",
+      "Purity": 0.586232980332829,
+      "ARI": 0.0296112263029338
+    },
+    "BA/L300/4/kFed": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 4,
+      "Method": "kFed",
+      "Purity": 0.6168433626997163,
+      "ARI": 0.05315422462998839
+    },
+    "BA/L300/4/FFCM-2": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 4,
+      "Method": "FFCM-2",
+      "Purity": 0.6223682245781693,
+      "ARI": 0.058743057531858434
+    },
+    "BA/L300/4/FFCM-1": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 4,
+      "Method": "FFCM-1",
+      "Purity": 0.6131103479169777,
+      "ARI": 0.05051279766003728
+    },
+    "BA/L300/3/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 3,
+      "Method": "OSFSC-1",
+      "Purity": 0.502874432677761,
+      "ARI": 1.2134822549614368e-05
+    },
+    "BA/L300/4/NNFC": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 4,
+      "Method": "NNFC",
+      "Purity": 0.6292369717784082,
+      "ARI": 0.05885450536451191
+    },
+    "BA/L300/4/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 4,
+      "Method": "OSFSC-2",
+      "Purity": 0.7525757802000896,
+      "ARI": 0.2550645573990995
+    },
+    "BA/L300/4/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 4,
+      "Method": "OSFSC-1",
+      "Purity": 0.5539793937583993,
+      "ARI": -0.0002475651512068261
+    },
+    "BA/L300/0/FedVaDE": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 0,
+      "Method": "FedVaDE",
+      "Purity": 0.5247569866342648,
+      "ARI": -0.0005466859556505165
+    },
+    "BA/L300/1/FedVaDE": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 1,
+      "Method": "FedVaDE",
+      "Purity": 0.6597968496982187,
+      "ARI": 0.09861724729657773
+    },
+    "BA/L300/2/FedVaDE": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 2,
+      "Method": "FedVaDE",
+      "Purity": 0.7370996441281139,
+      "ARI": 0.22446690810537595
+    },
+    "BA/L300/3/FedVaDE": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 3,
+      "Method": "FedVaDE",
+      "Purity": 0.5573373676248109,
+      "ARI": 0.013028788223691842
+    },
+    "BA/L300/4/FedVaDE": {
+      "Dataset": "BA",
+      "L": 300,
+      "Seed": 4,
+      "Method": "FedVaDE",
+      "Purity": 0.5895176944900702,
+      "ARI": 0.0296230906848306
+    },
+    "BA/L400/0/kFed": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 0,
+      "Method": "kFed",
+      "Purity": 0.598671096345515,
+      "ARI": 0.038323425117867564
+    },
+    "BA/L400/0/FFCM-2": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 0,
+      "Method": "FFCM-2",
+      "Purity": 0.6054263565891473,
+      "ARI": 0.04393365262694185
+    },
+    "BA/L400/0/FFCM-1": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 0,
+      "Method": "FFCM-1",
+      "Purity": 0.5971207087486158,
+      "ARI": 0.0373857148188292
+    },
+    "BA/L400/0/NNFC": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 0,
+      "Method": "NNFC",
+      "Purity": 0.6158361018826135,
+      "ARI": 0.05347599656344542
+    },
+    "BA/L400/1/kFed": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 1,
+      "Method": "kFed",
+      "Purity": 0.5982668592378625,
+      "ARI": 0.038160338506598744
+    },
+    "BA/L400/1/FFCM-1": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 1,
+      "Method": "FFCM-1",
+      "Purity": 0.5986001555382735,
+      "ARI": 0.03861704320133878
+    },
+    "BA/L400/1/FFCM-2": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 1,
+      "Method": "FFCM-2",
+      "Purity": 0.609154538384624,
+      "ARI": 0.047270536944704566
+    },
+    "BA/L400/0/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 0,
+      "Method": "OSFSC-2",
+      "Purity": 0.7253599114064231,
+      "ARI": 0.202749111738482
+    },
+    "BA/L400/1/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 1,
+      "Method": "OSFSC-1",
+      "Purity": 0.5270525497166981,
+      "ARI": 5.049609816281139e-05
+    },
+    "BA/L400/1/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 1,
+      "Method": "OSFSC-2",
+      "Purity": 0.7319186757026998,
+      "ARI": 0.2150486900257181
+    },
+    "BA/L400/2/kFed": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 2,
+      "Method": "kFed",
+      "Purity": 0.6053776637286623,
+      "ARI": 0.04289136063018914
+    },
+    "BA/L400/1/NNFC": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 1,
+      "Method": "NNFC",
+      "Purity": 0.6431507610265526,
+      "ARI": 0.08078691111799272
+    },
+    "BA/L400/2/FFCM-1": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 2,
+      "Method": "FFCM-1",
+      "Purity": 0.5960058016289189,
+      "ARI": 0.03612900327639468
+    },
+    "BA/L400/2/FFCM-2": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 2,
+      "Method": "FFCM-2",
+      "Purity": 0.6058239428762691,
+      "ARI": 0.04342263009311592
+    },
+    "BA/L400/0/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 0,
+      "Method": "OSFSC-1",
+      "Purity": 0.5321151716500554,
+      "ARI": -0.000121993411216854
+    },
+    "BA/L400/2/NNFC": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 2,
+      "Method": "NNFC",
+      "Purity": 0.634832087470713,
+      "ARI": 0.06164088227849227
+    },
+    "BA/L400/3/kFed": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 3,
+      "Method": "kFed",
+      "Purity": 0.5830254170865524,
+      "ARI": 0.027309189200501037
+    },
+    "BA/L400/3/FFCM-1": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 3,
+      "Method": "FFCM-1",
+      "Purity": 0.5880640465793304,
+      "ARI": 0.030823746938710792
+    },
+    "BA/L400/3/FFCM-2": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 3,
+      "Method": "FFCM-2",
+      "Purity": 0.5877281379464786,
+      "ARI": 0.030543852272740826
+    },
+    "BA/L400/2/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 2,
+      "Method": "OSFSC-2",
+      "Purity": 0.7557737364721634,
+      "ARI": 0.2612697646450749
+    },
+    "BA/L400/3/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 3,
+      "Method": "OSFSC-2",
+      "Purity": 0.774717276900683,
+      "ARI": 0.30179997628044697
+    },
+    "BA/L400/3/NNFC": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 3,
+      "Method": "NNFC",
+      "Purity": 0.6174000671817266,
+      "ARI": 0.05433610111017123
+    },
+    "BA/L400/4/kFed": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 4,
+      "Method": "kFed",
+      "Purity": 0.582379735584935,
+      "ARI": 0.02670702540469431
+    },
+    "BA/L400/2/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 2,
+      "Method": "OSFSC-1",
+      "Purity": 0.5637621332143256,
+      "ARI": 0.00030267532499737707
+    },
+    "BA/L400/4/FFCM-1": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 4,
+      "Method": "FFCM-1",
+      "Purity": 0.5932674147316965,
+      "ARI": 0.03457821541089319
+    },
+    "BA/L400/4/FFCM-2": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 4,
+      "Method": "FFCM-2",
+      "Purity": 0.5978224641706477,
+      "ARI": 0.037984214184801926
+    },
+    "BA/L400/3/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 3,
+      "Method": "OSFSC-1",
+      "Purity": 0.5179711118575747,
+      "ARI": -4.525920741583275e-05
+    },
+    "BA/L400/4/NNFC": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 4,
+      "Method": "NNFC",
+      "Purity": 0.6440395511609821,
+      "ARI": 0.08215273413532526
+    },
+    "BA/L400/4/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 4,
+      "Method": "OSFSC-2",
+      "Purity": 0.7723586268192423,
+      "ARI": 0.2966354140426239
+    },
+    "BA/L400/4/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 4,
+      "Method": "OSFSC-1",
+      "Purity": 0.5211643150761026,
+      "ARI": -0.00012425269045178254
+    },
+    "BA/L400/0/FedVaDE": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 0,
+      "Method": "FedVaDE",
+      "Purity": 0.5321151716500554,
+      "ARI": 0.00010516509359815813
+    },
+    "BA/L400/1/FedVaDE": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 1,
+      "Method": "FedVaDE",
+      "Purity": 0.6443728474613932,
+      "ARI": 0.08244947648541769
+    },
+    "BA/L400/2/FedVaDE": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 2,
+      "Method": "FedVaDE",
+      "Purity": 0.5633158540667187,
+      "ARI": -0.0027874977709031875
+    },
+    "BA/L400/3/FedVaDE": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 3,
+      "Method": "FedVaDE",
+      "Purity": 0.6148247676631956,
+      "ARI": 0.05191201915390182
+    },
+    "BA/L400/4/FedVaDE": {
+      "Dataset": "BA",
+      "L": 400,
+      "Seed": 4,
+      "Method": "FedVaDE",
+      "Purity": 0.5289412287523608,
+      "ARI": 0.0031514585925648737
+    },
+    "BA/L500/0/kFed": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 0,
+      "Method": "kFed",
+      "Purity": 0.6115957353070756,
+      "ARI": 0.048227315715448665
+    },
+    "BA/L500/0/FFCM-2": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 0,
+      "Method": "FFCM-2",
+      "Purity": 0.6149440479337387,
+      "ARI": 0.05153055576061284
+    },
+    "BA/L500/0/FFCM-1": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 0,
+      "Method": "FFCM-1",
+      "Purity": 0.6029606132698916,
+      "ARI": 0.04171269125466386
+    },
+    "BA/L500/0/NNFC": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 0,
+      "Method": "NNFC",
+      "Purity": 0.6491320821217729,
+      "ARI": 0.08356612499427253
+    },
+    "BA/L500/1/kFed": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 1,
+      "Method": "kFed",
+      "Purity": 0.5944609297725024,
+      "ARI": 0.03541315921017281
+    },
+    "BA/L500/1/FFCM-1": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 1,
+      "Method": "FFCM-1",
+      "Purity": 0.5904145310673501,
+      "ARI": 0.03250736443293322
+    },
+    "BA/L500/1/FFCM-2": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 1,
+      "Method": "FFCM-2",
+      "Purity": 0.5985073284776549,
+      "ARI": 0.038567123594513884
+    },
+    "BA/L500/0/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 0,
+      "Method": "OSFSC-2",
+      "Purity": 0.7300202661027403,
+      "ARI": 0.21156148606743716
+    },
+    "BA/L500/1/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 1,
+      "Method": "OSFSC-2",
+      "Purity": 0.7222372088840932,
+      "ARI": 0.19746376702701665
+    },
+    "BA/L500/1/NNFC": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 1,
+      "Method": "NNFC",
+      "Purity": 0.6431975541767827,
+      "ARI": 0.08108988997197557
+    },
+    "BA/L500/2/kFed": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 2,
+      "Method": "kFed",
+      "Purity": 0.5787053413512557,
+      "ARI": 0.024559201759020006
+    },
+    "BA/L500/2/FFCM-1": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 2,
+      "Method": "FFCM-1",
+      "Purity": 0.5896710293597454,
+      "ARI": 0.03201837378657814
+    },
+    "BA/L500/0/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 0,
+      "Method": "OSFSC-1",
+      "Purity": 0.5573178253590625,
+      "ARI": -0.0010390259503464821
+    },
+    "BA/L500/2/FFCM-2": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 2,
+      "Method": "FFCM-2",
+      "Purity": 0.5950654403961797,
+      "ARI": 0.03596880310387687
+    },
+    "BA/L500/2/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 2,
+      "Method": "OSFSC-2",
+      "Purity": 0.5445702157764415,
+      "ARI": 0.007291479214647688
+    },
+    "BA/L500/1/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 1,
+      "Method": "OSFSC-1",
+      "Purity": 0.5224350328207895,
+      "ARI": -0.0001201050717608607
+    },
+    "BA/L500/2/NNFC": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 2,
+      "Method": "NNFC",
+      "Purity": 0.5964803678811461,
+      "ARI": 0.03645662618620054
+    },
+    "BA/L500/3/kFed": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 3,
+      "Method": "kFed",
+      "Purity": 0.566968245520667,
+      "ARI": 0.017776016006829487
+    },
+    "BA/L500/3/FFCM-2": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 3,
+      "Method": "FFCM-2",
+      "Purity": 0.5840872804683342,
+      "ARI": 0.02814059968218513
+    },
+    "BA/L500/3/FFCM-1": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 3,
+      "Method": "FFCM-1",
+      "Purity": 0.5860386730530424,
+      "ARI": 0.0294868982737892
+    },
+    "BA/L500/3/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 3,
+      "Method": "OSFSC-2",
+      "Purity": 0.7276033351073266,
+      "ARI": 0.20713534368716405
+    },
+    "BA/L500/3/NNFC": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 3,
+      "Method": "NNFC",
+      "Purity": 0.6160191591271953,
+      "ARI": 0.0535649702696391
+    },
+    "BA/L500/4/kFed": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 4,
+      "Method": "kFed",
+      "Purity": 0.5898158752532816,
+      "ARI": 0.03177655180075751
+    },
+    "BA/L500/2/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 2,
+      "Method": "OSFSC-1",
+      "Purity": 0.5166253979483552,
+      "ARI": -4.156115521237132e-05
+    },
+    "BA/L500/4/FFCM-1": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 4,
+      "Method": "FFCM-1",
+      "Purity": 0.5833847238128799,
+      "ARI": 0.027525391538922764
+    },
+    "BA/L500/4/FFCM-2": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 4,
+      "Method": "FFCM-2",
+      "Purity": 0.5954541450092503,
+      "ARI": 0.03601450749596892
+    },
+    "BA/L500/4/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 4,
+      "Method": "OSFSC-2",
+      "Purity": 0.7282177781693243,
+      "ARI": 0.20826313847693148
+    },
+    "BA/L500/3/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 3,
+      "Method": "OSFSC-1",
+      "Purity": 0.512329253148838,
+      "ARI": 4.382679367470179e-05
+    },
+    "BA/L500/4/NNFC": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 4,
+      "Method": "NNFC",
+      "Purity": 0.6067306845211876,
+      "ARI": 0.04297943713197361
+    },
+    "BA/L500/4/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 4,
+      "Method": "OSFSC-1",
+      "Purity": 0.530702140780548,
+      "ARI": 6.64479891326922e-05
+    },
+    "BA/L500/0/FedVaDE": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 0,
+      "Method": "FedVaDE",
+      "Purity": 0.5573178253590625,
+      "ARI": 0.0064042003714328884
+    },
+    "BA/L500/1/FedVaDE": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 1,
+      "Method": "FedVaDE",
+      "Purity": 0.6379821958456974,
+      "ARI": 0.07519667065709704
+    },
+    "BA/L500/2/FedVaDE": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 2,
+      "Method": "FedVaDE",
+      "Purity": 0.5764060841881854,
+      "ARI": 0.023249246170846276
+    },
+    "BA/L500/3/FedVaDE": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 3,
+      "Method": "FedVaDE",
+      "Purity": 0.5402696469753415,
+      "ARI": 0.006223888882300304
+    },
+    "BA/L500/4/FedVaDE": {
+      "Dataset": "BA",
+      "L": 500,
+      "Seed": 4,
+      "Method": "FedVaDE",
+      "Purity": 0.6310457228438023,
+      "ARI": 0.06735541725660214
+    },
+    "BA/L600/0/kFed": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 0,
+      "Method": "kFed",
+      "Purity": 0.5991295212366802,
+      "ARI": 0.03863455348526297
+    },
+    "BA/L600/0/FFCM-2": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 0,
+      "Method": "FFCM-2",
+      "Purity": 0.6059582770523788,
+      "ARI": 0.04436687558761975
+    },
+    "BA/L600/0/FFCM-1": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 0,
+      "Method": "FFCM-1",
+      "Purity": 0.5928260543298814,
+      "ARI": 0.034139420255184336
+    },
+    "BA/L600/0/NNFC": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 0,
+      "Method": "NNFC",
+      "Purity": 0.6070838961428786,
+      "ARI": 0.04512325604034464
+    },
+    "BA/L600/1/kFed": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 1,
+      "Method": "kFed",
+      "Purity": 0.5766558249556476,
+      "ARI": 0.023428736819560366
+    },
+    "BA/L600/1/FFCM-1": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 1,
+      "Method": "FFCM-1",
+      "Purity": 0.5889266706091071,
+      "ARI": 0.03155837753548728
+    },
+    "BA/L600/1/FFCM-2": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 1,
+      "Method": "FFCM-2",
+      "Purity": 0.5878178592548787,
+      "ARI": 0.03077346277805501
+    },
+    "BA/L600/0/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 0,
+      "Method": "OSFSC-2",
+      "Purity": 0.7490619840912501,
+      "ARI": 0.24798941067546432
+    },
+    "BA/L600/1/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 1,
+      "Method": "OSFSC-2",
+      "Purity": 0.743568894145476,
+      "ARI": 0.2372468429988163
+    },
+    "BA/L600/1/NNFC": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 1,
+      "Method": "NNFC",
+      "Purity": 0.6236694263749261,
+      "ARI": 0.061097385067384796
+    },
+    "BA/L600/2/kFed": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 2,
+      "Method": "kFed",
+      "Purity": 0.6046717264755729,
+      "ARI": 0.04294713831569742
+    },
+    "BA/L600/2/FFCM-1": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 2,
+      "Method": "FFCM-1",
+      "Purity": 0.5975241323410213,
+      "ARI": 0.03763679554734048
+    },
+    "BA/L600/2/FFCM-2": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 2,
+      "Method": "FFCM-2",
+      "Purity": 0.6038611745634073,
+      "ARI": 0.04241342170593681
+    },
+    "BA/L600/0/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 0,
+      "Method": "OSFSC-1",
+      "Purity": 0.5354945219870929,
+      "ARI": -0.0001505487370583806
+    },
+    "BA/L600/1/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 1,
+      "Method": "OSFSC-1",
+      "Purity": 0.5050266114725015,
+      "ARI": -2.8627701737474897e-06
+    },
+    "BA/L600/2/NNFC": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 2,
+      "Method": "NNFC",
+      "Purity": 0.6190406012821458,
+      "ARI": 0.056500731049544485
+    },
+    "BA/L600/3/kFed": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 3,
+      "Method": "kFed",
+      "Purity": 0.5807856981897394,
+      "ARI": 0.02549692993957898
+    },
+    "BA/L600/3/FFCM-1": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 3,
+      "Method": "FFCM-1",
+      "Purity": 0.5934800570870578,
+      "ARI": 0.03463684364121371
+    },
+    "BA/L600/2/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 2,
+      "Method": "OSFSC-2",
+      "Purity": 0.755876501363201,
+      "ARI": 0.261448345503007
+    },
+    "BA/L600/3/FFCM-2": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 3,
+      "Method": "FFCM-2",
+      "Purity": 0.6007661684068204,
+      "ARI": 0.040163052113174016
+    },
+    "BA/L600/3/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 3,
+      "Method": "OSFSC-2",
+      "Purity": 0.5317358972432961,
+      "ARI": -0.0002814964120477029
+    },
+    "BA/L600/3/NNFC": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 3,
+      "Method": "NNFC",
+      "Purity": 0.6117328926613085,
+      "ARI": 0.047207497447699344
+    },
+    "BA/L600/4/kFed": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 4,
+      "Method": "kFed",
+      "Purity": 0.5861733203505355,
+      "ARI": 0.029166366428504814
+    },
+    "BA/L600/4/FFCM-1": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 4,
+      "Method": "FFCM-1",
+      "Purity": 0.5988315481986368,
+      "ARI": 0.038835731362935354
+    },
+    "BA/L600/4/FFCM-2": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 4,
+      "Method": "FFCM-2",
+      "Purity": 0.6023518837540259,
+      "ARI": 0.0415033162947352
+    },
+    "BA/L600/2/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 2,
+      "Method": "OSFSC-1",
+      "Purity": 0.5470488541743423,
+      "ARI": -0.0001244292589061467
+    },
+    "BA/L600/4/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 4,
+      "Method": "OSFSC-2",
+      "Purity": 0.7472848475769606,
+      "ARI": 0.24450337726587643
+    },
+    "BA/L600/4/NNFC": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 4,
+      "Method": "NNFC",
+      "Purity": 0.6284922477717025,
+      "ARI": 0.06471985424759184
+    },
+    "BA/L600/3/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 3,
+      "Method": "OSFSC-1",
+      "Purity": 0.5317358972432961,
+      "ARI": -0.0002174900883595507
+    },
+    "BA/L600/4/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 4,
+      "Method": "OSFSC-1",
+      "Purity": 0.5308965620552768,
+      "ARI": 0.0004998546664667798
+    },
+    "BA/L600/0/FedVaDE": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 0,
+      "Method": "FedVaDE",
+      "Purity": 0.5354945219870929,
+      "ARI": -0.001508753944737502
+    },
+    "BA/L600/1/FedVaDE": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 1,
+      "Method": "FedVaDE",
+      "Purity": 0.6309875813128326,
+      "ARI": 0.06854991440541021
+    },
+    "BA/L600/2/FedVaDE": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 2,
+      "Method": "FedVaDE",
+      "Purity": 0.5470488541743423,
+      "ARI": 0.0009854501329464552
+    },
+    "BA/L600/3/FedVaDE": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 3,
+      "Method": "FedVaDE",
+      "Purity": 0.5643356118080072,
+      "ARI": 0.015484603894302245
+    },
+    "BA/L600/4/FedVaDE": {
+      "Dataset": "BA",
+      "L": 600,
+      "Seed": 4,
+      "Method": "FedVaDE",
+      "Purity": 0.5350910044191446,
+      "ARI": 0.002483002718515541
+    },
+    "BA/L700/0/kFed": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 0,
+      "Method": "kFed",
+      "Purity": 0.598223778847958,
+      "ARI": 0.03805649535862816
+    },
+    "BA/L700/0/FFCM-2": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 0,
+      "Method": "FFCM-2",
+      "Purity": 0.6051660516605166,
+      "ARI": 0.04378566034519007
+    },
+    "BA/L700/0/FFCM-1": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 0,
+      "Method": "FFCM-1",
+      "Purity": 0.5967227468884858,
+      "ARI": 0.03711983278142944
+    },
+    "BA/L700/0/NNFC": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 0,
+      "Method": "NNFC",
+      "Purity": 0.6014134717618362,
+      "ARI": 0.041038354166929386
+    },
+    "BA/L700/1/kFed": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 1,
+      "Method": "kFed",
+      "Purity": 0.5919273973472108,
+      "ARI": 0.0332480108367288
+    },
+    "BA/L700/1/FFCM-1": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 1,
+      "Method": "FFCM-1",
+      "Purity": 0.5847559814685537,
+      "ARI": 0.02842931825835571
+    },
+    "BA/L700/1/FFCM-2": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 1,
+      "Method": "FFCM-2",
+      "Purity": 0.5972583613632036,
+      "ARI": 0.037359949960203837
+    },
+    "BA/L700/0/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 0,
+      "Method": "OSFSC-2",
+      "Purity": 0.715929701669898,
+      "ARI": 0.18644297613447242
+    },
+    "BA/L700/1/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 1,
+      "Method": "OSFSC-2",
+      "Purity": 0.7319921304816907,
+      "ARI": 0.2152066112634586
+    },
+    "BA/L700/1/NNFC": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 1,
+      "Method": "NNFC",
+      "Purity": 0.5829155296058894,
+      "ARI": 0.026534363501790982
+    },
+    "BA/L700/2/kFed": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 2,
+      "Method": "kFed",
+      "Purity": 0.6074577979339885,
+      "ARI": 0.045702716991222275
+    },
+    "BA/L700/2/FFCM-1": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 2,
+      "Method": "FFCM-1",
+      "Purity": 0.5934744268077602,
+      "ARI": 0.034663131956216224
+    },
+    "BA/L700/2/FFCM-2": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 2,
+      "Method": "FFCM-2",
+      "Purity": 0.6057571176618796,
+      "ARI": 0.044296507603922945
+    },
+    "BA/L700/0/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 0,
+      "Method": "OSFSC-1",
+      "Purity": 0.5344299205703922,
+      "ARI": 0.0003236321291383858
+    },
+    "BA/L700/1/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 1,
+      "Method": "OSFSC-1",
+      "Purity": 0.5334771847432886,
+      "ARI": -0.0005240275623594053
+    },
+    "BA/L700/2/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 2,
+      "Method": "OSFSC-2",
+      "Purity": 0.732111363063744,
+      "ARI": 0.2154484367562404
+    },
+    "BA/L700/3/kFed": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 3,
+      "Method": "kFed",
+      "Purity": 0.5827645595458315,
+      "ARI": 0.027179572274157713
+    },
+    "BA/L700/2/NNFC": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 2,
+      "Method": "NNFC",
+      "Purity": 0.6521793902746283,
+      "ARI": 0.0907969091962346
+    },
+    "BA/L700/3/FFCM-2": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 3,
+      "Method": "FFCM-2",
+      "Purity": 0.6014543598902852,
+      "ARI": 0.040997865787433106
+    },
+    "BA/L700/3/FFCM-1": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 3,
+      "Method": "FFCM-1",
+      "Purity": 0.5890795432799643,
+      "ARI": 0.031613375039139684
+    },
+    "BA/L700/3/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 3,
+      "Method": "OSFSC-2",
+      "Purity": 0.695094724756012,
+      "ARI": 0.15214576323970544
+    },
+    "BA/L700/2/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 2,
+      "Method": "OSFSC-1",
+      "Purity": 0.5324389014865205,
+      "ARI": -0.0003678195339593956
+    },
+    "BA/L700/3/NNFC": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 3,
+      "Method": "NNFC",
+      "Purity": 0.6330292785609491,
+      "ARI": 0.0707243705330858
+    },
+    "BA/L700/4/kFed": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 4,
+      "Method": "kFed",
+      "Purity": 0.5767616382599847,
+      "ARI": 0.023294924557902313
+    },
+    "BA/L700/4/FFCM-1": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 4,
+      "Method": "FFCM-1",
+      "Purity": 0.5873187484100738,
+      "ARI": 0.030360294385497057
+    },
+    "BA/L700/4/FFCM-2": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 4,
+      "Method": "FFCM-2",
+      "Purity": 0.5955863647926736,
+      "ARI": 0.03635866922920799
+    },
+    "BA/L700/4/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 4,
+      "Method": "OSFSC-2",
+      "Purity": 0.732129229203765,
+      "ARI": 0.2154080428676405
+    },
+    "BA/L700/4/NNFC": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 4,
+      "Method": "NNFC",
+      "Purity": 0.600928516916815,
+      "ARI": 0.040684837377454514
+    },
+    "BA/L700/3/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 3,
+      "Method": "OSFSC-1",
+      "Purity": 0.5175097276264592,
+      "ARI": 2.5418110858772902e-05
+    },
+    "BA/L700/4/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 4,
+      "Method": "OSFSC-1",
+      "Purity": 0.5189519206308827,
+      "ARI": -5.806700121796966e-05
+    },
+    "BA/L700/0/FedVaDE": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 0,
+      "Method": "FedVaDE",
+      "Purity": 0.676089811745575,
+      "ARI": 0.12337620160091911
+    },
+    "BA/L700/1/FedVaDE": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 1,
+      "Method": "FedVaDE",
+      "Purity": 0.5666053182712445,
+      "ARI": 0.01582534352716263
+    },
+    "BA/L700/2/FedVaDE": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 2,
+      "Method": "FedVaDE",
+      "Purity": 0.722663139329806,
+      "ARI": 0.19764617657369027
+    },
+    "BA/L700/3/FedVaDE": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 3,
+      "Method": "FedVaDE",
+      "Purity": 0.5953945270140971,
+      "ARI": 0.03555254103634293
+    },
+    "BA/L700/4/FedVaDE": {
+      "Dataset": "BA",
+      "L": 700,
+      "Seed": 4,
+      "Method": "FedVaDE",
+      "Purity": 0.5731366064614601,
+      "ARI": 0.020370625725928997
+    },
+    "BA/L800/0/kFed": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 0,
+      "Method": "kFed",
+      "Purity": 0.6006782998741863,
+      "ARI": 0.03956226019603922
+    },
+    "BA/L800/0/FFCM-1": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 0,
+      "Method": "FFCM-1",
+      "Purity": 0.59143372900826,
+      "ARI": 0.03296406688196395
+    },
+    "BA/L800/0/FFCM-2": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 0,
+      "Method": "FFCM-2",
+      "Purity": 0.6034133800120344,
+      "ARI": 0.04193591864178533
+    },
+    "BA/L800/0/NNFC": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 0,
+      "Method": "NNFC",
+      "Purity": 0.658224385974509,
+      "ARI": 0.0961179912834106
+    },
+    "BA/L800/1/kFed": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 1,
+      "Method": "kFed",
+      "Purity": 0.5732562020246968,
+      "ARI": 0.021378045824701583
+    },
+    "BA/L800/1/FFCM-1": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 1,
+      "Method": "FFCM-1",
+      "Purity": 0.5848815218600512,
+      "ARI": 0.02874891396627807
+    },
+    "BA/L800/1/FFCM-2": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 1,
+      "Method": "FFCM-2",
+      "Purity": 0.5888864167315608,
+      "ARI": 0.03152431319598264
+    },
+    "BA/L800/0/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 0,
+      "Method": "OSFSC-2",
+      "Purity": 0.7465674744270007,
+      "ARI": 0.24292616161987313
+    },
+    "BA/L800/1/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 1,
+      "Method": "OSFSC-2",
+      "Purity": 0.705139615085104,
+      "ARI": 0.16828263575704783
+    },
+    "BA/L800/1/NNFC": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 1,
+      "Method": "NNFC",
+      "Purity": 0.6133051507397931,
+      "ARI": 0.05120571459805539
+    },
+    "BA/L800/2/kFed": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 2,
+      "Method": "kFed",
+      "Purity": 0.5756638878153812,
+      "ARI": 0.02271532895662018
+    },
+    "BA/L800/2/FFCM-1": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 2,
+      "Method": "FFCM-1",
+      "Purity": 0.5873129796278915,
+      "ARI": 0.030379896423366106
+    },
+    "BA/L800/2/FFCM-2": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 2,
+      "Method": "FFCM-2",
+      "Purity": 0.5912880251752884,
+      "ARI": 0.03318267099471622
+    },
+    "BA/L800/1/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 1,
+      "Method": "OSFSC-1",
+      "Purity": 0.5086772722216042,
+      "ARI": -0.00011076497245537123
+    },
+    "BA/L800/0/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 0,
+      "Method": "OSFSC-1",
+      "Purity": 0.5469066243640939,
+      "ARI": -0.00038990893641038674
+    },
+    "BA/L800/2/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 2,
+      "Method": "OSFSC-1",
+      "Purity": 0.5158725777066195,
+      "ARI": -0.00021231095558606246
+    },
+    "BA/L800/3/kFed": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 3,
+      "Method": "kFed",
+      "Purity": 0.5949706897496302,
+      "ARI": 0.03557437494997285
+    },
+    "BA/L800/2/NNFC": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 2,
+      "Method": "NNFC",
+      "Purity": 0.6071882073648761,
+      "ARI": 0.045827235382010875
+    },
+    "BA/L800/3/FFCM-2": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 3,
+      "Method": "FFCM-2",
+      "Purity": 0.60121623842656,
+      "ARI": 0.04055063618695437
+    },
+    "BA/L800/3/FFCM-1": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 3,
+      "Method": "FFCM-1",
+      "Purity": 0.589546923793349,
+      "ARI": 0.031813701093385466
+    },
+    "BA/L800/2/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 2,
+      "Method": "OSFSC-2",
+      "Purity": 0.7501242201733561,
+      "ARI": 0.2501844452859472
+    },
+    "BA/L800/3/NNFC": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 3,
+      "Method": "NNFC",
+      "Purity": 0.5839588012929382,
+      "ARI": 0.027558238672317884
+    },
+    "BA/L800/4/kFed": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 4,
+      "Method": "kFed",
+      "Purity": 0.6052778709605278,
+      "ARI": 0.043566121910889065
+    },
+    "BA/L800/3/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 3,
+      "Method": "OSFSC-2",
+      "Purity": 0.7371391004218485,
+      "ARI": 0.2248971927202027
+    },
+    "BA/L800/3/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 3,
+      "Method": "OSFSC-1",
+      "Purity": 0.5317482057743933,
+      "ARI": 7.920175704458147e-06
+    },
+    "BA/L800/4/FFCM-1": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 4,
+      "Method": "FFCM-1",
+      "Purity": 0.6004137314100414,
+      "ARI": 0.039971734254638874
+    },
+    "BA/L800/4/FFCM-2": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 4,
+      "Method": "FFCM-2",
+      "Purity": 0.6137202281113721,
+      "ARI": 0.05110244856553199
+    },
+    "BA/L800/4/NNFC": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 4,
+      "Method": "NNFC",
+      "Purity": 0.6190875545119088,
+      "ARI": 0.05470765260426428
+    },
+    "BA/L800/4/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 4,
+      "Method": "OSFSC-1",
+      "Purity": 0.5390249357039025,
+      "ARI": -0.0002142122870239996
+    },
+    "BA/L800/4/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 4,
+      "Method": "OSFSC-2",
+      "Purity": 0.7212903947221291,
+      "ARI": 0.19583129103640312
+    },
+    "BA/L800/0/FedVaDE": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 0,
+      "Method": "FedVaDE",
+      "Purity": 0.5469066243640939,
+      "ARI": 0.004599486473398295
+    },
+    "BA/L800/1/FedVaDE": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 1,
+      "Method": "FedVaDE",
+      "Purity": 0.5687506952942485,
+      "ARI": 0.018665502744336118
+    },
+    "BA/L800/2/FedVaDE": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 2,
+      "Method": "FedVaDE",
+      "Purity": 0.5717992601998565,
+      "ARI": 0.020548409227300193
+    },
+    "BA/L800/3/FedVaDE": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 3,
+      "Method": "FedVaDE",
+      "Purity": 0.5772201829836191,
+      "ARI": 0.02345570564900129
+    },
+    "BA/L800/4/FedVaDE": {
+      "Dataset": "BA",
+      "L": 800,
+      "Seed": 4,
+      "Method": "FedVaDE",
+      "Purity": 0.6479369339147937,
+      "ARI": 0.08428055306625984
+    },
+    "BA/L900/0/kFed": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 0,
+      "Method": "kFed",
+      "Purity": 0.5765020555748179,
+      "ARI": 0.02335308442800709
+    },
+    "BA/L900/0/FFCM-1": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 0,
+      "Method": "FFCM-1",
+      "Purity": 0.5945316756649661,
+      "ARI": 0.03569298458793184
+    },
+    "BA/L900/0/FFCM-2": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 0,
+      "Method": "FFCM-2",
+      "Purity": 0.5905691217989995,
+      "ARI": 0.03275632964745686
+    },
+    "BA/L900/0/NNFC": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 0,
+      "Method": "NNFC",
+      "Purity": 0.5846252910000496,
+      "ARI": 0.028581909141576614
+    },
+    "BA/L900/1/kFed": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 1,
+      "Method": "kFed",
+      "Purity": 0.5842247966477693,
+      "ARI": 0.02820060939327334
+    },
+    "BA/L900/1/FFCM-1": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 1,
+      "Method": "FFCM-1",
+      "Purity": 0.5958097116095638,
+      "ARI": 0.03661006119143699
+    },
+    "BA/L900/1/FFCM-2": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 1,
+      "Method": "FFCM-2",
+      "Purity": 0.6049790485580478,
+      "ARI": 0.043946111126603224
+    },
+    "BA/L900/0/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 0,
+      "Method": "OSFSC-1",
+      "Purity": 0.5053246817573926,
+      "ARI": -6.587099781647935e-05
+    },
+    "BA/L900/0/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 0,
+      "Method": "OSFSC-2",
+      "Purity": 0.7578879587894398,
+      "ARI": 0.2659880431840528
+    },
+    "BA/L900/1/NNFC": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 1,
+      "Method": "NNFC",
+      "Purity": 0.6009366526990387,
+      "ARI": 0.04036666161095608
+    },
+    "BA/L900/2/kFed": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 2,
+      "Method": "kFed",
+      "Purity": 0.5801670042986313,
+      "ARI": 0.025527107604591183
+    },
+    "BA/L900/2/FFCM-1": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 2,
+      "Method": "FFCM-1",
+      "Purity": 0.5881713523395424,
+      "ARI": 0.030990998857850175
+    },
+    "BA/L900/2/FFCM-2": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 2,
+      "Method": "FFCM-2",
+      "Purity": 0.5984485399476259,
+      "ARI": 0.03862745577560577
+    },
+    "BA/L900/1/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 1,
+      "Method": "OSFSC-1",
+      "Purity": 0.5160463396598471,
+      "ARI": -0.0001474171979135959
+    },
+    "BA/L900/1/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 1,
+      "Method": "OSFSC-2",
+      "Purity": 0.5408922849396105,
+      "ARI": 0.006247414161068603
+    },
+    "BA/L900/2/NNFC": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 2,
+      "Method": "NNFC",
+      "Purity": 0.611739710460003,
+      "ARI": 0.04954493044963391
+    },
+    "BA/L900/3/kFed": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 3,
+      "Method": "kFed",
+      "Purity": 0.5814728258167172,
+      "ARI": 0.026355568285365696
+    },
+    "BA/L900/3/FFCM-1": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 3,
+      "Method": "FFCM-1",
+      "Purity": 0.5885336383073939,
+      "ARI": 0.031241943407379864
+    },
+    "BA/L900/3/FFCM-2": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 3,
+      "Method": "FFCM-2",
+      "Purity": 0.6002685097707722,
+      "ARI": 0.0400595942631717
+    },
+    "BA/L900/2/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 2,
+      "Method": "OSFSC-1",
+      "Purity": 0.5156875339690696,
+      "ARI": -2.767938820132458e-05
+    },
+    "BA/L900/2/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 2,
+      "Method": "OSFSC-2",
+      "Purity": 0.7367458866544789,
+      "ARI": 0.22414263999728945
+    },
+    "BA/L900/3/NNFC": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 3,
+      "Method": "NNFC",
+      "Purity": 0.5971856198100542,
+      "ARI": 0.03738273320573655
+    },
+    "BA/L900/4/kFed": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 4,
+      "Method": "kFed",
+      "Purity": 0.5870292064116432,
+      "ARI": 0.030026476690915037
+    },
+    "BA/L900/4/FFCM-1": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 4,
+      "Method": "FFCM-1",
+      "Purity": 0.5904710394335726,
+      "ARI": 0.032576715995191415
+    },
+    "BA/L900/3/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 3,
+      "Method": "OSFSC-2",
+      "Purity": 0.7634130575307045,
+      "ARI": 0.27750927639023676
+    },
+    "BA/L900/3/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 3,
+      "Method": "OSFSC-1",
+      "Purity": 0.5172293769578837,
+      "ARI": -0.0001613734801563213
+    },
+    "BA/L900/4/FFCM-2": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 4,
+      "Method": "FFCM-2",
+      "Purity": 0.599173960074737,
+      "ARI": 0.03911317821252201
+    },
+    "BA/L900/4/NNFC": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 4,
+      "Method": "NNFC",
+      "Purity": 0.6437211131871374,
+      "ARI": 0.08175065311649364
+    },
+    "BA/L900/4/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 4,
+      "Method": "OSFSC-2",
+      "Purity": 0.722244075130298,
+      "ARI": 0.1975283251742609
+    },
+    "BA/L900/4/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 4,
+      "Method": "OSFSC-1",
+      "Purity": 0.521781886124496,
+      "ARI": -8.563653311374758e-05
+    },
+    "BA/L900/0/FedVaDE": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 0,
+      "Method": "FedVaDE",
+      "Purity": 0.5558967754717916,
+      "ARI": 0.012448562664534485
+    },
+    "BA/L900/1/FedVaDE": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 1,
+      "Method": "FedVaDE",
+      "Purity": 0.6206063593788513,
+      "ARI": 0.05758359706966419
+    },
+    "BA/L900/2/FedVaDE": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 2,
+      "Method": "FedVaDE",
+      "Purity": 0.5299174860418004,
+      "ARI": 0.0028676885350087757
+    },
+    "BA/L900/3/FedVaDE": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 3,
+      "Method": "FedVaDE",
+      "Purity": 0.5172293769578837,
+      "ARI": 0.0
+    },
+    "BA/L900/4/FedVaDE": {
+      "Dataset": "BA",
+      "L": 900,
+      "Seed": 4,
+      "Method": "FedVaDE",
+      "Purity": 0.5596912184088898,
+      "ARI": 0.014032408468427226
+    },
+    "BA/L1000/0/kFed": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 0,
+      "Method": "kFed",
+      "Purity": 0.579389927542714,
+      "ARI": 0.025071121230915115
+    },
+    "BA/L1000/0/FFCM-2": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 0,
+      "Method": "FFCM-2",
+      "Purity": 0.5959388138473924,
+      "ARI": 0.03670486670733969
+    },
+    "BA/L1000/0/FFCM-1": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 0,
+      "Method": "FFCM-1",
+      "Purity": 0.5881563646122193,
+      "ARI": 0.030998985791966898
+    },
+    "BA/L1000/0/NNFC": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 0,
+      "Method": "NNFC",
+      "Purity": 0.5966544413632704,
+      "ARI": 0.03711294300948229
+    },
+    "BA/L1000/1/kFed": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 1,
+      "Method": "kFed",
+      "Purity": 0.5960982980047105,
+      "ARI": 0.03624326136792845
+    },
+    "BA/L1000/1/FFCM-1": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 1,
+      "Method": "FFCM-1",
+      "Purity": 0.5933875483268898,
+      "ARI": 0.034545977962084834
+    },
+    "BA/L1000/1/FFCM-2": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 1,
+      "Method": "FFCM-2",
+      "Purity": 0.6048082477891836,
+      "ARI": 0.043380747985916845
+    },
+    "BA/L1000/0/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 0,
+      "Method": "OSFSC-2",
+      "Purity": 0.7358439932015386,
+      "ARI": 0.2224481347702514
+    },
+    "BA/L1000/0/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 0,
+      "Method": "OSFSC-1",
+      "Purity": 0.5135969228016817,
+      "ARI": -0.000312194987039004
+    },
+    "BA/L1000/1/NNFC": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 1,
+      "Method": "NNFC",
+      "Purity": 0.5885881882415678,
+      "ARI": 0.0305023329289318
+    },
+    "BA/L1000/2/kFed": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 2,
+      "Method": "kFed",
+      "Purity": 0.5897710059698833,
+      "ARI": 0.03158096015718274
+    },
+    "BA/L1000/2/FFCM-1": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 2,
+      "Method": "FFCM-1",
+      "Purity": 0.5914194065757818,
+      "ARI": 0.03314392823122503
+    },
+    "BA/L1000/2/FFCM-2": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 2,
+      "Method": "FFCM-2",
+      "Purity": 0.6038492381716118,
+      "ARI": 0.04266797746231217
+    },
+    "BA/L1000/1/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 1,
+      "Method": "OSFSC-1",
+      "Purity": 0.5375283295560592,
+      "ARI": -0.00023041095156597723
+    },
+    "BA/L1000/1/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 1,
+      "Method": "OSFSC-2",
+      "Purity": 0.7243478647291473,
+      "ARI": 0.20128964775492272
+    },
+    "BA/L1000/2/NNFC": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 2,
+      "Method": "NNFC",
+      "Purity": 0.5953399269357569,
+      "ARI": 0.03558271152148722
+    },
+    "BA/L1000/3/kFed": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 3,
+      "Method": "kFed",
+      "Purity": 0.5990957045968349,
+      "ARI": 0.038797129742616114
+    },
+    "BA/L1000/3/FFCM-1": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 3,
+      "Method": "FFCM-1",
+      "Purity": 0.5936433352542223,
+      "ARI": 0.034827019564732366
+    },
+    "BA/L1000/2/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 2,
+      "Method": "OSFSC-1",
+      "Purity": 0.5340817963111467,
+      "ARI": -0.00031817482985053796
+    },
+    "BA/L1000/3/FFCM-2": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 3,
+      "Method": "FFCM-2",
+      "Purity": 0.6024646482556851,
+      "ARI": 0.04158046239673761
+    },
+    "BA/L1000/2/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 2,
+      "Method": "OSFSC-2",
+      "Purity": 0.7389735364875701,
+      "ARI": 0.22833726200749413
+    },
+    "BA/L1000/3/NNFC": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 3,
+      "Method": "NNFC",
+      "Purity": 0.6184671306352232,
+      "ARI": 0.05457074760999053
+    },
+    "BA/L1000/4/kFed": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 4,
+      "Method": "kFed",
+      "Purity": 0.6076285828201834,
+      "ARI": 0.045605174100708384
+    },
+    "BA/L1000/4/FFCM-1": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 4,
+      "Method": "FFCM-1",
+      "Purity": 0.5991671465910601,
+      "ARI": 0.03892046687653271
+    },
+    "BA/L1000/4/FFCM-2": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 4,
+      "Method": "FFCM-2",
+      "Purity": 0.6115713462986754,
+      "ARI": 0.04913676483380372
+    },
+    "BA/L1000/3/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 3,
+      "Method": "OSFSC-2",
+      "Purity": 0.7220621481448646,
+      "ARI": 0.19694882800419777
+    },
+    "BA/L1000/3/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 3,
+      "Method": "OSFSC-1",
+      "Purity": 0.5326033955405824,
+      "ARI": -0.00023982692516772062
+    },
+    "BA/L1000/4/NNFC": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 4,
+      "Method": "NNFC",
+      "Purity": 0.5433039471935498,
+      "ARI": 0.0004284354794896778
+    },
+    "BA/L1000/4/OSFSC-1": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 4,
+      "Method": "OSFSC-1",
+      "Purity": 0.5433039471935498,
+      "ARI": -0.0007902071002943595
+    },
+    "BA/L1000/4/OSFSC-2": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 4,
+      "Method": "OSFSC-2",
+      "Purity": 0.7241837593585256,
+      "ARI": 0.2009777692626636
+    },
+    "BA/L1000/0/FedVaDE": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 0,
+      "Method": "FedVaDE",
+      "Purity": 0.5216924590750515,
+      "ARI": 0.0017590029676812734
+    },
+    "BA/L1000/1/FedVaDE": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 1,
+      "Method": "FedVaDE",
+      "Purity": 0.63133804381638,
+      "ARI": 0.06657931390626834
+    },
+    "BA/L1000/2/FedVaDE": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 2,
+      "Method": "FedVaDE",
+      "Purity": 0.6495589414595028,
+      "ARI": 0.08731126607952115
+    },
+    "BA/L1000/3/FedVaDE": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 3,
+      "Method": "FedVaDE",
+      "Purity": 0.5326033955405824,
+      "ARI": -0.00027009426944561525
+    },
+    "BA/L1000/4/FedVaDE": {
+      "Dataset": "BA",
+      "L": 1000,
+      "Seed": 4,
+      "Method": "FedVaDE",
+      "Purity": 0.5648340938289107,
+      "ARI": 0.01559349493007715
+    }
+  }
+}
