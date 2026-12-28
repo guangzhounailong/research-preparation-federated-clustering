@@ -8,3 +8,4 @@ __pycache__/
 .run.lock
 *.json.lock
 /VaDE/results/full66/
+/VaDE/VaDE/

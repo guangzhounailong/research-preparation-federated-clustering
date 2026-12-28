@@ -1,4 +1,0 @@
-[submodule "VaDE/VaDE"]
-	path = VaDE/VaDE
-	url = https://github.com/slim1017/VaDE.git
-	ignore = untracked
