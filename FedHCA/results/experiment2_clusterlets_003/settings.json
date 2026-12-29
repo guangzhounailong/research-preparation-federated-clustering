@@ -1,0 +1,23 @@
+{
+  "dataset": "CA",
+  "client_ids": [
+    1,
+    7
+  ],
+  "seed": 11,
+  "perplexity": 30,
+  "rate": 0.03,
+  "k_0": 0.5,
+  "patterns": [
+    "Calm Sleep",
+    "REM Sleep",
+    "Calm Vigilance",
+    "Active Vigilance",
+    "Shift Pattern",
+    "Accelerative/Decelerative Pattern",
+    "Decelerative Pattern",
+    "Largely Decelerative Pattern",
+    "Flat-Sinusoidal Pattern",
+    "Suspect Pattern"
+  ]
+}
