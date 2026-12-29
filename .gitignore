@@ -9,3 +9,6 @@ __pycache__/
 *.json.lock
 /VaDE/results/full66/
 /VaDE/VaDE/
+*AGENTS.md
+*EXPERIMENTS.md
+*PROGRESS.md

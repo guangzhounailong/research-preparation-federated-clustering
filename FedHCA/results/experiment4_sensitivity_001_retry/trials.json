@@ -1,0 +1,9174 @@
+[
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.3,
+    "seed": 11,
+    "Purity": 0.338442673206622,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.3,
+    "seed": 12,
+    "Purity": 0.324340895156346,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.3,
+    "seed": 13,
+    "Purity": 0.305947271612508,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.3,
+    "seed": 14,
+    "Purity": 0.34886572654813,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.3,
+    "seed": 15,
+    "Purity": 0.312078479460454,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.3,
+    "seed": 16,
+    "Purity": 0.354996934396076,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.3,
+    "seed": 17,
+    "Purity": 0.311465358675659,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.3,
+    "seed": 18,
+    "Purity": 0.30226854690374,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.3,
+    "seed": 19,
+    "Purity": 0.309012875536481,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.3,
+    "seed": 20,
+    "Purity": 0.348252605763335,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.4,
+    "seed": 11,
+    "Purity": 0.312078479460454,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.4,
+    "seed": 12,
+    "Purity": 0.319435928877989,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.4,
+    "seed": 13,
+    "Purity": 0.317596566523605,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.4,
+    "seed": 14,
+    "Purity": 0.312078479460454,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.4,
+    "seed": 15,
+    "Purity": 0.302881667688535,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.4,
+    "seed": 16,
+    "Purity": 0.297976701410178,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.4,
+    "seed": 17,
+    "Purity": 0.307786633966892,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.4,
+    "seed": 18,
+    "Purity": 0.318822808093194,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.4,
+    "seed": 19,
+    "Purity": 0.309012875536481,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.4,
+    "seed": 20,
+    "Purity": 0.308399754751686,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.5,
+    "seed": 11,
+    "Purity": 0.328632740649908,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.5,
+    "seed": 12,
+    "Purity": 0.301655426118945,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.5,
+    "seed": 13,
+    "Purity": 0.368485591661557,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.5,
+    "seed": 14,
+    "Purity": 0.351318209687308,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.5,
+    "seed": 15,
+    "Purity": 0.337216431637032,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.5,
+    "seed": 16,
+    "Purity": 0.339055793991416,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.5,
+    "seed": 17,
+    "Purity": 0.320662170447578,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.5,
+    "seed": 18,
+    "Purity": 0.36480686695279,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.5,
+    "seed": 19,
+    "Purity": 0.334763948497854,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.5,
+    "seed": 20,
+    "Purity": 0.33292458614347,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.6,
+    "seed": 11,
+    "Purity": 0.3635806253832,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.6,
+    "seed": 12,
+    "Purity": 0.346413243408952,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.6,
+    "seed": 13,
+    "Purity": 0.352544451256898,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.6,
+    "seed": 14,
+    "Purity": 0.343960760269773,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.6,
+    "seed": 15,
+    "Purity": 0.32618025751073,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.6,
+    "seed": 16,
+    "Purity": 0.340282035561006,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.6,
+    "seed": 17,
+    "Purity": 0.322501532801962,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.6,
+    "seed": 18,
+    "Purity": 0.351318209687308,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.6,
+    "seed": 19,
+    "Purity": 0.333537706928265,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.6,
+    "seed": 20,
+    "Purity": 0.349478847332925,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.7,
+    "seed": 11,
+    "Purity": 0.34886572654813,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.7,
+    "seed": 12,
+    "Purity": 0.359288779889638,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.7,
+    "seed": 13,
+    "Purity": 0.353770692826487,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.7,
+    "seed": 14,
+    "Purity": 0.351318209687308,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.7,
+    "seed": 15,
+    "Purity": 0.342121397915389,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.7,
+    "seed": 16,
+    "Purity": 0.368485591661557,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.7,
+    "seed": 17,
+    "Purity": 0.33415082771306,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.7,
+    "seed": 18,
+    "Purity": 0.355610055180871,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.7,
+    "seed": 19,
+    "Purity": 0.345187001839362,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.7,
+    "seed": 20,
+    "Purity": 0.351931330472103,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.8,
+    "seed": 11,
+    "Purity": 0.334763948497854,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.8,
+    "seed": 12,
+    "Purity": 0.347639484978541,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.8,
+    "seed": 13,
+    "Purity": 0.353770692826487,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.8,
+    "seed": 14,
+    "Purity": 0.345800122624157,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.8,
+    "seed": 15,
+    "Purity": 0.338442673206622,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.8,
+    "seed": 16,
+    "Purity": 0.355610055180871,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.8,
+    "seed": 17,
+    "Purity": 0.346413243408952,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.8,
+    "seed": 18,
+    "Purity": 0.352544451256898,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.8,
+    "seed": 19,
+    "Purity": 0.341508277130595,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.8,
+    "seed": 20,
+    "Purity": 0.350091968117719,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.9,
+    "seed": 11,
+    "Purity": 0.346413243408952,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.9,
+    "seed": 12,
+    "Purity": 0.358062538320049,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.9,
+    "seed": 13,
+    "Purity": 0.349478847332925,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.9,
+    "seed": 14,
+    "Purity": 0.359901900674433,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.9,
+    "seed": 15,
+    "Purity": 0.350091968117719,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.9,
+    "seed": 16,
+    "Purity": 0.353157572041692,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.9,
+    "seed": 17,
+    "Purity": 0.335377069282649,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.9,
+    "seed": 18,
+    "Purity": 0.378295524218271,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.9,
+    "seed": 19,
+    "Purity": 0.338442673206622,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 0.9,
+    "seed": 20,
+    "Purity": 0.348252605763335,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 1.0,
+    "seed": 11,
+    "Purity": 0.320662170447578,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 1.0,
+    "seed": 12,
+    "Purity": 0.356223175965665,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 1.0,
+    "seed": 13,
+    "Purity": 0.336603310852238,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 1.0,
+    "seed": 14,
+    "Purity": 0.353157572041692,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 1.0,
+    "seed": 15,
+    "Purity": 0.384426732066217,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 1.0,
+    "seed": 16,
+    "Purity": 0.351318209687308,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 1.0,
+    "seed": 17,
+    "Purity": 0.347026364193746,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 1.0,
+    "seed": 18,
+    "Purity": 0.338442673206622,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 1.0,
+    "seed": 19,
+    "Purity": 0.358675659104844,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.001,
+    "ratio": 1.0,
+    "seed": 20,
+    "Purity": 0.348252605763335,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.3,
+    "seed": 11,
+    "Purity": 0.341508277130595,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.3,
+    "seed": 12,
+    "Purity": 0.309625996321275,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.3,
+    "seed": 13,
+    "Purity": 0.400980993255671,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.3,
+    "seed": 14,
+    "Purity": 0.334763948497854,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.3,
+    "seed": 15,
+    "Purity": 0.320662170447578,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.3,
+    "seed": 16,
+    "Purity": 0.346413243408952,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.3,
+    "seed": 17,
+    "Purity": 0.351931330472103,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.3,
+    "seed": 18,
+    "Purity": 0.372164316370325,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.3,
+    "seed": 19,
+    "Purity": 0.31023911710607,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.3,
+    "seed": 20,
+    "Purity": 0.343347639484979,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.4,
+    "seed": 11,
+    "Purity": 0.320662170447578,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.4,
+    "seed": 12,
+    "Purity": 0.361741263028817,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.4,
+    "seed": 13,
+    "Purity": 0.385039852851012,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.4,
+    "seed": 14,
+    "Purity": 0.390557939914163,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.4,
+    "seed": 15,
+    "Purity": 0.364193746167995,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.4,
+    "seed": 16,
+    "Purity": 0.307173513182097,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.4,
+    "seed": 17,
+    "Purity": 0.33292458614347,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.4,
+    "seed": 18,
+    "Purity": 0.310852237890864,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.4,
+    "seed": 19,
+    "Purity": 0.383200490496628,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.4,
+    "seed": 20,
+    "Purity": 0.38749233599019,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.5,
+    "seed": 11,
+    "Purity": 0.453096259963213,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.5,
+    "seed": 12,
+    "Purity": 0.359901900674433,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.5,
+    "seed": 13,
+    "Purity": 0.43408951563458,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.5,
+    "seed": 14,
+    "Purity": 0.38749233599019,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.5,
+    "seed": 15,
+    "Purity": 0.362354383813611,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.5,
+    "seed": 16,
+    "Purity": 0.392397302268547,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.5,
+    "seed": 17,
+    "Purity": 0.499080318822808,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.5,
+    "seed": 18,
+    "Purity": 0.390557939914163,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.5,
+    "seed": 19,
+    "Purity": 0.388718577559779,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.5,
+    "seed": 20,
+    "Purity": 0.366646229307174,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.6,
+    "seed": 11,
+    "Purity": 0.469037400367872,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.6,
+    "seed": 12,
+    "Purity": 0.50337216431637,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.6,
+    "seed": 13,
+    "Purity": 0.397302268546904,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.6,
+    "seed": 14,
+    "Purity": 0.402820355610055,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.6,
+    "seed": 15,
+    "Purity": 0.421213979153893,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.6,
+    "seed": 16,
+    "Purity": 0.424892703862661,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.6,
+    "seed": 17,
+    "Purity": 0.482526057633354,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.6,
+    "seed": 18,
+    "Purity": 0.375843041079093,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.6,
+    "seed": 19,
+    "Purity": 0.377682403433476,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.6,
+    "seed": 20,
+    "Purity": 0.427345187001839,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.7,
+    "seed": 11,
+    "Purity": 0.431023911710607,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.7,
+    "seed": 12,
+    "Purity": 0.421213979153893,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.7,
+    "seed": 13,
+    "Purity": 0.453709380748007,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.7,
+    "seed": 14,
+    "Purity": 0.475781729000613,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.7,
+    "seed": 15,
+    "Purity": 0.386266094420601,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.7,
+    "seed": 16,
+    "Purity": 0.399141630901288,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.7,
+    "seed": 17,
+    "Purity": 0.46474555487431,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.7,
+    "seed": 18,
+    "Purity": 0.510116492949111,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.7,
+    "seed": 19,
+    "Purity": 0.443286327406499,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.7,
+    "seed": 20,
+    "Purity": 0.405885959534028,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.8,
+    "seed": 11,
+    "Purity": 0.467811158798283,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.8,
+    "seed": 12,
+    "Purity": 0.509503372164316,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.8,
+    "seed": 13,
+    "Purity": 0.51931330472103,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.8,
+    "seed": 14,
+    "Purity": 0.505824647455549,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.8,
+    "seed": 15,
+    "Purity": 0.472103004291846,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.8,
+    "seed": 16,
+    "Purity": 0.490496627835684,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.8,
+    "seed": 17,
+    "Purity": 0.38749233599019,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.8,
+    "seed": 18,
+    "Purity": 0.394236664622931,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.8,
+    "seed": 19,
+    "Purity": 0.47271612507664,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.8,
+    "seed": 20,
+    "Purity": 0.568976088289393,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.9,
+    "seed": 11,
+    "Purity": 0.559166155732679,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.9,
+    "seed": 12,
+    "Purity": 0.475781729000613,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.9,
+    "seed": 13,
+    "Purity": 0.548743102391171,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.9,
+    "seed": 14,
+    "Purity": 0.505211526670754,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.9,
+    "seed": 15,
+    "Purity": 0.534641324340895,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.9,
+    "seed": 16,
+    "Purity": 0.538933169834457,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.9,
+    "seed": 17,
+    "Purity": 0.519926425505825,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.9,
+    "seed": 18,
+    "Purity": 0.55119558553035,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.9,
+    "seed": 19,
+    "Purity": 0.527896995708154,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 0.9,
+    "seed": 20,
+    "Purity": 0.587369711833231,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 1.0,
+    "seed": 11,
+    "Purity": 0.554261189454322,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 1.0,
+    "seed": 12,
+    "Purity": 0.507664009809933,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 1.0,
+    "seed": 23,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 13
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 1.0,
+    "seed": 24,
+    "Purity": 0.5315757204169221,
+    "status": "success",
+    "original_seed": 14
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 1.0,
+    "seed": 15,
+    "Purity": 0.583077866339669,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 1.0,
+    "seed": 16,
+    "Purity": 0.561618638871858,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 1.0,
+    "seed": 17,
+    "Purity": 0.545677498467198,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 1.0,
+    "seed": 28,
+    "Purity": 0.47087676272225626,
+    "status": "success",
+    "original_seed": 18
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 1.0,
+    "seed": 19,
+    "Purity": 0.586756591048437,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.005,
+    "ratio": 1.0,
+    "seed": 20,
+    "Purity": 0.494788473329246,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.3,
+    "seed": 11,
+    "Purity": 0.419987737584304,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.3,
+    "seed": 12,
+    "Purity": 0.580012262415696,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.3,
+    "seed": 13,
+    "Purity": 0.554874310239117,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.3,
+    "seed": 14,
+    "Purity": 0.416922133660331,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.3,
+    "seed": 15,
+    "Purity": 0.475781729000613,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.3,
+    "seed": 16,
+    "Purity": 0.384426732066217,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.3,
+    "seed": 17,
+    "Purity": 0.35683629675046,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.3,
+    "seed": 18,
+    "Purity": 0.389944819129368,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.3,
+    "seed": 19,
+    "Purity": 0.318822808093194,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.3,
+    "seed": 20,
+    "Purity": 0.340282035561006,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.4,
+    "seed": 11,
+    "Purity": 0.565297363580625,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.4,
+    "seed": 12,
+    "Purity": 0.499080318822808,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.4,
+    "seed": 13,
+    "Purity": 0.571428571428571,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.4,
+    "seed": 14,
+    "Purity": 0.578786020846107,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.4,
+    "seed": 15,
+    "Purity": 0.581238503985285,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.4,
+    "seed": 16,
+    "Purity": 0.568362967504598,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.4,
+    "seed": 17,
+    "Purity": 0.374616799509503,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.4,
+    "seed": 18,
+    "Purity": 0.555487431023912,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.4,
+    "seed": 19,
+    "Purity": 0.455548743102391,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.4,
+    "seed": 20,
+    "Purity": 0.54322501532802,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.5,
+    "seed": 21,
+    "Purity": 0.522378908645003,
+    "status": "success",
+    "original_seed": 11
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.5,
+    "seed": 12,
+    "Purity": 0.561005518087063,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.5,
+    "seed": 13,
+    "Purity": 0.576333537706928,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.5,
+    "seed": 14,
+    "Purity": 0.524218270999387,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.5,
+    "seed": 15,
+    "Purity": 0.536480686695279,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.5,
+    "seed": 16,
+    "Purity": 0.552421827099939,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.5,
+    "seed": 27,
+    "Purity": 0.5205395462906193,
+    "status": "success",
+    "original_seed": 17
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.5,
+    "seed": 18,
+    "Purity": 0.483139178418148,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.5,
+    "seed": 19,
+    "Purity": 0.51931330472103,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.5,
+    "seed": 20,
+    "Purity": 0.46474555487431,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.6,
+    "seed": 11,
+    "Purity": 0.536480686695279,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.6,
+    "seed": 12,
+    "Purity": 0.549356223175966,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.6,
+    "seed": 13,
+    "Purity": 0.515634580012262,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.6,
+    "seed": 14,
+    "Purity": 0.486817903126916,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.6,
+    "seed": 25,
+    "Purity": 0.5377069282648682,
+    "status": "success",
+    "original_seed": 15
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.6,
+    "seed": 16,
+    "Purity": 0.455548743102391,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.6,
+    "seed": 27,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 17
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.6,
+    "seed": 28,
+    "Purity": 0.5088902513795218,
+    "status": "success",
+    "original_seed": 18
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.6,
+    "seed": 19,
+    "Purity": 0.493562231759657,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.6,
+    "seed": 20,
+    "Purity": 0.58185162477008,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.7,
+    "seed": 11,
+    "Purity": 0.489883507050889,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.7,
+    "seed": 12,
+    "Purity": 0.559166155732679,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.7,
+    "seed": 13,
+    "Purity": 0.508890251379522,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.7,
+    "seed": 14,
+    "Purity": 0.454322501532802,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.7,
+    "seed": 25,
+    "Purity": 0.5450643776824035,
+    "status": "success",
+    "original_seed": 15
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.7,
+    "seed": 16,
+    "Purity": 0.5113427345187,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.7,
+    "seed": 27,
+    "Purity": 0.43776824034334766,
+    "status": "success",
+    "original_seed": 17
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.7,
+    "seed": 18,
+    "Purity": 0.538933169834457,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.7,
+    "seed": 19,
+    "Purity": 0.505211526670754,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.7,
+    "seed": 30,
+    "Purity": 0.5487431023911711,
+    "status": "success",
+    "original_seed": 20
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.8,
+    "seed": 11,
+    "Purity": 0.477621091354997,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.8,
+    "seed": 22,
+    "Purity": 0.513182096873084,
+    "status": "success",
+    "original_seed": 12
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.8,
+    "seed": 13,
+    "Purity": 0.568362967504598,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.8,
+    "seed": 14,
+    "Purity": 0.519926425505825,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.8,
+    "seed": 15,
+    "Purity": 0.539546290619252,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.8,
+    "seed": 16,
+    "Purity": 0.511955855303495,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.8,
+    "seed": 17,
+    "Purity": 0.541385652973636,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.8,
+    "seed": 18,
+    "Purity": 0.529736358062538,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.8,
+    "seed": 19,
+    "Purity": 0.578786020846107,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.8,
+    "seed": 20,
+    "Purity": 0.537093807480074,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.9,
+    "seed": 21,
+    "Purity": 0.5272838749233599,
+    "status": "success",
+    "original_seed": 11
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.9,
+    "seed": 12,
+    "Purity": 0.541385652973636,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.9,
+    "seed": 13,
+    "Purity": 0.553034947884733,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.9,
+    "seed": 24,
+    "Purity": 0.4475781729000613,
+    "status": "success",
+    "original_seed": 14
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.9,
+    "seed": 15,
+    "Purity": 0.554261189454322,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.9,
+    "seed": 16,
+    "Purity": 0.484978540772532,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.9,
+    "seed": 27,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 17
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.9,
+    "seed": 18,
+    "Purity": 0.54322501532802,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.9,
+    "seed": 19,
+    "Purity": 0.469650521152667,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 0.9,
+    "seed": 20,
+    "Purity": 0.494175352544451,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 1.0,
+    "seed": 11,
+    "Purity": 0.546290619251993,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 1.0,
+    "seed": 12,
+    "Purity": 0.538933169834457,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 1.0,
+    "seed": 13,
+    "Purity": 0.535867565910484,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 1.0,
+    "seed": 14,
+    "Purity": 0.528510116492949,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 1.0,
+    "seed": 15,
+    "Purity": 0.477007970570202,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 1.0,
+    "seed": 16,
+    "Purity": 0.506437768240343,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 1.0,
+    "seed": 17,
+    "Purity": 0.527896995708154,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 1.0,
+    "seed": 18,
+    "Purity": 0.559779276517474,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 1.0,
+    "seed": 19,
+    "Purity": 0.506437768240343,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.01,
+    "ratio": 1.0,
+    "seed": 20,
+    "Purity": 0.535867565910484,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.3,
+    "seed": 11,
+    "Purity": 0.566523605150215,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.3,
+    "seed": 12,
+    "Purity": 0.566523605150215,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.3,
+    "seed": 13,
+    "Purity": 0.540159411404047,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.3,
+    "seed": 14,
+    "Purity": 0.541385652973636,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.3,
+    "seed": 15,
+    "Purity": 0.587982832618026,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.3,
+    "seed": 16,
+    "Purity": 0.576333537706928,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.3,
+    "seed": 17,
+    "Purity": 0.572654812998161,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.3,
+    "seed": 18,
+    "Purity": 0.536480686695279,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.3,
+    "seed": 19,
+    "Purity": 0.492949110974862,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.3,
+    "seed": 20,
+    "Purity": 0.548743102391171,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.4,
+    "seed": 11,
+    "Purity": 0.50337216431637,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.4,
+    "seed": 12,
+    "Purity": 0.597179644389945,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.4,
+    "seed": 13,
+    "Purity": 0.537706928264868,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.4,
+    "seed": 14,
+    "Purity": 0.560392397302268,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.4,
+    "seed": 15,
+    "Purity": 0.494788473329246,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.4,
+    "seed": 16,
+    "Purity": 0.533415082771306,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.4,
+    "seed": 17,
+    "Purity": 0.575107296137339,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.4,
+    "seed": 18,
+    "Purity": 0.564071122011036,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.4,
+    "seed": 19,
+    "Purity": 0.578786020846107,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.4,
+    "seed": 20,
+    "Purity": 0.575720416922134,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.5,
+    "seed": 11,
+    "Purity": 0.497854077253219,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.5,
+    "seed": 12,
+    "Purity": 0.52728387492336,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.5,
+    "seed": 13,
+    "Purity": 0.545677498467198,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.5,
+    "seed": 14,
+    "Purity": 0.58062538320049,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.5,
+    "seed": 15,
+    "Purity": 0.439607602697732,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.5,
+    "seed": 16,
+    "Purity": 0.568976088289393,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.5,
+    "seed": 17,
+    "Purity": 0.54199877375843,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.5,
+    "seed": 18,
+    "Purity": 0.455548743102391,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.5,
+    "seed": 19,
+    "Purity": 0.547516860821582,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.5,
+    "seed": 20,
+    "Purity": 0.579399141630901,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.6,
+    "seed": 11,
+    "Purity": 0.554874310239117,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.6,
+    "seed": 12,
+    "Purity": 0.49540159411404,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.6,
+    "seed": 13,
+    "Purity": 0.534641324340895,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.6,
+    "seed": 14,
+    "Purity": 0.47271612507664,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.6,
+    "seed": 15,
+    "Purity": 0.454935622317597,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.6,
+    "seed": 16,
+    "Purity": 0.578172900061312,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.6,
+    "seed": 17,
+    "Purity": 0.51931330472103,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.6,
+    "seed": 18,
+    "Purity": 0.508890251379522,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.6,
+    "seed": 19,
+    "Purity": 0.507664009809933,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.6,
+    "seed": 20,
+    "Purity": 0.54322501532802,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.7,
+    "seed": 11,
+    "Purity": 0.558553034947885,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.7,
+    "seed": 12,
+    "Purity": 0.571428571428571,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.7,
+    "seed": 13,
+    "Purity": 0.548129981606376,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.7,
+    "seed": 14,
+    "Purity": 0.454935622317597,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.7,
+    "seed": 15,
+    "Purity": 0.554261189454322,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.7,
+    "seed": 16,
+    "Purity": 0.49662783568363,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.7,
+    "seed": 17,
+    "Purity": 0.537706928264868,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.7,
+    "seed": 18,
+    "Purity": 0.55793991416309,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.7,
+    "seed": 19,
+    "Purity": 0.577559779276518,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.7,
+    "seed": 20,
+    "Purity": 0.522378908645003,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.8,
+    "seed": 11,
+    "Purity": 0.520539546290619,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.8,
+    "seed": 12,
+    "Purity": 0.522378908645003,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.8,
+    "seed": 13,
+    "Purity": 0.465971796443899,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.8,
+    "seed": 14,
+    "Purity": 0.57388105456775,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.8,
+    "seed": 15,
+    "Purity": 0.474555487431024,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.8,
+    "seed": 16,
+    "Purity": 0.476394849785408,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.8,
+    "seed": 17,
+    "Purity": 0.531575720416922,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.8,
+    "seed": 18,
+    "Purity": 0.545064377682403,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.8,
+    "seed": 19,
+    "Purity": 0.54199877375843,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.8,
+    "seed": 20,
+    "Purity": 0.549356223175966,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.9,
+    "seed": 11,
+    "Purity": 0.55793991416309,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.9,
+    "seed": 12,
+    "Purity": 0.490496627835684,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.9,
+    "seed": 13,
+    "Purity": 0.545064377682403,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.9,
+    "seed": 14,
+    "Purity": 0.526057633353771,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.9,
+    "seed": 15,
+    "Purity": 0.541385652973636,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.9,
+    "seed": 16,
+    "Purity": 0.507050889025138,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.9,
+    "seed": 17,
+    "Purity": 0.508277130594727,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.9,
+    "seed": 18,
+    "Purity": 0.546290619251993,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.9,
+    "seed": 19,
+    "Purity": 0.520539546290619,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 0.9,
+    "seed": 20,
+    "Purity": 0.546290619251993,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 1.0,
+    "seed": 11,
+    "Purity": 0.499693439607603,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 1.0,
+    "seed": 12,
+    "Purity": 0.552421827099939,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 1.0,
+    "seed": 13,
+    "Purity": 0.45003065603924,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 1.0,
+    "seed": 14,
+    "Purity": 0.481299816063765,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 1.0,
+    "seed": 15,
+    "Purity": 0.513182096873084,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 1.0,
+    "seed": 16,
+    "Purity": 0.518087063151441,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 1.0,
+    "seed": 17,
+    "Purity": 0.540772532188841,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 1.0,
+    "seed": 28,
+    "Purity": 0.457388105456775,
+    "status": "success",
+    "original_seed": 18
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 1.0,
+    "seed": 19,
+    "Purity": 0.435315757204169,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.05,
+    "ratio": 1.0,
+    "seed": 30,
+    "Purity": 0.49908031882280807,
+    "status": "success",
+    "original_seed": 20
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.3,
+    "seed": 11,
+    "Purity": 0.544451256897609,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.3,
+    "seed": 12,
+    "Purity": 0.563458001226242,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.3,
+    "seed": 13,
+    "Purity": 0.564071122011036,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.3,
+    "seed": 14,
+    "Purity": 0.557326793378296,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.3,
+    "seed": 15,
+    "Purity": 0.46474555487431,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.3,
+    "seed": 16,
+    "Purity": 0.577559779276518,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.3,
+    "seed": 17,
+    "Purity": 0.510729613733906,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.3,
+    "seed": 18,
+    "Purity": 0.501532801961986,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.3,
+    "seed": 19,
+    "Purity": 0.565297363580625,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.3,
+    "seed": 20,
+    "Purity": 0.58982219497241,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.4,
+    "seed": 11,
+    "Purity": 0.529123237277744,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.4,
+    "seed": 12,
+    "Purity": 0.546903740036787,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.4,
+    "seed": 13,
+    "Purity": 0.494788473329246,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.4,
+    "seed": 14,
+    "Purity": 0.521152667075414,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.4,
+    "seed": 15,
+    "Purity": 0.475781729000613,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.4,
+    "seed": 16,
+    "Purity": 0.562231759656652,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.4,
+    "seed": 17,
+    "Purity": 0.466584917228694,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.4,
+    "seed": 18,
+    "Purity": 0.491722869405273,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.4,
+    "seed": 19,
+    "Purity": 0.534028203556101,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.4,
+    "seed": 20,
+    "Purity": 0.562844880441447,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.5,
+    "seed": 11,
+    "Purity": 0.505824647455549,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.5,
+    "seed": 12,
+    "Purity": 0.567749846719804,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.5,
+    "seed": 13,
+    "Purity": 0.484978540772532,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.5,
+    "seed": 14,
+    "Purity": 0.548743102391171,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.5,
+    "seed": 15,
+    "Purity": 0.468424279583078,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.5,
+    "seed": 16,
+    "Purity": 0.50459840588596,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.5,
+    "seed": 17,
+    "Purity": 0.593500919681177,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.5,
+    "seed": 18,
+    "Purity": 0.572041692213366,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.5,
+    "seed": 19,
+    "Purity": 0.493562231759657,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.5,
+    "seed": 20,
+    "Purity": 0.526057633353771,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.6,
+    "seed": 11,
+    "Purity": 0.446351931330472,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.6,
+    "seed": 12,
+    "Purity": 0.564684242795831,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.6,
+    "seed": 13,
+    "Purity": 0.477621091354997,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.6,
+    "seed": 14,
+    "Purity": 0.584304107909258,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.6,
+    "seed": 15,
+    "Purity": 0.469650521152667,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.6,
+    "seed": 16,
+    "Purity": 0.429797670141018,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.6,
+    "seed": 17,
+    "Purity": 0.475781729000613,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.6,
+    "seed": 18,
+    "Purity": 0.485591661557327,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.6,
+    "seed": 19,
+    "Purity": 0.527896995708154,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.6,
+    "seed": 20,
+    "Purity": 0.484365419987738,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.7,
+    "seed": 11,
+    "Purity": 0.469650521152667,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.7,
+    "seed": 12,
+    "Purity": 0.500919681177192,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.7,
+    "seed": 13,
+    "Purity": 0.518087063151441,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.7,
+    "seed": 14,
+    "Purity": 0.531575720416922,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.7,
+    "seed": 15,
+    "Purity": 0.469037400367872,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.7,
+    "seed": 16,
+    "Purity": 0.57388105456775,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.7,
+    "seed": 17,
+    "Purity": 0.460453709380748,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.7,
+    "seed": 18,
+    "Purity": 0.58859595340282,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.7,
+    "seed": 19,
+    "Purity": 0.561005518087063,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.7,
+    "seed": 20,
+    "Purity": 0.538933169834457,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.8,
+    "seed": 11,
+    "Purity": 0.503985285101165,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.8,
+    "seed": 12,
+    "Purity": 0.532801961986511,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.8,
+    "seed": 13,
+    "Purity": 0.502759043531576,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.8,
+    "seed": 14,
+    "Purity": 0.457388105456775,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.8,
+    "seed": 15,
+    "Purity": 0.521152667075414,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.8,
+    "seed": 16,
+    "Purity": 0.510116492949111,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.8,
+    "seed": 17,
+    "Purity": 0.466584917228694,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.8,
+    "seed": 18,
+    "Purity": 0.446351931330472,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.8,
+    "seed": 19,
+    "Purity": 0.426732066217045,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.8,
+    "seed": 20,
+    "Purity": 0.497854077253219,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.9,
+    "seed": 11,
+    "Purity": 0.509503372164316,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.9,
+    "seed": 12,
+    "Purity": 0.507050889025138,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.9,
+    "seed": 13,
+    "Purity": 0.477007970570202,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.9,
+    "seed": 14,
+    "Purity": 0.478234212139792,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.9,
+    "seed": 15,
+    "Purity": 0.52728387492336,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.9,
+    "seed": 16,
+    "Purity": 0.503985285101165,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.9,
+    "seed": 17,
+    "Purity": 0.512568976088289,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.9,
+    "seed": 18,
+    "Purity": 0.553034947884733,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.9,
+    "seed": 19,
+    "Purity": 0.499693439607603,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 0.9,
+    "seed": 20,
+    "Purity": 0.547516860821582,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 1.0,
+    "seed": 11,
+    "Purity": 0.534641324340895,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 1.0,
+    "seed": 12,
+    "Purity": 0.439607602697732,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 1.0,
+    "seed": 13,
+    "Purity": 0.526670754138565,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 1.0,
+    "seed": 14,
+    "Purity": 0.485591661557327,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 1.0,
+    "seed": 15,
+    "Purity": 0.48068669527897,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 1.0,
+    "seed": 16,
+    "Purity": 0.431637032495402,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 1.0,
+    "seed": 17,
+    "Purity": 0.559166155732679,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 1.0,
+    "seed": 18,
+    "Purity": 0.499080318822808,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 1.0,
+    "seed": 19,
+    "Purity": 0.513795217657879,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.1,
+    "ratio": 1.0,
+    "seed": 20,
+    "Purity": 0.459840588595953,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.3,
+    "seed": 11,
+    "Purity": 0.496014714898835,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.3,
+    "seed": 22,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 12
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.3,
+    "seed": 23,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 13
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.3,
+    "seed": 24,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 14
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.3,
+    "seed": 25,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 15
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.3,
+    "seed": 16,
+    "Purity": 0.587369711833231,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.3,
+    "seed": 27,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 17
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.3,
+    "seed": 28,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 18
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.3,
+    "seed": 29,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 19
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.3,
+    "seed": 30,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 20
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.4,
+    "seed": 11,
+    "Purity": 0.6364193746168,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.4,
+    "seed": 22,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 12
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.4,
+    "seed": 23,
+    "Purity": 0.5413856529736358,
+    "status": "success",
+    "original_seed": 13
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.4,
+    "seed": 24,
+    "Purity": 0.539546290619252,
+    "status": "success",
+    "original_seed": 14
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.4,
+    "seed": 15,
+    "Purity": 0.477621091354997,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.4,
+    "seed": 26,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 16
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.4,
+    "seed": 17,
+    "Purity": 0.467811158798283,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.4,
+    "seed": 28,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 18
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.4,
+    "seed": 19,
+    "Purity": 0.492949110974862,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.4,
+    "seed": 30,
+    "Purity": 0.5413856529736358,
+    "status": "success",
+    "original_seed": 20
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.5,
+    "seed": 11,
+    "Purity": 0.662783568362968,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.5,
+    "seed": 22,
+    "Purity": 0.5432250153280196,
+    "status": "success",
+    "original_seed": 12
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.5,
+    "seed": 23,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 13
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.5,
+    "seed": 14,
+    "Purity": 0.553648068669528,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.5,
+    "seed": 25,
+    "Purity": 0.4917228694052728,
+    "status": "success",
+    "original_seed": 15
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.5,
+    "seed": 26,
+    "Purity": 0.47639484978540775,
+    "status": "success",
+    "original_seed": 16
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.5,
+    "seed": 17,
+    "Purity": 0.52728387492336,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.5,
+    "seed": 28,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 18
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.5,
+    "seed": 29,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 19
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.5,
+    "seed": 20,
+    "Purity": 0.56591048436542,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.6,
+    "seed": 21,
+    "Purity": 0.6088289393010423,
+    "status": "success",
+    "original_seed": 11
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.6,
+    "seed": 12,
+    "Purity": 0.445738810545678,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.6,
+    "seed": 13,
+    "Purity": 0.585530349478847,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.6,
+    "seed": 14,
+    "Purity": 0.579399141630901,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.6,
+    "seed": 15,
+    "Purity": 0.521765787860208,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.6,
+    "seed": 16,
+    "Purity": 0.475781729000613,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.6,
+    "seed": 17,
+    "Purity": 0.486204782342121,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.6,
+    "seed": 18,
+    "Purity": 0.534641324340895,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.6,
+    "seed": 19,
+    "Purity": 0.489883507050889,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.6,
+    "seed": 20,
+    "Purity": 0.424892703862661,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.7,
+    "seed": 11,
+    "Purity": 0.511955855303495,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.7,
+    "seed": 12,
+    "Purity": 0.580012262415696,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.7,
+    "seed": 13,
+    "Purity": 0.519926425505825,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.7,
+    "seed": 14,
+    "Purity": 0.451870018393624,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.7,
+    "seed": 15,
+    "Purity": 0.445125689760883,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.7,
+    "seed": 16,
+    "Purity": 0.443899448191294,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.7,
+    "seed": 17,
+    "Purity": 0.491722869405273,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.7,
+    "seed": 18,
+    "Purity": 0.464132434089516,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.7,
+    "seed": 19,
+    "Purity": 0.50459840588596,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.7,
+    "seed": 20,
+    "Purity": 0.427345187001839,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.8,
+    "seed": 11,
+    "Purity": 0.499080318822808,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.8,
+    "seed": 12,
+    "Purity": 0.502759043531576,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.8,
+    "seed": 13,
+    "Purity": 0.526670754138565,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.8,
+    "seed": 14,
+    "Purity": 0.443286327406499,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.8,
+    "seed": 15,
+    "Purity": 0.445738810545678,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.8,
+    "seed": 16,
+    "Purity": 0.510729613733906,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.8,
+    "seed": 17,
+    "Purity": 0.494788473329246,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.8,
+    "seed": 18,
+    "Purity": 0.497854077253219,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.8,
+    "seed": 19,
+    "Purity": 0.416922133660331,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.8,
+    "seed": 20,
+    "Purity": 0.515634580012262,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.9,
+    "seed": 11,
+    "Purity": 0.481912936848559,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.9,
+    "seed": 12,
+    "Purity": 0.496014714898835,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.9,
+    "seed": 13,
+    "Purity": 0.507664009809933,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.9,
+    "seed": 14,
+    "Purity": 0.605150214592275,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.9,
+    "seed": 15,
+    "Purity": 0.404046597179644,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.9,
+    "seed": 16,
+    "Purity": 0.486204782342121,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.9,
+    "seed": 17,
+    "Purity": 0.405885959534028,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.9,
+    "seed": 18,
+    "Purity": 0.489270386266094,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.9,
+    "seed": 19,
+    "Purity": 0.568976088289393,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 0.9,
+    "seed": 20,
+    "Purity": 0.483752299202943,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 1.0,
+    "seed": 11,
+    "Purity": 0.42611894543225,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 1.0,
+    "seed": 12,
+    "Purity": 0.489883507050889,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 1.0,
+    "seed": 13,
+    "Purity": 0.399754751686082,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 1.0,
+    "seed": 14,
+    "Purity": 0.440833844267321,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 1.0,
+    "seed": 15,
+    "Purity": 0.399141630901288,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 1.0,
+    "seed": 16,
+    "Purity": 0.400367872470877,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 1.0,
+    "seed": 17,
+    "Purity": 0.47271612507664,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 1.0,
+    "seed": 18,
+    "Purity": 0.466584917228694,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 1.0,
+    "seed": 19,
+    "Purity": 0.526057633353771,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 0.5,
+    "ratio": 1.0,
+    "seed": 20,
+    "Purity": 0.469037400367872,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.3,
+    "seed": 21,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 11
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.3,
+    "seed": 22,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 12
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.3,
+    "seed": 23,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 13
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.3,
+    "seed": 24,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 14
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.3,
+    "seed": 25,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 15
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.3,
+    "seed": 26,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 16
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.3,
+    "seed": 27,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 17
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.3,
+    "seed": 28,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 18
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.3,
+    "seed": 29,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 19
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.3,
+    "seed": 30,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 20
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.4,
+    "seed": 21,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 11
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.4,
+    "seed": 22,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 12
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.4,
+    "seed": 23,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 13
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.4,
+    "seed": 24,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 14
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.4,
+    "seed": 25,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 15
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.4,
+    "seed": 26,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 16
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.4,
+    "seed": 27,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 17
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.4,
+    "seed": 28,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 18
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.4,
+    "seed": 29,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 19
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.4,
+    "seed": 30,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 20
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.5,
+    "seed": 21,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 11
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.5,
+    "seed": 22,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 12
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.5,
+    "seed": 23,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 13
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.5,
+    "seed": 24,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 14
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.5,
+    "seed": 25,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 15
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.5,
+    "seed": 26,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 16
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.5,
+    "seed": 27,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 17
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.5,
+    "seed": 28,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 18
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.5,
+    "seed": 29,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 19
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.5,
+    "seed": 30,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 20
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.6,
+    "seed": 11,
+    "Purity": 0.586143470263642,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.6,
+    "seed": 22,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 12
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.6,
+    "seed": 13,
+    "Purity": 0.48068669527897,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.6,
+    "seed": 14,
+    "Purity": 0.582464745554874,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.6,
+    "seed": 15,
+    "Purity": 0.469650521152667,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.6,
+    "seed": 16,
+    "Purity": 0.59779276517474,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.6,
+    "seed": 27,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 17
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.6,
+    "seed": 28,
+    "Purity": 0.5266707541385653,
+    "status": "success",
+    "original_seed": 18
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.6,
+    "seed": 19,
+    "Purity": 0.491722869405273,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.6,
+    "seed": 30,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 20
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.7,
+    "seed": 11,
+    "Purity": 0.557326793378296,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.7,
+    "seed": 12,
+    "Purity": 0.521152667075414,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.7,
+    "seed": 13,
+    "Purity": 0.551808706315144,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.7,
+    "seed": 14,
+    "Purity": 0.491722869405273,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.7,
+    "seed": 15,
+    "Purity": 0.461679950950337,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.7,
+    "seed": 16,
+    "Purity": 0.548743102391171,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.7,
+    "seed": 27,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 17
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.7,
+    "seed": 28,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 18
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.7,
+    "seed": 29,
+    "Purity": 0.5095033721643164,
+    "status": "success",
+    "original_seed": 19
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.7,
+    "seed": 20,
+    "Purity": 0.45800122624157,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.8,
+    "seed": 11,
+    "Purity": 0.490496627835684,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.8,
+    "seed": 12,
+    "Purity": 0.45800122624157,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.8,
+    "seed": 23,
+    "Purity": 0.48007357449417537,
+    "status": "success",
+    "original_seed": 13
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.8,
+    "seed": 14,
+    "Purity": 0.437768240343348,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.8,
+    "seed": 15,
+    "Purity": 0.486817903126916,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.8,
+    "seed": 16,
+    "Purity": 0.497854077253219,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.8,
+    "seed": 17,
+    "Purity": 0.489270386266094,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.8,
+    "seed": 18,
+    "Purity": 0.487431023911711,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.8,
+    "seed": 19,
+    "Purity": 0.497240956468424,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.8,
+    "seed": 20,
+    "Purity": 0.494175352544451,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.9,
+    "seed": 11,
+    "Purity": 0.42611894543225,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.9,
+    "seed": 12,
+    "Purity": 0.475168608215818,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.9,
+    "seed": 13,
+    "Purity": 0.467198038013489,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.9,
+    "seed": 14,
+    "Purity": 0.50337216431637,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.9,
+    "seed": 15,
+    "Purity": 0.394849785407725,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.9,
+    "seed": 16,
+    "Purity": 0.574494175352544,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.9,
+    "seed": 17,
+    "Purity": 0.512568976088289,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.9,
+    "seed": 18,
+    "Purity": 0.491109748620478,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.9,
+    "seed": 19,
+    "Purity": 0.466584917228694,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 0.9,
+    "seed": 20,
+    "Purity": 0.501532801961986,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 1.0,
+    "seed": 11,
+    "Purity": 0.518700183936235,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 1.0,
+    "seed": 12,
+    "Purity": 0.503985285101165,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 1.0,
+    "seed": 13,
+    "Purity": 0.445738810545678,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 1.0,
+    "seed": 14,
+    "Purity": 0.521152667075414,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 1.0,
+    "seed": 15,
+    "Purity": 0.506437768240343,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 1.0,
+    "seed": 16,
+    "Purity": 0.479460453709381,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 1.0,
+    "seed": 17,
+    "Purity": 0.502759043531576,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 1.0,
+    "seed": 18,
+    "Purity": 0.501532801961986,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 1.0,
+    "seed": 19,
+    "Purity": 0.447578172900061,
+    "status": "success"
+  },
+  {
+    "dataset": "CA",
+    "eta": 1.0,
+    "ratio": 1.0,
+    "seed": 20,
+    "Purity": 0.544451256897609,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.3,
+    "seed": 11,
+    "Purity": 0.318777292576419,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.3,
+    "seed": 12,
+    "Purity": 0.331149927219796,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.3,
+    "seed": 13,
+    "Purity": 0.304949053857351,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.3,
+    "seed": 14,
+    "Purity": 0.300582241630277,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.3,
+    "seed": 15,
+    "Purity": 0.304949053857351,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.3,
+    "seed": 16,
+    "Purity": 0.302037845705968,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.3,
+    "seed": 17,
+    "Purity": 0.289665211062591,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.3,
+    "seed": 18,
+    "Purity": 0.29330422125182,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.3,
+    "seed": 19,
+    "Purity": 0.320232896652111,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.3,
+    "seed": 20,
+    "Purity": 0.296215429403202,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.4,
+    "seed": 11,
+    "Purity": 0.295487627365357,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.4,
+    "seed": 12,
+    "Purity": 0.305676855895196,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.4,
+    "seed": 13,
+    "Purity": 0.309315866084425,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.4,
+    "seed": 14,
+    "Purity": 0.286754002911208,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.4,
+    "seed": 15,
+    "Purity": 0.302037845705968,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.4,
+    "seed": 16,
+    "Purity": 0.299854439592431,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.4,
+    "seed": 17,
+    "Purity": 0.320232896652111,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.4,
+    "seed": 18,
+    "Purity": 0.289665211062591,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.4,
+    "seed": 19,
+    "Purity": 0.301310043668122,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.4,
+    "seed": 20,
+    "Purity": 0.298398835516739,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.5,
+    "seed": 11,
+    "Purity": 0.320960698689956,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.5,
+    "seed": 12,
+    "Purity": 0.308588064046579,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.5,
+    "seed": 13,
+    "Purity": 0.294032023289665,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.5,
+    "seed": 14,
+    "Purity": 0.2882096069869,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.5,
+    "seed": 15,
+    "Purity": 0.289665211062591,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.5,
+    "seed": 16,
+    "Purity": 0.306404657933042,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.5,
+    "seed": 17,
+    "Purity": 0.289665211062591,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.5,
+    "seed": 18,
+    "Purity": 0.312227074235808,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.5,
+    "seed": 19,
+    "Purity": 0.301310043668122,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.5,
+    "seed": 20,
+    "Purity": 0.291120815138282,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.6,
+    "seed": 11,
+    "Purity": 0.323871906841339,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.6,
+    "seed": 12,
+    "Purity": 0.300582241630277,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.6,
+    "seed": 13,
+    "Purity": 0.328238719068413,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.6,
+    "seed": 14,
+    "Purity": 0.311499272197962,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.6,
+    "seed": 15,
+    "Purity": 0.312954876273654,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.6,
+    "seed": 16,
+    "Purity": 0.327510917030568,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.6,
+    "seed": 17,
+    "Purity": 0.319505094614265,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.6,
+    "seed": 18,
+    "Purity": 0.295487627365357,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.6,
+    "seed": 19,
+    "Purity": 0.343522561863173,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.6,
+    "seed": 20,
+    "Purity": 0.315866084425036,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.7,
+    "seed": 11,
+    "Purity": 0.313682678311499,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.7,
+    "seed": 12,
+    "Purity": 0.323871906841339,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.7,
+    "seed": 13,
+    "Purity": 0.308588064046579,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.7,
+    "seed": 14,
+    "Purity": 0.365356622998544,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.7,
+    "seed": 15,
+    "Purity": 0.307860262008734,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.7,
+    "seed": 16,
+    "Purity": 0.326055312954876,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.7,
+    "seed": 17,
+    "Purity": 0.344978165938865,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.7,
+    "seed": 18,
+    "Purity": 0.331149927219796,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.7,
+    "seed": 19,
+    "Purity": 0.343522561863173,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.7,
+    "seed": 20,
+    "Purity": 0.342794759825328,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.8,
+    "seed": 11,
+    "Purity": 0.34570596797671,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.8,
+    "seed": 12,
+    "Purity": 0.342794759825328,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.8,
+    "seed": 13,
+    "Purity": 0.348617176128093,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.8,
+    "seed": 14,
+    "Purity": 0.322416302765648,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.8,
+    "seed": 15,
+    "Purity": 0.334788937409025,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.8,
+    "seed": 16,
+    "Purity": 0.320232896652111,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.8,
+    "seed": 17,
+    "Purity": 0.325327510917031,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.8,
+    "seed": 18,
+    "Purity": 0.341339155749636,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.8,
+    "seed": 19,
+    "Purity": 0.311499272197962,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.8,
+    "seed": 20,
+    "Purity": 0.358806404657933,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.9,
+    "seed": 11,
+    "Purity": 0.34061135371179,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.9,
+    "seed": 12,
+    "Purity": 0.377729257641921,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.9,
+    "seed": 13,
+    "Purity": 0.328238719068413,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.9,
+    "seed": 14,
+    "Purity": 0.339883551673945,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.9,
+    "seed": 15,
+    "Purity": 0.35080058224163,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.9,
+    "seed": 16,
+    "Purity": 0.315138282387191,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.9,
+    "seed": 17,
+    "Purity": 0.300582241630277,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.9,
+    "seed": 18,
+    "Purity": 0.336244541484716,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.9,
+    "seed": 19,
+    "Purity": 0.327510917030568,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 0.9,
+    "seed": 20,
+    "Purity": 0.305676855895196,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 1.0,
+    "seed": 11,
+    "Purity": 0.328238719068413,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 1.0,
+    "seed": 12,
+    "Purity": 0.339155749636099,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 1.0,
+    "seed": 13,
+    "Purity": 0.354439592430859,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 1.0,
+    "seed": 14,
+    "Purity": 0.315138282387191,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 1.0,
+    "seed": 15,
+    "Purity": 0.374818049490539,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 1.0,
+    "seed": 16,
+    "Purity": 0.303493449781659,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 1.0,
+    "seed": 17,
+    "Purity": 0.344250363901019,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 1.0,
+    "seed": 18,
+    "Purity": 0.331877729257642,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 1.0,
+    "seed": 19,
+    "Purity": 0.344978165938865,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.001,
+    "ratio": 1.0,
+    "seed": 20,
+    "Purity": 0.344250363901019,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.3,
+    "seed": 11,
+    "Purity": 0.310771470160116,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.3,
+    "seed": 12,
+    "Purity": 0.321688500727802,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.3,
+    "seed": 13,
+    "Purity": 0.302037845705968,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.3,
+    "seed": 14,
+    "Purity": 0.308588064046579,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.3,
+    "seed": 15,
+    "Purity": 0.308588064046579,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.3,
+    "seed": 16,
+    "Purity": 0.304949053857351,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.3,
+    "seed": 17,
+    "Purity": 0.291848617176128,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.3,
+    "seed": 18,
+    "Purity": 0.289665211062591,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.3,
+    "seed": 19,
+    "Purity": 0.315138282387191,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.3,
+    "seed": 20,
+    "Purity": 0.292576419213974,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.4,
+    "seed": 11,
+    "Purity": 0.310043668122271,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.4,
+    "seed": 12,
+    "Purity": 0.286754002911208,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.4,
+    "seed": 13,
+    "Purity": 0.305676855895196,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.4,
+    "seed": 14,
+    "Purity": 0.290393013100437,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.4,
+    "seed": 15,
+    "Purity": 0.297671033478894,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.4,
+    "seed": 16,
+    "Purity": 0.302037845705968,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.4,
+    "seed": 17,
+    "Purity": 0.346433770014556,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.4,
+    "seed": 18,
+    "Purity": 0.379912663755458,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.4,
+    "seed": 19,
+    "Purity": 0.324599708879185,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.4,
+    "seed": 20,
+    "Purity": 0.302765647743814,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.5,
+    "seed": 11,
+    "Purity": 0.347161572052402,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.5,
+    "seed": 12,
+    "Purity": 0.357350800582242,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.5,
+    "seed": 13,
+    "Purity": 0.387190684133916,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.5,
+    "seed": 14,
+    "Purity": 0.37627365356623,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.5,
+    "seed": 15,
+    "Purity": 0.348617176128093,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.5,
+    "seed": 16,
+    "Purity": 0.365356622998544,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.5,
+    "seed": 17,
+    "Purity": 0.310043668122271,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.5,
+    "seed": 18,
+    "Purity": 0.334061135371179,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.5,
+    "seed": 19,
+    "Purity": 0.336972343522562,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.5,
+    "seed": 20,
+    "Purity": 0.368995633187773,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.6,
+    "seed": 11,
+    "Purity": 0.367540029112082,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.6,
+    "seed": 12,
+    "Purity": 0.339155749636099,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.6,
+    "seed": 13,
+    "Purity": 0.35080058224163,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.6,
+    "seed": 14,
+    "Purity": 0.37117903930131,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.6,
+    "seed": 15,
+    "Purity": 0.349344978165939,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.6,
+    "seed": 16,
+    "Purity": 0.339883551673945,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.6,
+    "seed": 17,
+    "Purity": 0.364628820960699,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.6,
+    "seed": 18,
+    "Purity": 0.358078602620087,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.6,
+    "seed": 19,
+    "Purity": 0.347889374090247,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.6,
+    "seed": 20,
+    "Purity": 0.358806404657933,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.7,
+    "seed": 11,
+    "Purity": 0.318049490538574,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.7,
+    "seed": 12,
+    "Purity": 0.368267831149927,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.7,
+    "seed": 13,
+    "Purity": 0.358078602620087,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.7,
+    "seed": 14,
+    "Purity": 0.374818049490539,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.7,
+    "seed": 15,
+    "Purity": 0.361717612809316,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.7,
+    "seed": 16,
+    "Purity": 0.328966521106259,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.7,
+    "seed": 17,
+    "Purity": 0.332605531295488,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.7,
+    "seed": 18,
+    "Purity": 0.367540029112082,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.7,
+    "seed": 19,
+    "Purity": 0.347161572052402,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.7,
+    "seed": 20,
+    "Purity": 0.385735080058224,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.8,
+    "seed": 11,
+    "Purity": 0.33551673944687,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.8,
+    "seed": 12,
+    "Purity": 0.33042212518195,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.8,
+    "seed": 13,
+    "Purity": 0.421397379912664,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.8,
+    "seed": 14,
+    "Purity": 0.308588064046579,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.8,
+    "seed": 15,
+    "Purity": 0.385007278020378,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.8,
+    "seed": 16,
+    "Purity": 0.339155749636099,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.8,
+    "seed": 17,
+    "Purity": 0.361717612809316,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.8,
+    "seed": 18,
+    "Purity": 0.417758369723435,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.8,
+    "seed": 19,
+    "Purity": 0.372634643377002,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.8,
+    "seed": 20,
+    "Purity": 0.382096069868996,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.9,
+    "seed": 11,
+    "Purity": 0.368995633187773,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.9,
+    "seed": 12,
+    "Purity": 0.337700145560408,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.9,
+    "seed": 13,
+    "Purity": 0.383551673944687,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.9,
+    "seed": 14,
+    "Purity": 0.383551673944687,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.9,
+    "seed": 15,
+    "Purity": 0.418486171761281,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.9,
+    "seed": 16,
+    "Purity": 0.417758369723435,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.9,
+    "seed": 17,
+    "Purity": 0.398107714701601,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.9,
+    "seed": 18,
+    "Purity": 0.418486171761281,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.9,
+    "seed": 19,
+    "Purity": 0.414847161572052,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 0.9,
+    "seed": 20,
+    "Purity": 0.360262008733624,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 1.0,
+    "seed": 11,
+    "Purity": 0.334061135371179,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 1.0,
+    "seed": 12,
+    "Purity": 0.351528384279476,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 1.0,
+    "seed": 13,
+    "Purity": 0.357350800582242,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 1.0,
+    "seed": 14,
+    "Purity": 0.34570596797671,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 1.0,
+    "seed": 15,
+    "Purity": 0.364628820960699,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 1.0,
+    "seed": 16,
+    "Purity": 0.385007278020378,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 1.0,
+    "seed": 17,
+    "Purity": 0.384279475982533,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 1.0,
+    "seed": 18,
+    "Purity": 0.307860262008734,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 1.0,
+    "seed": 19,
+    "Purity": 0.362445414847162,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.005,
+    "ratio": 1.0,
+    "seed": 20,
+    "Purity": 0.320232896652111,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.3,
+    "seed": 11,
+    "Purity": 0.432314410480349,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.3,
+    "seed": 12,
+    "Purity": 0.336972343522562,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.3,
+    "seed": 13,
+    "Purity": 0.416302765647744,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.3,
+    "seed": 14,
+    "Purity": 0.323871906841339,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.3,
+    "seed": 15,
+    "Purity": 0.309315866084425,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.3,
+    "seed": 16,
+    "Purity": 0.387190684133916,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.3,
+    "seed": 17,
+    "Purity": 0.427219796215429,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.3,
+    "seed": 18,
+    "Purity": 0.334061135371179,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.3,
+    "seed": 19,
+    "Purity": 0.449781659388646,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.3,
+    "seed": 20,
+    "Purity": 0.310043668122271,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.4,
+    "seed": 11,
+    "Purity": 0.430131004366812,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.4,
+    "seed": 12,
+    "Purity": 0.320232896652111,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.4,
+    "seed": 13,
+    "Purity": 0.52037845705968,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.4,
+    "seed": 24,
+    "Purity": 0.3558951965065502,
+    "status": "success",
+    "original_seed": 14
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.4,
+    "seed": 15,
+    "Purity": 0.36608442503639,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.4,
+    "seed": 16,
+    "Purity": 0.322416302765648,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.4,
+    "seed": 17,
+    "Purity": 0.413391557496361,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.4,
+    "seed": 18,
+    "Purity": 0.427947598253275,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.4,
+    "seed": 19,
+    "Purity": 0.365356622998544,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.4,
+    "seed": 20,
+    "Purity": 0.420669577874818,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.5,
+    "seed": 21,
+    "Purity": 0.47161572052401746,
+    "status": "success",
+    "original_seed": 11
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.5,
+    "seed": 12,
+    "Purity": 0.446870451237264,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.5,
+    "seed": 13,
+    "Purity": 0.413391557496361,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.5,
+    "seed": 14,
+    "Purity": 0.445414847161572,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.5,
+    "seed": 15,
+    "Purity": 0.506550218340611,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.5,
+    "seed": 16,
+    "Purity": 0.307860262008734,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.5,
+    "seed": 27,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 17
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.5,
+    "seed": 18,
+    "Purity": 0.403930131004367,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.5,
+    "seed": 29,
+    "Purity": 0.3609898107714702,
+    "status": "success",
+    "original_seed": 19
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.5,
+    "seed": 20,
+    "Purity": 0.432314410480349,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.6,
+    "seed": 11,
+    "Purity": 0.48471615720524,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.6,
+    "seed": 12,
+    "Purity": 0.443231441048035,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.6,
+    "seed": 23,
+    "Purity": 0.517467248908297,
+    "status": "success",
+    "original_seed": 13
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.6,
+    "seed": 14,
+    "Purity": 0.360262008733624,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.6,
+    "seed": 15,
+    "Purity": 0.370451237263464,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.6,
+    "seed": 16,
+    "Purity": 0.475254730713246,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.6,
+    "seed": 17,
+    "Purity": 0.421397379912664,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.6,
+    "seed": 18,
+    "Purity": 0.478165938864629,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.6,
+    "seed": 29,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 19
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.6,
+    "seed": 20,
+    "Purity": 0.322416302765648,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.7,
+    "seed": 11,
+    "Purity": 0.427947598253275,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.7,
+    "seed": 12,
+    "Purity": 0.497088791848617,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.7,
+    "seed": 13,
+    "Purity": 0.37627365356623,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.7,
+    "seed": 14,
+    "Purity": 0.398835516739447,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.7,
+    "seed": 25,
+    "Purity": 0.40756914119359533,
+    "status": "success",
+    "original_seed": 15
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.7,
+    "seed": 26,
+    "Purity": 0.4155749636098981,
+    "status": "success",
+    "original_seed": 16
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.7,
+    "seed": 17,
+    "Purity": 0.470160116448326,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.7,
+    "seed": 18,
+    "Purity": 0.439592430858806,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.7,
+    "seed": 29,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 19
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.7,
+    "seed": 20,
+    "Purity": 0.351528384279476,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.8,
+    "seed": 21,
+    "Purity": 0.3675400291120815,
+    "status": "success",
+    "original_seed": 11
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.8,
+    "seed": 22,
+    "Purity": 0.34279475982532753,
+    "status": "success",
+    "original_seed": 12
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.8,
+    "seed": 13,
+    "Purity": 0.465793304221252,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.8,
+    "seed": 14,
+    "Purity": 0.423580786026201,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.8,
+    "seed": 25,
+    "Purity": 0.40465793304221254,
+    "status": "success",
+    "original_seed": 15
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.8,
+    "seed": 26,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 16
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.8,
+    "seed": 17,
+    "Purity": 0.486171761280932,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.8,
+    "seed": 28,
+    "Purity": 0.42503639010189226,
+    "status": "success",
+    "original_seed": 18
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.8,
+    "seed": 19,
+    "Purity": 0.483988355167394,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.8,
+    "seed": 30,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 20
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.9,
+    "seed": 21,
+    "Purity": 0.4417758369723435,
+    "status": "success",
+    "original_seed": 11
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.9,
+    "seed": 22,
+    "Purity": 0.38209606986899564,
+    "status": "success",
+    "original_seed": 12
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.9,
+    "seed": 13,
+    "Purity": 0.443959243085881,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.9,
+    "seed": 24,
+    "Purity": 0.4264919941775837,
+    "status": "success",
+    "original_seed": 14
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.9,
+    "seed": 25,
+    "Purity": 0.4163027656477438,
+    "status": "success",
+    "original_seed": 15
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.9,
+    "seed": 16,
+    "Purity": 0.302037845705968,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.9,
+    "seed": 27,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 17
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.9,
+    "seed": 28,
+    "Purity": 0.43377001455604075,
+    "status": "success",
+    "original_seed": 18
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.9,
+    "seed": 19,
+    "Purity": 0.468704512372635,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 0.9,
+    "seed": 30,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 20
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 1.0,
+    "seed": 11,
+    "Purity": 0.368995633187773,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 1.0,
+    "seed": 12,
+    "Purity": 0.433042212518195,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 1.0,
+    "seed": 23,
+    "Purity": 0.4708879184861718,
+    "status": "success",
+    "original_seed": 13
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 1.0,
+    "seed": 24,
+    "Purity": 0.35880640465793306,
+    "status": "success",
+    "original_seed": 14
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 1.0,
+    "seed": 25,
+    "Purity": 0.43231441048034935,
+    "status": "success",
+    "original_seed": 15
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 1.0,
+    "seed": 16,
+    "Purity": 0.472343522561863,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 1.0,
+    "seed": 27,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 17
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 1.0,
+    "seed": 28,
+    "Purity": 0.32241630276564776,
+    "status": "success",
+    "original_seed": 18
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 1.0,
+    "seed": 19,
+    "Purity": 0.473799126637555,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.01,
+    "ratio": 1.0,
+    "seed": 30,
+    "Purity": 0.43740902474526927,
+    "status": "success",
+    "original_seed": 20
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.3,
+    "seed": 11,
+    "Purity": 0.522561863173217,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.3,
+    "seed": 12,
+    "Purity": 0.422125181950509,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.3,
+    "seed": 13,
+    "Purity": 0.483260553129549,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.3,
+    "seed": 14,
+    "Purity": 0.497816593886463,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.3,
+    "seed": 15,
+    "Purity": 0.529112081513828,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.3,
+    "seed": 16,
+    "Purity": 0.52037845705968,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.3,
+    "seed": 17,
+    "Purity": 0.442503639010189,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.3,
+    "seed": 18,
+    "Purity": 0.523289665211063,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.3,
+    "seed": 19,
+    "Purity": 0.532751091703057,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.3,
+    "seed": 20,
+    "Purity": 0.502911208151383,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.4,
+    "seed": 11,
+    "Purity": 0.505822416302766,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.4,
+    "seed": 12,
+    "Purity": 0.49490538573508,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.4,
+    "seed": 13,
+    "Purity": 0.513100436681223,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.4,
+    "seed": 14,
+    "Purity": 0.492721979621543,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.4,
+    "seed": 15,
+    "Purity": 0.441048034934498,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.4,
+    "seed": 16,
+    "Purity": 0.481077147016012,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.4,
+    "seed": 17,
+    "Purity": 0.495633187772926,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.4,
+    "seed": 18,
+    "Purity": 0.52037845705968,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.4,
+    "seed": 19,
+    "Purity": 0.622270742358078,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.4,
+    "seed": 20,
+    "Purity": 0.356622998544396,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.5,
+    "seed": 11,
+    "Purity": 0.425764192139738,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.5,
+    "seed": 12,
+    "Purity": 0.465793304221252,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.5,
+    "seed": 13,
+    "Purity": 0.483260553129549,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.5,
+    "seed": 14,
+    "Purity": 0.45414847161572,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.5,
+    "seed": 15,
+    "Purity": 0.422125181950509,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.5,
+    "seed": 16,
+    "Purity": 0.457059679767103,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.5,
+    "seed": 17,
+    "Purity": 0.504366812227074,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.5,
+    "seed": 18,
+    "Purity": 0.447598253275109,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.5,
+    "seed": 19,
+    "Purity": 0.47962154294032,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.5,
+    "seed": 20,
+    "Purity": 0.414847161572052,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.6,
+    "seed": 11,
+    "Purity": 0.408296943231441,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.6,
+    "seed": 12,
+    "Purity": 0.468704512372635,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.6,
+    "seed": 13,
+    "Purity": 0.496360989810772,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.6,
+    "seed": 14,
+    "Purity": 0.46433770014556,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.6,
+    "seed": 15,
+    "Purity": 0.458515283842795,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.6,
+    "seed": 16,
+    "Purity": 0.460698689956332,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.6,
+    "seed": 17,
+    "Purity": 0.532023289665211,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.6,
+    "seed": 18,
+    "Purity": 0.410480349344978,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.6,
+    "seed": 19,
+    "Purity": 0.449053857350801,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.6,
+    "seed": 20,
+    "Purity": 0.424308588064047,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.7,
+    "seed": 11,
+    "Purity": 0.353711790393013,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.7,
+    "seed": 12,
+    "Purity": 0.371906841339156,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.7,
+    "seed": 13,
+    "Purity": 0.441048034934498,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.7,
+    "seed": 14,
+    "Purity": 0.409024745269287,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.7,
+    "seed": 15,
+    "Purity": 0.522561863173217,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.7,
+    "seed": 16,
+    "Purity": 0.350072780203785,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.7,
+    "seed": 17,
+    "Purity": 0.395196506550218,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.7,
+    "seed": 18,
+    "Purity": 0.349344978165939,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.7,
+    "seed": 19,
+    "Purity": 0.360262008733624,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.7,
+    "seed": 20,
+    "Purity": 0.388646288209607,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.8,
+    "seed": 11,
+    "Purity": 0.458515283842795,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.8,
+    "seed": 12,
+    "Purity": 0.468704512372635,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.8,
+    "seed": 13,
+    "Purity": 0.502911208151383,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.8,
+    "seed": 14,
+    "Purity": 0.347161572052402,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.8,
+    "seed": 15,
+    "Purity": 0.409024745269287,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.8,
+    "seed": 16,
+    "Purity": 0.452692867540029,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.8,
+    "seed": 17,
+    "Purity": 0.462154294032023,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.8,
+    "seed": 18,
+    "Purity": 0.333333333333333,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.8,
+    "seed": 19,
+    "Purity": 0.491994177583697,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.8,
+    "seed": 20,
+    "Purity": 0.433770014556041,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.9,
+    "seed": 11,
+    "Purity": 0.457059679767103,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.9,
+    "seed": 12,
+    "Purity": 0.491994177583697,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.9,
+    "seed": 13,
+    "Purity": 0.336972343522562,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.9,
+    "seed": 14,
+    "Purity": 0.443231441048035,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.9,
+    "seed": 15,
+    "Purity": 0.437409024745269,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.9,
+    "seed": 16,
+    "Purity": 0.420669577874818,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.9,
+    "seed": 17,
+    "Purity": 0.420669577874818,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.9,
+    "seed": 18,
+    "Purity": 0.400291120815138,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.9,
+    "seed": 19,
+    "Purity": 0.435953420669578,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 0.9,
+    "seed": 20,
+    "Purity": 0.354439592430859,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 1.0,
+    "seed": 11,
+    "Purity": 0.341339155749636,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 1.0,
+    "seed": 12,
+    "Purity": 0.371906841339156,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 1.0,
+    "seed": 13,
+    "Purity": 0.341339155749636,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 1.0,
+    "seed": 14,
+    "Purity": 0.353711790393013,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 1.0,
+    "seed": 15,
+    "Purity": 0.487627365356623,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 1.0,
+    "seed": 16,
+    "Purity": 0.428675400291121,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 1.0,
+    "seed": 17,
+    "Purity": 0.387190684133916,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 1.0,
+    "seed": 18,
+    "Purity": 0.443231441048035,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 1.0,
+    "seed": 29,
+    "Purity": 0.34425036390101893,
+    "status": "success",
+    "original_seed": 19
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.05,
+    "ratio": 1.0,
+    "seed": 20,
+    "Purity": 0.481804949053857,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.3,
+    "seed": 11,
+    "Purity": 0.447598253275109,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.3,
+    "seed": 12,
+    "Purity": 0.580058224163028,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.3,
+    "seed": 13,
+    "Purity": 0.526928675400291,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.3,
+    "seed": 14,
+    "Purity": 0.522561863173217,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.3,
+    "seed": 15,
+    "Purity": 0.507278020378457,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.3,
+    "seed": 16,
+    "Purity": 0.526200873362445,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.3,
+    "seed": 17,
+    "Purity": 0.372634643377002,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.3,
+    "seed": 18,
+    "Purity": 0.483988355167394,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.3,
+    "seed": 19,
+    "Purity": 0.427947598253275,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.3,
+    "seed": 20,
+    "Purity": 0.401018922852984,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.4,
+    "seed": 11,
+    "Purity": 0.546579330422125,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.4,
+    "seed": 12,
+    "Purity": 0.35589519650655,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.4,
+    "seed": 13,
+    "Purity": 0.516739446870451,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.4,
+    "seed": 14,
+    "Purity": 0.395196506550218,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.4,
+    "seed": 15,
+    "Purity": 0.342794759825328,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.4,
+    "seed": 16,
+    "Purity": 0.481804949053857,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.4,
+    "seed": 17,
+    "Purity": 0.416302765647744,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.4,
+    "seed": 18,
+    "Purity": 0.538573508005822,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.4,
+    "seed": 19,
+    "Purity": 0.471615720524017,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.4,
+    "seed": 20,
+    "Purity": 0.40174672489083,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.5,
+    "seed": 11,
+    "Purity": 0.547307132459971,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.5,
+    "seed": 12,
+    "Purity": 0.419213973799127,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.5,
+    "seed": 13,
+    "Purity": 0.519650655021834,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.5,
+    "seed": 14,
+    "Purity": 0.518922852983988,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.5,
+    "seed": 15,
+    "Purity": 0.53056768558952,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.5,
+    "seed": 16,
+    "Purity": 0.549490538573508,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.5,
+    "seed": 17,
+    "Purity": 0.543668122270742,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.5,
+    "seed": 18,
+    "Purity": 0.492721979621543,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.5,
+    "seed": 19,
+    "Purity": 0.41703056768559,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.5,
+    "seed": 20,
+    "Purity": 0.418486171761281,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.6,
+    "seed": 11,
+    "Purity": 0.441048034934498,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.6,
+    "seed": 12,
+    "Purity": 0.542212518195051,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.6,
+    "seed": 13,
+    "Purity": 0.431586608442504,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.6,
+    "seed": 14,
+    "Purity": 0.434497816593886,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.6,
+    "seed": 15,
+    "Purity": 0.504366812227074,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.6,
+    "seed": 16,
+    "Purity": 0.510917030567686,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.6,
+    "seed": 17,
+    "Purity": 0.397379912663755,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.6,
+    "seed": 18,
+    "Purity": 0.5254730713246,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.6,
+    "seed": 19,
+    "Purity": 0.562590975254731,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.6,
+    "seed": 20,
+    "Purity": 0.521106259097526,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.7,
+    "seed": 11,
+    "Purity": 0.414119359534207,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.7,
+    "seed": 12,
+    "Purity": 0.487627365356623,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.7,
+    "seed": 13,
+    "Purity": 0.449053857350801,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.7,
+    "seed": 14,
+    "Purity": 0.522561863173217,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.7,
+    "seed": 15,
+    "Purity": 0.455604075691412,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.7,
+    "seed": 16,
+    "Purity": 0.389374090247453,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.7,
+    "seed": 17,
+    "Purity": 0.465793304221252,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.7,
+    "seed": 18,
+    "Purity": 0.359534206695779,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.7,
+    "seed": 19,
+    "Purity": 0.352983988355167,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.7,
+    "seed": 20,
+    "Purity": 0.506550218340611,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.8,
+    "seed": 11,
+    "Purity": 0.45924308588064,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.8,
+    "seed": 12,
+    "Purity": 0.508733624454148,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.8,
+    "seed": 13,
+    "Purity": 0.503639010189228,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.8,
+    "seed": 14,
+    "Purity": 0.556040756914119,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.8,
+    "seed": 15,
+    "Purity": 0.363173216885007,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.8,
+    "seed": 16,
+    "Purity": 0.526200873362445,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.8,
+    "seed": 17,
+    "Purity": 0.449053857350801,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.8,
+    "seed": 18,
+    "Purity": 0.329694323144105,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.8,
+    "seed": 19,
+    "Purity": 0.471615720524017,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.8,
+    "seed": 20,
+    "Purity": 0.444687045123726,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.9,
+    "seed": 11,
+    "Purity": 0.514556040756914,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.9,
+    "seed": 12,
+    "Purity": 0.389374090247453,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.9,
+    "seed": 13,
+    "Purity": 0.361717612809316,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.9,
+    "seed": 14,
+    "Purity": 0.537117903930131,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.9,
+    "seed": 15,
+    "Purity": 0.414847161572052,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.9,
+    "seed": 16,
+    "Purity": 0.419213973799127,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.9,
+    "seed": 17,
+    "Purity": 0.491994177583697,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.9,
+    "seed": 18,
+    "Purity": 0.363901018922853,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.9,
+    "seed": 19,
+    "Purity": 0.365356622998544,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 0.9,
+    "seed": 20,
+    "Purity": 0.458515283842795,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 1.0,
+    "seed": 11,
+    "Purity": 0.501455604075691,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 1.0,
+    "seed": 12,
+    "Purity": 0.485443959243086,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 1.0,
+    "seed": 13,
+    "Purity": 0.457787481804949,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 1.0,
+    "seed": 14,
+    "Purity": 0.452692867540029,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 1.0,
+    "seed": 15,
+    "Purity": 0.389374090247453,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 1.0,
+    "seed": 16,
+    "Purity": 0.536390101892285,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 1.0,
+    "seed": 17,
+    "Purity": 0.516739446870451,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 1.0,
+    "seed": 18,
+    "Purity": 0.450509461426492,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 1.0,
+    "seed": 19,
+    "Purity": 0.486899563318777,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.1,
+    "ratio": 1.0,
+    "seed": 20,
+    "Purity": 0.531295487627365,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.3,
+    "seed": 21,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 11
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.3,
+    "seed": 22,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 12
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.3,
+    "seed": 23,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 13
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.3,
+    "seed": 24,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 14
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.3,
+    "seed": 25,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 15
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.3,
+    "seed": 26,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 16
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.3,
+    "seed": 27,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 17
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.3,
+    "seed": 28,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 18
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.3,
+    "seed": 29,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 19
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.3,
+    "seed": 30,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 20
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.4,
+    "seed": 21,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 11
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.4,
+    "seed": 22,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 12
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.4,
+    "seed": 23,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 13
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.4,
+    "seed": 24,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 14
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.4,
+    "seed": 25,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 15
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.4,
+    "seed": 26,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 16
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.4,
+    "seed": 27,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 17
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.4,
+    "seed": 28,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 18
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.4,
+    "seed": 29,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 19
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.4,
+    "seed": 30,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 20
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.5,
+    "seed": 21,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 11
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.5,
+    "seed": 12,
+    "Purity": 0.366812227074236,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.5,
+    "seed": 23,
+    "Purity": 0.3551673944687045,
+    "status": "success",
+    "original_seed": 13
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.5,
+    "seed": 24,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 14
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.5,
+    "seed": 25,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 15
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.5,
+    "seed": 26,
+    "Purity": 0.34788937409024745,
+    "status": "success",
+    "original_seed": 16
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.5,
+    "seed": 27,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 17
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.5,
+    "seed": 18,
+    "Purity": 0.401018922852984,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.5,
+    "seed": 29,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 19
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.5,
+    "seed": 20,
+    "Purity": 0.336972343522562,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.6,
+    "seed": 21,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 11
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.6,
+    "seed": 22,
+    "Purity": 0.4410480349344978,
+    "status": "success",
+    "original_seed": 12
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.6,
+    "seed": 23,
+    "Purity": 0.3864628820960699,
+    "status": "success",
+    "original_seed": 13
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.6,
+    "seed": 14,
+    "Purity": 0.503639010189228,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.6,
+    "seed": 25,
+    "Purity": 0.4039301310043668,
+    "status": "success",
+    "original_seed": 15
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.6,
+    "seed": 26,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 16
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.6,
+    "seed": 27,
+    "Purity": 0.4883551673944687,
+    "status": "success",
+    "original_seed": 17
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.6,
+    "seed": 28,
+    "Purity": 0.4017467248908297,
+    "status": "success",
+    "original_seed": 18
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.6,
+    "seed": 29,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 19
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.6,
+    "seed": 30,
+    "Purity": 0.5101892285298398,
+    "status": "success",
+    "original_seed": 20
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.7,
+    "seed": 11,
+    "Purity": 0.377729257641921,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.7,
+    "seed": 22,
+    "Purity": 0.3005822416302766,
+    "status": "success",
+    "original_seed": 12
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.7,
+    "seed": 23,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 13
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.7,
+    "seed": 24,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 14
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.7,
+    "seed": 15,
+    "Purity": 0.404657933042213,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.7,
+    "seed": 16,
+    "Purity": 0.321688500727802,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.7,
+    "seed": 17,
+    "Purity": 0.311499272197962,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.7,
+    "seed": 18,
+    "Purity": 0.511644832605531,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.7,
+    "seed": 19,
+    "Purity": 0.380640465793304,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.7,
+    "seed": 30,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 20
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.8,
+    "seed": 21,
+    "Purity": 0.4017467248908297,
+    "status": "success",
+    "original_seed": 11
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.8,
+    "seed": 12,
+    "Purity": 0.443231441048035,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.8,
+    "seed": 23,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 13
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.8,
+    "seed": 14,
+    "Purity": 0.312227074235808,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.8,
+    "seed": 15,
+    "Purity": 0.451965065502183,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.8,
+    "seed": 16,
+    "Purity": 0.318777292576419,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.8,
+    "seed": 17,
+    "Purity": 0.369723435225619,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.8,
+    "seed": 28,
+    "Purity": 0.30858806404657935,
+    "status": "success",
+    "original_seed": 18
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.8,
+    "seed": 19,
+    "Purity": 0.419213973799127,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.8,
+    "seed": 30,
+    "Purity": 0.40975254730713245,
+    "status": "success",
+    "original_seed": 20
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.9,
+    "seed": 11,
+    "Purity": 0.331877729257642,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.9,
+    "seed": 12,
+    "Purity": 0.46943231441048,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.9,
+    "seed": 13,
+    "Purity": 0.385735080058224,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.9,
+    "seed": 14,
+    "Purity": 0.324599708879185,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.9,
+    "seed": 25,
+    "Purity": 0.3158660844250364,
+    "status": "success",
+    "original_seed": 15
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.9,
+    "seed": 16,
+    "Purity": 0.41193595342067,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.9,
+    "seed": 17,
+    "Purity": 0.496360989810772,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.9,
+    "seed": 18,
+    "Purity": 0.328238719068413,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.9,
+    "seed": 19,
+    "Purity": 0.334061135371179,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 0.9,
+    "seed": 20,
+    "Purity": 0.341339155749636,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 1.0,
+    "seed": 11,
+    "Purity": 0.310771470160116,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 1.0,
+    "seed": 12,
+    "Purity": 0.389374090247453,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 1.0,
+    "seed": 13,
+    "Purity": 0.327510917030568,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 1.0,
+    "seed": 14,
+    "Purity": 0.343522561863173,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 1.0,
+    "seed": 15,
+    "Purity": 0.342794759825328,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 1.0,
+    "seed": 16,
+    "Purity": 0.390101892285298,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 1.0,
+    "seed": 17,
+    "Purity": 0.318777292576419,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 1.0,
+    "seed": 18,
+    "Purity": 0.314410480349345,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 1.0,
+    "seed": 19,
+    "Purity": 0.39155749636099,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 0.5,
+    "ratio": 1.0,
+    "seed": 20,
+    "Purity": 0.413391557496361,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.3,
+    "seed": 21,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 11
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.3,
+    "seed": 22,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 12
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.3,
+    "seed": 23,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 13
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.3,
+    "seed": 24,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 14
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.3,
+    "seed": 25,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 15
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.3,
+    "seed": 26,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 16
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.3,
+    "seed": 27,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 17
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.3,
+    "seed": 28,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 18
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.3,
+    "seed": 29,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 19
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.3,
+    "seed": 30,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 20
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.4,
+    "seed": 21,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 11
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.4,
+    "seed": 22,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 12
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.4,
+    "seed": 23,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 13
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.4,
+    "seed": 24,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 14
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.4,
+    "seed": 25,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 15
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.4,
+    "seed": 26,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 16
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.4,
+    "seed": 27,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 17
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.4,
+    "seed": 28,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 18
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.4,
+    "seed": 29,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 19
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.4,
+    "seed": 30,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 20
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.5,
+    "seed": 21,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 11
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.5,
+    "seed": 22,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 12
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.5,
+    "seed": 23,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 13
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.5,
+    "seed": 24,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 14
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.5,
+    "seed": 25,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 15
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.5,
+    "seed": 26,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 16
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.5,
+    "seed": 27,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 17
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.5,
+    "seed": 28,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 18
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.5,
+    "seed": 29,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 19
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.5,
+    "seed": 30,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 20
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.6,
+    "seed": 21,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 11
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.6,
+    "seed": 22,
+    "Purity": 0.5320232896652111,
+    "status": "success",
+    "original_seed": 12
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.6,
+    "seed": 23,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 13
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.6,
+    "seed": 24,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 14
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.6,
+    "seed": 25,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 15
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.6,
+    "seed": 26,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 16
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.6,
+    "seed": 27,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 17
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.6,
+    "seed": 28,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 18
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.6,
+    "seed": 29,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 19
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.6,
+    "seed": 30,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 20
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.7,
+    "seed": 21,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 11
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.7,
+    "seed": 12,
+    "Purity": 0.323871906841339,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.7,
+    "seed": 23,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 13
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.7,
+    "seed": 24,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 14
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.7,
+    "seed": 25,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 15
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.7,
+    "seed": 16,
+    "Purity": 0.440320232896652,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.7,
+    "seed": 27,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 17
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.7,
+    "seed": 28,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 18
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.7,
+    "seed": 29,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 19
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.7,
+    "seed": 30,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 20
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.8,
+    "seed": 11,
+    "Purity": 0.370451237263464,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.8,
+    "seed": 12,
+    "Purity": 0.438136826783115,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.8,
+    "seed": 23,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 13
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.8,
+    "seed": 24,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 14
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.8,
+    "seed": 15,
+    "Purity": 0.372634643377002,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.8,
+    "seed": 16,
+    "Purity": 0.332605531295488,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.8,
+    "seed": 17,
+    "Purity": 0.54585152838428,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.8,
+    "seed": 28,
+    "Purity": 0.4163027656477438,
+    "status": "success",
+    "original_seed": 18
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.8,
+    "seed": 29,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 19
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.8,
+    "seed": 30,
+    "Purity": 0.363901018922853,
+    "status": "success",
+    "original_seed": 20
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.9,
+    "seed": 21,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 11
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.9,
+    "seed": 22,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 12
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.9,
+    "seed": 13,
+    "Purity": 0.375545851528384,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.9,
+    "seed": 14,
+    "Purity": 0.312227074235808,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.9,
+    "seed": 15,
+    "Purity": 0.390829694323144,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.9,
+    "seed": 26,
+    "Purity": 0.40975254730713245,
+    "status": "success",
+    "original_seed": 16
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.9,
+    "seed": 17,
+    "Purity": 0.341339155749636,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.9,
+    "seed": 18,
+    "Purity": 0.456331877729258,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.9,
+    "seed": 19,
+    "Purity": 0.374090247452693,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 0.9,
+    "seed": 20,
+    "Purity": 0.34061135371179,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 1.0,
+    "seed": 21,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 11
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 1.0,
+    "seed": 22,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 12
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 1.0,
+    "seed": 13,
+    "Purity": 0.35080058224163,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 1.0,
+    "seed": 24,
+    "Purity": 0.3915574963609898,
+    "status": "success",
+    "original_seed": 14
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 1.0,
+    "seed": 15,
+    "Purity": 0.370451237263464,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 1.0,
+    "seed": 16,
+    "Purity": 0.379912663755458,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 1.0,
+    "seed": 27,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 17
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 1.0,
+    "seed": 18,
+    "Purity": 0.358078602620087,
+    "status": "success"
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 1.0,
+    "seed": 29,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 19
+  },
+  {
+    "dataset": "YE",
+    "eta": 1.0,
+    "ratio": 1.0,
+    "seed": 30,
+    "Purity": null,
+    "status": "error",
+    "original_seed": 20
+  }
+]
