@@ -12,3 +12,4 @@ __pycache__/
 *AGENTS.md
 *EXPERIMENTS.md
 *PROGRESS.md
+/kfed/data/

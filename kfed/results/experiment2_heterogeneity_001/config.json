@@ -1,0 +1,39 @@
+{
+  "k": 60,
+  "k_primes": [
+    3,
+    4,
+    5
+  ],
+  "devices": 25,
+  "n_samples": 12000,
+  "seed": 66,
+  "files": {
+    "FEMNIST": [
+      [
+        "femnist.parquet",
+        "https://huggingface.co/datasets/flwrlabs/femnist/resolve/main/data/train-00000-of-00001.parquet",
+        "cdb389c8d41d5facab79a4a8d452724c30d9c629a1c1e0b1e9ae9de2c633522b"
+      ]
+    ],
+    "Shakespeare": [
+      [
+        "shakespeare-0.parquet",
+        "https://huggingface.co/datasets/flwrlabs/shakespeare/resolve/refs%2Fconvert%2Fparquet/default/train/0000.parquet",
+        "9021effd3549bf59b2740b65d178dd278355ba6f546af11756b665c431be5d70"
+      ],
+      [
+        "shakespeare-1.parquet",
+        "https://huggingface.co/datasets/flwrlabs/shakespeare/resolve/refs%2Fconvert%2Fparquet/default/train/0001.parquet",
+        "00a2480f43f27580731581f40210f70f543ce191a359af62f87952de01c991e4"
+      ]
+    ]
+  },
+  "features": {
+    "FEMNIST": "gray pixels / 255",
+    "Shakespeare": "normalized UTF-8 byte counts of x"
+  },
+  "author_sha256": "2ddede965cc44e37e71b8639691779b33877fde178b5f0d19144e527427e6f8e",
+  "numpy": "2.5.5",
+  "sklearn": "1.9.1"
+}
