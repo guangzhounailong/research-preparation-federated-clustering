@@ -92,8 +92,6 @@ assert means.shape == stds.shape == (70, 2)
 
 `EXP3` 默认按种子 66–75 分别抽取 12,000、30,000、60,000 条样本，较大子集完整包含同种子较小子集。只有与实验二匹配的 12,000 条、种子 66 复用其 Oracle，其他组合重新调用作者算法。每组 35 台设备，k-FED 以最近全局中心分配样本。每个 `n样本量/数据集_种子/` 目录保存输入行号、Oracle、设备划分、预测、基线中心、逐轮代价和状态。批次汇总见 `summary.csv`，`Figure3.png` 展示 SSE，`Figure3_gap.png` 展示按种子相对于基线末轮的百分比差距。两张图的误差范围均为跨种子的一个样本标准差。
 
-实验四可从新内核直接顺序执行 Personalized Federated Learning 下的六个代码单元格。读取 `Preparation/data/MNIST/raw/` 中四个未压缩的 IDX 文件。每张图保留 0°、90°、180°、270° 四个版本，共 240,000 个训练样本和 40,000 个测试样本。每个旋转版本只分配一次，同一设备的训练集和测试集拥有相同的方向组合。
+实验四 Personalized Federated Learning 的最后一个单元格独立展示最新的 `kfed/results/experiment4_final_NNN/Table2.csv`。前五个单元格定义数据划分、CNN、分组与训练，第六个调用 `run_experiment4(EXP4)` 执行训练并新建编号目录，只保存最终表格。训练读取 `Preparation/data/MNIST/raw/` 的四个 IDX 文件，每张图保留四个旋转版本，合计 240,000 张训练图和 40,000 张测试图。
 
-按 [Table 2 第 8 页](https://proceedings.mlr.press/v139/dennis21a/dennis21a.pdf#page=8) 比较 100、200 台设备与每台 1、2 个方向的四组设置。[附录 B.1 第 7 页](https://proceedings.mlr.press/v139/dennis21a/dennis21a-supp.pdf#page=7) 给出 CNN、单个 200 单元隐藏层、学习率 0.01 和每轮本地更新 10 步。本地选择两层卷积、像素除以 255、均衡划分方向、种子 66、全员参与 10 轮、每步有放回抽取 50 张图，按各子集样本数聚合。Global 训练一个模型，IFCA 每轮和最终评估前按设备训练集交叉熵从四个模型中选一个。k-FED 调用作者算法对训练图像聚类一次，以最近训练局部中心及其全局簇确定训练和测试样本各自使用的模型。数字标签用于监督训练、IFCA 选模和最终分类评估。测试准确率为全体测试样本中数字预测正确的百分比。
-
-`run_experiment4(EXP4)` 新建 `kfed/results/experiment4_personalization_NNN/`。仅续跑中断批次时传入 `resume="experiment4_personalization_NNN"`。查看 `trials.csv` 跟踪任务状态，`Table2.csv` 汇总最终准确率。每组保留 `split.npz`，每种方法保留最近完整轮的 `checkpoint.pt`、逐轮统计 `history.json` 和测试预测 `predictions.npz`。
+[论文 Table 2](https://proceedings.mlr.press/v139/dennis21a/dennis21a.pdf#page=8) 和[附录 B.1](https://proceedings.mlr.press/v139/dennis21a/dennis21a-supp.pdf#page=7) 采用 CNN、200 单元隐藏层、本地更新 10 步，学习率为 0.01。本地调整为 100 轮、学习率 0.03、SGD 动量 0.9，每个客户端子集独立重置动量。像素先除以 255，再按 0.1307 和 0.3081 标准化。种子 66，全员参与，批大小 50。IFCA 用设备全部训练样本选模型，k-FED 用作者算法得到训练局部中心到全局中心的固定映射。Nearest 直接使用最近全局中心，Oracle 使用真实旋转方向。每个非空设备子集均更新 10 步，Nearest 可能产生更多子集。表中为全体测试图数字分类准确率（%）。
