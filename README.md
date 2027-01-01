@@ -10,6 +10,7 @@
 
 | 目录 | 先看这里 | 数据或产物 |
 | --- | --- | --- |
+| [FedHire](FedHire/) | [replication.ipynb](FedHire/replication.ipynb) 第 1.1–1.7 节复现 Table 2 上半部分 | 读取 FedVade 的 IR、YE、WQ 缓存和 AFCL 的 Accent CSV，见 [结果](FedHire/results/) |
 | [FedHCA](FedHCA/) | [replication.ipynb](FedHCA/replication.ipynb) 中的 Table I 和 Figure 3 | 作者数据在 `FedHCA/FedHCA/dataset/`，本地对照见 [results](FedHCA/results/) |
 | [AFCL](AFCL/) | [Performance](AFCL/Performance.ipynb) 跑基准，[Visualization](AFCL/Visualization.ipynb) 看种子变化 | [划分与调度](AFCL/experiment_setup.py) · [按配置分组的结果](AFCL/results/performance/) |
 | [FedVade](FedVade/) | [experiment](FedVade/experiment.ipynb) 定义主实验，另有 [消融](FedVade/ablation.ipynb)、[规模](FedVade/scalability.ipynb)、[敏感性](FedVade/sensitivity.ipynb)、[收敛](FedVade/convergence.ipynb) | [UCI 缓存](FedVade/uci_cache/) · [结果](FedVade/results/) |
@@ -52,6 +53,25 @@ VaDE 的提交来自本项目早期固定的作者版本。它提供 MNIST、HHA
 ## 运行示例
 
 **新对照必须使用新的输出目录。** 部分 Notebook 会在绘图、恢复或导出时写回固定文件。先检查所有写入路径，再执行目标章节。仅查看历史结果时不要直接运行全部单元格。
+
+### Fed-HIRE
+
+当前第 1.1 节的 `kmodes_n_init=10` 只影响 Fed-HIRE 最终加权 K-modes，设为 1 可恢复单次初始化。固定每个种子的 MHR 编码，按无监督加权匹配得分选最高的一次。第 1.7 节读取最近写入的实验一日志，编号不代表时间顺序。[多次初始化结果](FedHire/results/experiment1_table2_004/table2.csv) 和 [单次初始化对照](FedHire/results/experiment1_table2_003/table2.csv) 均使用学习率 0.05 和 MAX_ITER 100。
+
+按顺序执行实验一。第 1.6 节每次新建 `FedHire/results/experiment1_table2_NNN/`。第 1.7 节读取本次运行日志生成全局 Purity 和平均排名。结果目录只保存逐次记录 `trials.csv`、统计汇总 `summary.csv` 和最终对比表 `table2.csv`。依赖包括 NumPy、pandas、SciPy、scikit-learn、threadpoolctl、tqdm、spams-bin、progressbar2 和 Jinja2。
+
+当前工作区已准备好作者源码。新副本中若缺少对应目录，从 Code 运行以下命令恢复已验证的版本。[适配代码](FedHire/author_methods.py) 只在内存中适配这些版本，具体差异见 Notebook 第 1.5 节。
+
+```sh
+git clone https://github.com/hongdream/Fed-HIRE.git FedHire/Fed-HIRE
+git -C FedHire/Fed-HIRE checkout --detach c116c8354f988d4c3080bbd9b1ab685117e78787
+git clone https://github.com/SongjieXie/Fed-SC.git FedHire/upstream/Fed-SC
+git -C FedHire/upstream/Fed-SC checkout --detach ac073692f02af92f758b716078cd5fed71da47c1
+git clone https://github.com/mlyizhang/nnfc.git FedHire/upstream/nnfc
+git -C FedHire/upstream/nnfc checkout --detach 404af20bf4abd524dd1c5bc0968e0e1a2491f828
+git clone https://github.com/mlyizhang/FKDC.git FedHire/upstream/FKDC
+git -C FedHire/upstream/FKDC checkout --detach 37f10faa27fbc6bc0335882909cf744b8a2c237e
+```
 
 ### FedHCA
 
