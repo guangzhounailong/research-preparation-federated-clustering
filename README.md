@@ -14,7 +14,7 @@
 | [AFCL](AFCL/) | [Performance](AFCL/Performance.ipynb) 跑基准，[Visualization](AFCL/Visualization.ipynb) 看种子变化 | [划分与调度](AFCL/experiment_setup.py) · [按配置分组的结果](AFCL/results/performance/) |
 | [FedVade](FedVade/) | [experiment](FedVade/experiment.ipynb) 定义主实验，另有 [消融](FedVade/ablation.ipynb)、[规模](FedVade/scalability.ipynb)、[敏感性](FedVade/sensitivity.ipynb)、[收敛](FedVade/convergence.ipynb) | [UCI 缓存](FedVade/uci_cache/) · [结果](FedVade/results/) |
 | [VaDE](VaDE/) | [Replication.ipynb](VaDE/Replication.ipynb) 复现集中式深度聚类和基线 | `VaDE/VaDE/dataset/` · [MNIST 表格、图和权重](VaDE/results/) |
-| [kfed](kfed/) | [实验一至四](kfed/replication.ipynb) · [作者算法](kfed/kfed/fkms/algorithms.py) | 高斯混合、FEMNIST、Shakespeare、Rotated MNIST，结果保存在 `kfed/results/` |
+| [kfed](kfed/) | [实验一至五](kfed/replication.ipynb) · [作者算法](kfed/kfed/fkms/algorithms.py) | 高斯混合、FEMNIST、Shakespeare、Rotated MNIST，结果保存在 `kfed/results/` |
 | [Preparation](Preparation/) | 前四周的基础练习及 [Week 5 说明](Preparation/week5/README.md) | [Digits 分阶段结果](Preparation/week5/result/) |
 
 ## Python 环境
@@ -95,3 +95,26 @@ assert means.shape == stds.shape == (70, 2)
 实验四 Personalized Federated Learning 的最后一个单元格独立展示最新的 `kfed/results/experiment4_final_NNN/Table2.csv`。前五个单元格定义数据划分、CNN、分组与训练，第六个调用 `run_experiment4(EXP4)` 执行训练并新建编号目录，只保存最终表格。训练读取 `Preparation/data/MNIST/raw/` 的四个 IDX 文件，每张图保留四个旋转版本，合计 240,000 张训练图和 40,000 张测试图。
 
 [论文 Table 2](https://proceedings.mlr.press/v139/dennis21a/dennis21a.pdf#page=8) 和[附录 B.1](https://proceedings.mlr.press/v139/dennis21a/dennis21a-supp.pdf#page=7) 采用 CNN、200 单元隐藏层、本地更新 10 步，学习率为 0.01。本地调整为 100 轮、学习率 0.03、SGD 动量 0.9，每个客户端子集独立重置动量。像素先除以 255，再按 0.1307 和 0.3081 标准化。种子 66，全员参与，批大小 50。IFCA 用设备全部训练样本选模型，k-FED 用作者算法得到训练局部中心到全局中心的固定映射。Nearest 直接使用最近全局中心，Oracle 使用真实旋转方向。每个非空设备子集均更新 10 步，Nearest 可能产生更多子集。表中为全体测试图数字分类准确率（%）。
+
+实验五可从新内核按顺序执行 Client Selection 下的六个代码单元格。前五个定义函数和参数，最后一个运行两份数据的三种方法。读取实验二缓存的 `kfed/data/femnist.parquet` 和两份 `shakespeare-*.parquet`。若缺文件，先执行实验二的下载定义并用 `exp2_file(*item)` 获取 `EXP2_FILES` 中各项。
+
+[论文 Figure 4](https://proceedings.mlr.press/v139/dennis21a/dennis21a.pdf#page=9) 比较聚合后的训练损失。按[附录 B.1](https://proceedings.mlr.press/v139/dennis21a/dennis21a-supp.pdf#page=7) 选 FEMNIST 前十类，每台设备两类，500 台设备之间采用幂律分配。Shakespeare 随机抽取 109 个角色，保留自然分区。两者分别运行 160、500 轮。
+
+本地设定见 `EXP5`。FEMNIST 使用共享 Pareto 权重、CNN 和原始像素聚类，局部两簇。Shakespeare 使用 80 字符窗口预测下一个字符，双层 LSTM，按字符频率聚类，局部一簇。两者均调用作者 k-FED，目标全局簇数 10。训练标签用于数据划分（仅 FEMNIST）、监督学习和损失计算。三种方法共享初始权重及每轮按样本量不放回抽出的 20 台候选设备。Random 取前 5 台，pow-d 按候选设备全部训练样本的平均交叉熵取前 5 台，pow-d+k-FED 在同样的损失排序中优先取簇集合不重叠的设备，不足时按排名补齐。每台设备本地 SGD 5 步，按样本数聚合。曲线在固定的 8,192 个训练样本上估计交叉熵，可将 `eval_samples` 设为 `None` 使用全部训练样本。
+
+中断时可给 `run_experiment5(EXP5, resume=...)` 传入启动时打印的临时目录，恢复到最近十轮或末轮断点。成功后清除临时权重，仅在新建的 `kfed/results/experiment5_selection_NNN/` 保留曲线数据 `Figure4.csv` 和双图 `Figure4.png`。
+
+### k-FED 实验五 · Shakespeare 单独复跑
+
+[独立输出](kfed/results/experiment5_shakespeare_001/) 和 Notebook 末尾的独立展示单元格只涉及 Shakespeare。保留 001 的 109 个角色、种子 66、80 字符输入、双层 256 单元 LSTM、固定 8,192 条训练样本的下一字符交叉熵。末轮另用 374,749 条训练样本计算同一指标。CSV 中 full_train_loss_at_500 是每种方法的末轮全量值，在各行重复。没有测试集评估。
+
+本地调整包括将每个角色的单字符频率向量减去 109 个角色的等权均值再做 L2 归一化，调用作者 k-FED 对局部原型聚为 10 类。以样本量平方根为抽样权重，20 个候选选 10 个，候选损失用每个角色至多 128 个样本估计。三种主方法共用候选池和初始化。额外对照在 k-FED 排序时优先考虑最近五轮未入选的角色，层内按降序损失排序，仍然优先选择不同簇。每个设备 SGD 5 步、批大小 128、学习率 0.25、梯度裁剪 1。训练对窗口内 80 个位置使用因果下一字符监督，按样本数加权模型差，再使用服务器 Adam 更新。优化预算与初版不同。
+
+从 Code 目录运行下列命令。每次复跑用独立临时目录，若中断则在同一路径重发对应训练命令。汇总脚本只发布最终结果到新编号目录。
+```bash
+work=$(mktemp -d)
+echo "$work"
+.venv/bin/python kfed/shakespeare_selection.py "$work/main" --dense --lr 0.25 --clip 1 --server 0.008 --batch 128 --full --order 1 --clients 10
+.venv/bin/python kfed/shakespeare_selection.py "$work/extra" --dense --lr 0.25 --clip 1 --server 0.008 --batch 128 --full --order 1 --clients 10 --cooldown 5 --method pow-d+k-FED
+.venv/bin/python kfed/shakespeare_report.py "$work/main" "$work/extra"
+```
