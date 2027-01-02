@@ -38,17 +38,27 @@ def _edit(text, old, new):
     return text.replace(old, new)
 
 
-# Keep the authors' objective, batching, fixed local/VCC seeds and stopping rules.
+# Keep the authors' objective, batching, fixed local/VCC seeds and inner stopping rules.
 # Supply the server RNG explicitly, since MCPL and fed_hire ignore external seeds.
 path = HIRE / "MultiClustering.py"
 src = _edit(path.read_text(), "np.seterr(divide='ignore', invalid='ignore')", "")
 src = _edit(src, "rng = np.random.default_rng()", "rng = np.random.default_rng(random_state)")
-src = _edit(src, "def MCPL(X, rate, k_1):", "def MCPL(X, rate, k_1, rng, on_layer):")
+src = _edit(src, "def MCPL(X, rate, k_1):", "def MCPL(X, rate, k_1, rng, on_layer, patience=1):")
+# Only change outer stopping. Keep the first layer and subsequent count changes.
+src = _edit(src, "    epoch = 0", "    epoch = 0\n    unchanged = 0")
+src = _edit(src, "            convergence = True\n        else:\n            Label.append(label)",
+            "            unchanged += 1\n            convergence = unchanged >= patience\n"
+            "        else:\n            unchanged = 0\n            Label.append(label)")
 src = _edit(src, "_, label, length = _batch_cpl(X, rate, k)",
             "on_layer(epoch, k)\n        _, label, length = _batch_cpl(X, rate, k, rng)")
 src = _edit(src, "    index = np.where(cluster_size > 0)[0]",
             "    else:\n        limits.append(stage())\n    index = np.where(cluster_size > 0)[0]")
 src = _edit(src, "if iter > MAX_ITER:", "if iter > MAX_ITER and not convergence:\n            limits.append('final')")
+# Capture the actual final assignment, including the author's tie-breaking and weights.
+src = _edit(src, "    return predict\n", """    matched = (labelData == Centroid[predict]) & (w > 0)
+    return predict, ~matched.any(axis=1)
+""")
+_mc_source = src  # Experiment 4 derives a memory-bounded copy of the same adapter.
 mc = _load(path, src, limits=[])
 vc_confuse = _function(HIRE / "federatedClustering.py", "vc_confuse")
 purity = _function(HIRE / "experiment.py", "purity")
@@ -62,7 +72,7 @@ def _multi_start(encoded, k, rng, n_init, status):
     for i in range(n_init):
         status(f"Weighted K-modes {i+1}/{n_init}")
         before = len(mc.limits)
-        labels = mc.fed_hire(encoded, k, random_state=rng)
+        labels, zero = mc.fed_hire(encoded, k, random_state=rng)
         if len(mc.limits) > before:
             capped.append(i + 1)
             del mc.limits[before:]
@@ -74,16 +84,35 @@ def _multi_start(encoded, k, rng, n_init, status):
             matches += [np.bincount(col).max() for col in block.T]
         score = float(matches @ matches / matches.sum())
         if not scores or score > scores[best]:
-            best, prediction = i, labels
+            best, prediction, selected_zero = i, labels, zero
         scores.append(score)
     if best + 1 in capped:
         mc.limits.append("final")
-    return prediction, dict(kmodes_n_init=n_init, kmodes_selected=best + 1,
+    return prediction, selected_zero, dict(kmodes_n_init=n_init, kmodes_selected=best + 1,
                             kmodes_scores=scores, kmodes_limit_starts=capped,
                             max_iter=mc.MAX_ITER)
 
 
-def fed_hire(clients, k, cfg, seed, status):
+def _fix_zero_matches(points, labels, zero):
+    """One pass in original feature space using only nonzero matches as anchors."""
+    fixed = labels.copy()
+    if zero.any():
+        groups = np.unique(labels[~zero])
+        if not len(groups):
+            raise ValueError("K-modes has no positive matches to anchor the correction")
+        centers = np.stack([points[(labels == j) & ~zero].mean(axis=0) for j in groups])
+        distances = np.linalg.norm(points[zero, None, :] - centers[None, :, :], axis=2)
+        fixed[zero] = groups[distances.argmin(axis=1)]
+    return fixed
+
+
+def record_before_fix(info, y, order):
+    """Evaluate original predictions after fitting and keep only scalars in CSV."""
+    if "_before_fix" in info:
+        info["purity_before_fix"] = float(purity(y[order], info.pop("_before_fix")))
+
+
+def _local_prototypes(clients, k, cfg, status, use_acd):
     if (cfg["g_init"], cfg["tau_init"], cfg["delta"]) != (1, 1, 3):
         raise ValueError("Author implementation fixes g_init=tau_init=1 and delta=3")
     rate, ratio = cfg["learning_rate"], cfg["init_k_ratio"]
@@ -92,13 +121,62 @@ def fed_hire(clients, k, cfg, seed, status):
     mc.stage = lambda: stage
     centers, local = [], []
     for i, x in enumerate(clients, 1):
-        stage = f"ACD {i}/{len(clients)}"
+        stage = ("ACD" if use_acd else "Local KMeans") + f" {i}/{len(clients)}"
         status(stage)
-        c, y, _ = mc.FCPL(x, rate, ratio)
+        if use_acd:
+            c, y, _ = mc.FCPL(x, rate, ratio)
+        else:
+            # Scheme B uses the global class count, independent of Full's local partition.
+            target = k
+            model = KMeans(n_clusters=target, random_state=42,
+                           n_init=1, max_iter=mc.MAX_ITER).fit(x)
+            active, y = np.unique(model.labels_, return_inverse=True)
+            if len(active) != target:
+                raise ValueError(f"Client {i}: expected {target} nonempty clusters, got {len(active)}")
+            c = model.cluster_centers_[active]
+            if model.n_iter_ == mc.MAX_ITER:
+                mc.limits.append(stage)
         centers.append(c)
         local.append(y)
     packets, ids = vc_confuse(centers)
     points = np.vstack(packets)
+    # Reverse VCC and map the entire local clusterlet to the server label.
+    lookup = [np.full(len(c), -1, dtype=int) for c in centers]
+    for (i, j), pos in zip((p for block in ids for p in block), range(len(points)), strict=True):
+        lookup[i][j] = pos
+    if any((row < 0).any() for row in lookup):
+        raise ValueError("Incomplete VCC mapping")
+    proto = np.concatenate([row[y] for row, y in zip(lookup, local)])
+    return points, proto, [len(c) for c in centers]
+
+
+def fed_hire(clients, k, cfg, seed, status, *, use_acd=True, use_mhr=True):
+    points, proto, local_k = _local_prototypes(clients, k, cfg, status, use_acd)
+    if use_mhr:
+        prediction, zero, server_info = _mhr_predict(points, k, cfg, seed, status)
+    else:
+        status("Server KMeans")
+        model = KMeans(n_clusters=k, random_state=seed, n_init=cfg["kmodes_n_init"],
+                       max_iter=mc.MAX_ITER).fit(points)
+        prediction = model.labels_
+        if model.n_iter_ == mc.MAX_ITER:
+            mc.limits.append("Server KMeans")
+        server_info = dict(layers=[], mhr_retries=0, unique_counts=[], max_iter=mc.MAX_ITER)
+    pred = prediction[proto]
+    if use_mhr:
+        fixed = _fix_zero_matches(points, prediction, zero)
+        server_info.update(_before_fix=pred, zero_prototypes=int(zero.sum()),
+                           zero_samples=int(zero[proto].sum()),
+                           changed_samples=int(np.count_nonzero(fixed[proto] != pred)))
+        pred = fixed[proto]
+    return pred, dict(local_k=local_k, n_prototypes=len(points),
+                      iteration_limits=mc.limits.copy(), **server_info)
+
+
+def _encode_mhr(points, k, cfg, seed, status):
+    rate, ratio = cfg["learning_rate"], cfg["init_k_ratio"]
+    stage = "MHR"
+    mc.stage = lambda: stage
     rng = np.random.default_rng(seed)
     def on_layer(i, m):
         nonlocal stage
@@ -110,7 +188,7 @@ def fed_hire(clients, k, cfg, seed, status):
     max_attempts = cfg.get("mhr_max_attempts", 3)
     unique_counts = []
     for attempt in range(1, max_attempts + 1):
-        layers, counts = mc.MCPL(points, rate, ratio, rng, on_layer)
+        layers, counts = mc.MCPL(points, rate, ratio, rng, on_layer, cfg.get("mhr_patience", 1))
         encoded = np.stack(layers, axis=1)
         unique_counts.append(len(np.unique(encoded, axis=0)))
         if unique_counts[-1] >= k:
@@ -119,17 +197,13 @@ def fed_hire(clients, k, cfg, seed, status):
     else:
         raise ValueError(f"MHR failed to initialize k={k}: unique counts {unique_counts}")
 
-    prediction, starts = _multi_start(encoded, k, rng, cfg.get("kmodes_n_init", 1), status)
-    # Reverse VCC and map the entire local clusterlet to the server label.
-    lookup = [np.full(len(c), -1, dtype=int) for c in centers]
-    for (i, j), label in zip((p for block in ids for p in block), prediction, strict=True):
-        lookup[i][j] = label
-    if any((row < 0).any() for row in lookup):
-        raise ValueError("Incomplete VCC mapping")
-    pred = np.concatenate([row[y] for row, y in zip(lookup, local)])
-    return pred, dict(local_k=[len(c) for c in centers], n_prototypes=len(points),
-                      layers=counts, iteration_limits=mc.limits.copy(),
-                      mhr_retries=attempt - 1, unique_counts=unique_counts, **starts)
+    return encoded, rng, dict(layers=counts, mhr_retries=attempt - 1, unique_counts=unique_counts)
+
+
+def _mhr_predict(points, k, cfg, seed, status):
+    encoded, rng, info = _encode_mhr(points, k, cfg, seed, status)
+    prediction, zero, starts = _multi_start(encoded, k, rng, cfg.get("kmodes_n_init", 1), status)
+    return prediction, zero, dict(**info, **starts)
 
 
 # Fed-SC: SSC at both ends, as in demo.py. Remove the obsolete matplotlib test

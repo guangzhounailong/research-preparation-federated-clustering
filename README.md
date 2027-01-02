@@ -10,7 +10,7 @@
 
 | 目录 | 先看这里 | 数据或产物 |
 | --- | --- | --- |
-| [FedHire](FedHire/) | [replication.ipynb](FedHire/replication.ipynb) 第 1.1–1.7 节复现 Table 2 上半部分 | 读取 FedVade 的 IR、YE、WQ 缓存和 AFCL 的 Accent CSV，见 [结果](FedHire/results/) |
+| [FedHire](FedHire/) | [replication.ipynb](FedHire/replication.ipynb) 第 1.1–1.7 节对应 Table 2 上半部分，第 2 节实现消融对照，第 3 节复现 Figure 2，第 4 节对比运行时间 | 读取 FedVade 的 IR、YE、WQ 缓存和 AFCL 的 Accent CSV，见 [结果](FedHire/results/) |
 | [FedHCA](FedHCA/) | [replication.ipynb](FedHCA/replication.ipynb) 中的 Table I 和 Figure 3 | 作者数据在 `FedHCA/FedHCA/dataset/`，本地对照见 [results](FedHCA/results/) |
 | [AFCL](AFCL/) | [Performance](AFCL/Performance.ipynb) 跑基准，[Visualization](AFCL/Visualization.ipynb) 看种子变化 | [划分与调度](AFCL/experiment_setup.py) · [按配置分组的结果](AFCL/results/performance/) |
 | [FedVade](FedVade/) | [experiment](FedVade/experiment.ipynb) 定义主实验，另有 [消融](FedVade/ablation.ipynb)、[规模](FedVade/scalability.ipynb)、[敏感性](FedVade/sensitivity.ipynb)、[收敛](FedVade/convergence.ipynb) | [UCI 缓存](FedVade/uci_cache/) · [结果](FedVade/results/) |
@@ -56,9 +56,17 @@ VaDE 的提交来自本项目早期固定的作者版本。它提供 MNIST、HHA
 
 ### Fed-HIRE
 
-当前第 1.1 节的 `kmodes_n_init=10` 只影响 Fed-HIRE 最终加权 K-modes，设为 1 可恢复单次初始化。固定每个种子的 MHR 编码，按无监督加权匹配得分选最高的一次。第 1.7 节读取最近写入的实验一日志，编号不代表时间顺序。[多次初始化结果](FedHire/results/experiment1_table2_004/table2.csv) 和 [单次初始化对照](FedHire/results/experiment1_table2_003/table2.csv) 均使用学习率 0.05 和 MAX_ITER 100。
+实验一和二使用第 1.1 节的学习率 0.0001，实验三在 3.1 单独将 ACD 和 MHR 的学习率设为 0.05。实验一的 Fed-HIRE、实验二的 Full 和 w/o F 均在 10 次加权 K-modes 初始化选优后做一次零匹配修正。只有与所有中心的加权匹配分数均为零的原型才重新分配，使用每簇正匹配原型在连续特征空间的均值，按欧氏距离就近分配。真实标签只用于计算修正前后的全局 Purity。
 
-按顺序执行实验一。第 1.6 节每次新建 `FedHire/results/experiment1_table2_NNN/`。第 1.7 节读取本次运行日志生成全局 Purity 和平均排名。结果目录只保存逐次记录 `trials.csv`、统计汇总 `summary.csv` 和最终对比表 `table2.csv`。依赖包括 NumPy、pandas、SciPy、scikit-learn、threadpoolctl、tqdm、spams-bin、progressbar2 和 Jinja2。
+单独运行实验二时执行 1.1–1.5，然后跳到 2.1–2.3。2.2 将 Full 和三种消融的 160 次运行写入新目录 `FedHire/results/experiment2_table2_NNN/`，2.3 读取本轮 trials.csv 并生成 summary.csv 和 table2.csv。当前采用方案 B。四项实验共用 1.1 中的 `mhr_patience=3`，MHR 连续三次输出簇数与当次输入相同才停止，变化时清零。仍保留首层和后续簇数变化的层，簇数小于 2 时立即停止。移除 ACD 时，每个客户端直接以全局类别数为 K 运行 K-means，IR、AC、YE、WI 分别为 3、6、10、7。移除 MHR 时仍对原型做服务器 K-means。2.3 分别核对这两组的局部 K 和保留 ACD 的两组是否得到相同原型数量。
+
+实验三先执行 1.1–1.5，再执行 3.1–3.3。若内核在代码更新前已启动，先重跑 1.1–1.5 刷新配置和数据。3.1 会重载 author_methods 与 hierarchy，并显示学习率和 MHR 停止参数。已有完整结果时可跳过 3.2，直接运行 3.3 查看。依赖 Matplotlib。每个种子复用完整 MHR 编码，在 [hierarchy.py](FedHire/hierarchy.py) 中逐层累加或移除后重新拟合。3.2 新建 `FedHire/results/experiment3_fig2_NNN/` 并写入 trials.csv。3.3 读取最近的运行，生成 summary.csv 和 Notebook 内嵌图。各层有效种子数可能不同，删层损失以 remove 行的 mean_drop 为准。
+
+实验四从 Research、Code 或 FedHire 目录启动新内核，直接运行 4.1–4.3。默认从 [fedhire_setup.py](FedHire/fedhire_setup.py) 读取配置和划分函数，学习率 0.0001。已执行 1.1 时沿用当前 CONFIG。按表 1、图 3 构造 SN 和 SD，本地用十类高斯混合数据，每类三个子中心。4.1 默认每轴 10 个点、5 种算法、每点一个种子。4.2 在 `FedHire/results/experiment4_fig3_NNN/` 保存 plan.csv 和 trials.csv。耗时仅包含串行客户端和服务器预测，不含数据准备或网络传输。中断后把 4.2 的 resume 设成已有目录名，配置一致时只补缺失和失败的运行。4.3 读取最近日志，完整后生成 summary.csv 和内嵌图。完整规模计算量较大，先试运行可在 4.1 将 EFF_SIZES 改为 [500, 1000]。
+
+当前保留[实验一 004](FedHire/results/experiment1_table2_004/table2.csv) 和 [实验二 006](FedHire/results/experiment2_table2_006/table2.csv)。trials.csv 中的 zero_prototypes、zero_samples 和 changed_samples 分别表示零匹配原型数、对应的样本数和实际改簇的样本数。
+
+按顺序执行实验一。第 1.6 节每次新建 `FedHire/results/experiment1_table2_NNN/`。第 1.7 节读取本次运行日志生成全局 Purity 和平均排名。运行时生成逐次记录 `trials.csv`、统计汇总 `summary.csv` 和最终对比表 `table2.csv`。依赖包括 NumPy、pandas、SciPy、scikit-learn、threadpoolctl、tqdm、spams-bin、progressbar2 和 Jinja2。
 
 当前工作区已准备好作者源码。新副本中若缺少对应目录，从 Code 运行以下命令恢复已验证的版本。[适配代码](FedHire/author_methods.py) 只在内存中适配这些版本，具体差异见 Notebook 第 1.5 节。
 
