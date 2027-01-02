@@ -62,7 +62,7 @@ VaDE 的提交来自本项目早期固定的作者版本。它提供 MNIST、HHA
 
 实验三先执行 1.1–1.5，再执行 3.1–3.3。若内核在代码更新前已启动，先重跑 1.1–1.5 刷新配置和数据。3.1 会重载 author_methods 与 hierarchy，并显示学习率和 MHR 停止参数。已有完整结果时可跳过 3.2，直接运行 3.3 查看。依赖 Matplotlib。每个种子复用完整 MHR 编码，在 [hierarchy.py](FedHire/hierarchy.py) 中逐层累加或移除后重新拟合。3.2 新建 `FedHire/results/experiment3_fig2_NNN/` 并写入 trials.csv。3.3 读取最近的运行，生成 summary.csv 和 Notebook 内嵌图。各层有效种子数可能不同，删层损失以 remove 行的 mean_drop 为准。
 
-实验四从 Research、Code 或 FedHire 目录启动新内核，直接运行 4.1–4.3。默认从 [fedhire_setup.py](FedHire/fedhire_setup.py) 读取配置和划分函数，学习率 0.0001。已执行 1.1 时沿用当前 CONFIG。按表 1、图 3 构造 SN 和 SD，本地用十类高斯混合数据，每类三个子中心。4.1 默认每轴 10 个点、5 种算法、每点一个种子。4.2 在 `FedHire/results/experiment4_fig3_NNN/` 保存 plan.csv 和 trials.csv。耗时仅包含串行客户端和服务器预测，不含数据准备或网络传输。中断后把 4.2 的 resume 设成已有目录名，配置一致时只补缺失和失败的运行。4.3 读取最近日志，完整后生成 summary.csv 和内嵌图。完整规模计算量较大，先试运行可在 4.1 将 EFF_SIZES 改为 [500, 1000]。
+实验四从 Research、Code 或 FedHire 目录启动新内核，直接运行 4.1–4.3。默认从 [fedhire_setup.py](FedHire/fedhire_setup.py) 读取配置和划分函数。4.1 为实验四单独设置 ACD 和 MHR 学习率 0.05，其他参数沿用当前 CONFIG 或共享默认值。001 的学习率为 0.0001。按表 1、图 3 构造 SN 和 SD，本地用十类高斯混合数据，每类三个子中心。4.1 默认每轴 10 个点、5 种算法、每点一个种子。4.2 在 `FedHire/results/experiment4_fig3_NNN/` 保存 plan.csv 和 trials.csv。耗时仅包含串行客户端和服务器预测，不含数据准备或网络传输。中断后把 4.2 的 resume 设成已有目录名，配置一致时只补缺失和失败的运行。4.3 读取最近日志，完整后生成 summary.csv 和内嵌图。完整规模计算量较大，先试运行可在 4.1 将 EFF_SIZES 改为 [500, 1000]。
 
 当前保留[实验一 004](FedHire/results/experiment1_table2_004/table2.csv) 和 [实验二 006](FedHire/results/experiment2_table2_006/table2.csv)。trials.csv 中的 zero_prototypes、zero_samples 和 changed_samples 分别表示零匹配原型数、对应的样本数和实际改簇的样本数。
 
